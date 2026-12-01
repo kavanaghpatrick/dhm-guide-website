@@ -47,7 +47,7 @@ export function initPostHog() {
       ui_host: 'https://us.posthog.com',
 
       // ===== AUTO-CAPTURE =====
-      capture_pageview: true,
+      capture_pageview: 'history_change', // count SPA navigations, not just the first load
       capture_pageleave: true,
       autocapture: {
         dom_event_allowlist: ['click', 'change', 'submit', 'focus', 'blur'],
