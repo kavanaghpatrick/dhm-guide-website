@@ -11,7 +11,7 @@
     "dev": "vite",
     "build": "node scripts/validate-posts.js && node scripts/generate-blog-canonicals.js && node scripts/generate-sitemap.js && vite build && node scripts/verify-z-classes.mjs && node scripts/prerender-blog-posts-enhanced.js && node scripts/prerender-main-pages.js && npm run test:dist",
     "lint": "eslint .",
-    "lint:modern": "eslint src/components/modern \"src/pages/*.modern.jsx\" \"src/pages/*Route.jsx\" \"src/newblog/pages/*.modern.jsx\" src/hooks/useVariant.js src/hooks/useFeatureFlag.js src/lib/experiment.js src/lib/experimentOverride.js src/lib/cachedFlags.js src/lib/__tests__ src/hooks/__tests__ src/pages/__tests__ src/components/modern/__tests__",
+    "lint:modern": "eslint src/components/modern \"src/pages/*.modern.jsx\" \"src/newblog/pages/*.modern.jsx\" src/hooks/useFeatureFlag.js src/lib/cachedFlags.js src/lib/__tests__ src/pages/__tests__ src/components/modern/__tests__",
     "preview": "vite preview",
     "verify-registry": "node verify-registry.js",
     "generate-registry": "node generate-registry.js",
@@ -29,13 +29,9 @@
     "test:visual:update": "playwright test --config=playwright.visual.config.js --update-snapshots"
   },
   "dependencies": {
-    "@radix-ui/react-accordion": "^1.3.1",
-    "@radix-ui/react-slot": "^1.5.0",
-    "@radix-ui/react-tabs": "^1.2.1",
     "@radix-ui/react-tooltip": "^1.4.1",
     "@tailwindcss/vite": "^4.3.5",
     "@vercel/speed-insights": "^1.3.1",
-    "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "framer-motion": "^14.12.0",
     "lucide-react": "^1.72.0",

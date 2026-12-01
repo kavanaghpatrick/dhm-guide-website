@@ -22,7 +22,7 @@ export default defineConfig({
     coverage: {
       provider: 'v8',
       reporter: ['text', 'html'],
-      include: ['src/lib/experimentOverride.js', 'src/hooks/useVariant.js', 'src/components/modern/**', 'src/pages/*Route.jsx'],
+      include: ['src/components/modern/**'],
     },
   },
 })
