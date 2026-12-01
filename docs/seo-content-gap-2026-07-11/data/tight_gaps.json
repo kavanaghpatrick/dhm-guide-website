@@ -1,0 +1,5101 @@
+{
+ "relevant_gaps": [
+  {
+   "keyword": "the hangover",
+   "volume": 246000,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover",
+   "volume": 135000,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover two",
+   "volume": 74000,
+   "our_pos": null
+  },
+  {
+   "keyword": "the hangover two",
+   "volume": 74000,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover 2 film",
+   "volume": 74000,
+   "our_pos": null
+  },
+  {
+   "keyword": "film hangover 2",
+   "volume": 74000,
+   "our_pos": null
+  },
+  {
+   "keyword": "the hangover part two",
+   "volume": 74000,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover ii",
+   "volume": 74000,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover part ii",
+   "volume": 74000,
+   "our_pos": null
+  },
+  {
+   "keyword": "the hangover part iii",
+   "volume": 60500,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover 2",
+   "volume": 60500,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover three",
+   "volume": 60500,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover 111",
+   "volume": 60500,
+   "our_pos": null
+  },
+  {
+   "keyword": "3 hangover",
+   "volume": 60500,
+   "our_pos": null
+  },
+  {
+   "keyword": "the hangover part three",
+   "volume": 60500,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover 3",
+   "volume": 60500,
+   "our_pos": null
+  },
+  {
+   "keyword": "the hangover iii",
+   "volume": 60500,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover 11",
+   "volume": 60500,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver cleansing detox",
+   "volume": 60500,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox and liver cleanse",
+   "volume": 60500,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox for the liver",
+   "volume": 60500,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox cleanse liver",
+   "volume": 60500,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox and liver",
+   "volume": 60500,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver cleanse and detox",
+   "volume": 60500,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox of the liver",
+   "volume": 60500,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox liver cleanse",
+   "volume": 60500,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox for liver",
+   "volume": 60500,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox and cleanse",
+   "volume": 60500,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver cleanse detox",
+   "volume": 60500,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox the liver",
+   "volume": 60500,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox to cleanse liver",
+   "volume": 60500,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox liver",
+   "volume": 60500,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox of liver",
+   "volume": 60500,
+   "our_pos": null
+  },
+  {
+   "keyword": "cleanse detox liver",
+   "volume": 60500,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox cleanse for liver",
+   "volume": 60500,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox",
+   "volume": 60500,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver and body detox",
+   "volume": 60500,
+   "our_pos": null
+  },
+  {
+   "keyword": "cleanse liver detox",
+   "volume": 60500,
+   "our_pos": null
+  },
+  {
+   "keyword": "electrolyte drinks hangover",
+   "volume": 49500,
+   "our_pos": null
+  },
+  {
+   "keyword": "drink electrolytes for hangover",
+   "volume": 49500,
+   "our_pos": null
+  },
+  {
+   "keyword": "electrolyte drinks for hangover",
+   "volume": 49500,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover electrolyte drink",
+   "volume": 49500,
+   "our_pos": null
+  },
+  {
+   "keyword": "electrolyte drink for hangover",
+   "volume": 49500,
+   "our_pos": null
+  },
+  {
+   "keyword": "electrolytes drinks for hangover",
+   "volume": 49500,
+   "our_pos": null
+  },
+  {
+   "keyword": "electrolyte drink hangover",
+   "volume": 49500,
+   "our_pos": null
+  },
+  {
+   "keyword": "galifianakis hangover",
+   "volume": 40500,
+   "our_pos": null
+  },
+  {
+   "keyword": "remedies hangover",
+   "volume": 40500,
+   "our_pos": null
+  },
+  {
+   "keyword": "cure for hangover",
+   "volume": 40500,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover how to cure",
+   "volume": 40500,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover film",
+   "volume": 40500,
+   "our_pos": null
+  },
+  {
+   "keyword": "remedies for a hangover",
+   "volume": 40500,
+   "our_pos": null
+  },
+  {
+   "keyword": "cures for hangover",
+   "volume": 40500,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover films",
+   "volume": 40500,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover cure",
+   "volume": 40500,
+   "our_pos": null
+  },
+  {
+   "keyword": "cures hangover",
+   "volume": 40500,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover cures",
+   "volume": 40500,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover the film",
+   "volume": 40500,
+   "our_pos": null
+  },
+  {
+   "keyword": "cure of a hangover",
+   "volume": 40500,
+   "our_pos": null
+  },
+  {
+   "keyword": "curing hangover",
+   "volume": 40500,
+   "our_pos": null
+  },
+  {
+   "keyword": "cure for a hangover",
+   "volume": 40500,
+   "our_pos": null
+  },
+  {
+   "keyword": "cure of hangover",
+   "volume": 40500,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover 2009",
+   "volume": 40500,
+   "our_pos": null
+  },
+  {
+   "keyword": "cure hangover",
+   "volume": 40500,
+   "our_pos": null
+  },
+  {
+   "keyword": "cure a hangover",
+   "volume": 40500,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover pelicula",
+   "volume": 40500,
+   "our_pos": null
+  },
+  {
+   "keyword": "remedy hangover",
+   "volume": 40500,
+   "our_pos": null
+  },
+  {
+   "keyword": "curing a hangover",
+   "volume": 40500,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover comedy",
+   "volume": 40500,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover comedian",
+   "volume": 40500,
+   "our_pos": null
+  },
+  {
+   "keyword": "the hangover 2",
+   "volume": 33100,
+   "our_pos": null
+  },
+  {
+   "keyword": "sports drinks hangover",
+   "volume": 27100,
+   "our_pos": null
+  },
+  {
+   "keyword": "the hangover actors",
+   "volume": 27100,
+   "our_pos": null
+  },
+  {
+   "keyword": "actors in the hangover",
+   "volume": 27100,
+   "our_pos": null
+  },
+  {
+   "keyword": "the hangover actor",
+   "volume": 27100,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover symptoms",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "sports drink hangover",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "best foods to eat for hangover",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "leslie chow the hangover",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover sports drink",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "mister chow hangover",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "best hangover food",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "best food hangover",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "mr chow the hangover",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "chow on hangover",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "best foods to eat for a hangover",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "symptoms of a hangover",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "best hangover meal",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "mr chow #hangover",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "best foods for hangover",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "the hangover 3",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "best hangover meals",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover 2 actors",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover chow",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "symptoms of hangover",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover mr chow",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "symptoms for hangover",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "best hangover foods",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "best foods hangover",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "chow hangover",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "leslie chow hangover",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "best food for hangover",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "chow from hangover",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "chow in hangover",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "best food to eat for a hangover",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "chow the hangover",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "good food hangover",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "the hangover 111",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "actors in hangover 2",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "best food to eat for hangover",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "good hangover food",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "mr chow hangover",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "the hangover chow",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover leslie chow",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "sports drinks for hangover",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "good hangover foods",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "best food for a hangover",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "good for hangover food",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "sports drink for hangover",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "best foods for a hangover",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "good food for hangover",
+   "volume": 22200,
+   "our_pos": null
+  },
+  {
+   "keyword": "alan of hangover",
+   "volume": 18100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how long does hangover last",
+   "volume": 18100,
+   "our_pos": null
+  },
+  {
+   "keyword": "alan garner the hangover",
+   "volume": 18100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how long does the hangover last",
+   "volume": 18100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how long do hangover last",
+   "volume": 18100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how long will hangover last",
+   "volume": 18100,
+   "our_pos": null
+  },
+  {
+   "keyword": "watch the hangover",
+   "volume": 18100,
+   "our_pos": null
+  },
+  {
+   "keyword": "the hangover watch",
+   "volume": 18100,
+   "our_pos": null
+  },
+  {
+   "keyword": "alan from the hangover",
+   "volume": 18100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how long can a hangover last",
+   "volume": 18100,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover watch",
+   "volume": 18100,
+   "our_pos": null
+  },
+  {
+   "keyword": "alan of the hangover",
+   "volume": 18100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how long should a hangover last",
+   "volume": 18100,
+   "our_pos": null
+  },
+  {
+   "keyword": "alan garner hangover",
+   "volume": 18100,
+   "our_pos": null
+  },
+  {
+   "keyword": "alan in the hangover",
+   "volume": 18100,
+   "our_pos": null
+  },
+  {
+   "keyword": "alan on the hangover",
+   "volume": 18100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how long do a hangover last",
+   "volume": 18100,
+   "our_pos": null
+  },
+  {
+   "keyword": "allen on the hangover",
+   "volume": 18100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how long can hangover last",
+   "volume": 18100,
+   "our_pos": null
+  },
+  {
+   "keyword": "alan on hangover",
+   "volume": 18100,
+   "our_pos": null
+  },
+  {
+   "keyword": "alan hangover",
+   "volume": 18100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how long does a hangover last",
+   "volume": 18100,
+   "our_pos": null
+  },
+  {
+   "keyword": "alan in hangover",
+   "volume": 18100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how do you cure hangover",
+   "volume": 14800,
+   "our_pos": null
+  },
+  {
+   "keyword": "what helps hangover",
+   "volume": 14800,
+   "our_pos": null
+  },
+  {
+   "keyword": "what help hangover",
+   "volume": 14800,
+   "our_pos": null
+  },
+  {
+   "keyword": "what help with a hangover",
+   "volume": 14800,
+   "our_pos": null
+  },
+  {
+   "keyword": "where to watch the hangover",
+   "volume": 14800,
+   "our_pos": null
+  },
+  {
+   "keyword": "what relieves a hangover",
+   "volume": 14800,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to remedy hangover",
+   "volume": 14800,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover easy",
+   "volume": 14800,
+   "our_pos": null
+  },
+  {
+   "keyword": "what help for hangover",
+   "volume": 14800,
+   "our_pos": null
+  },
+  {
+   "keyword": "what helps for a hangover",
+   "volume": 14800,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to cure a hangover",
+   "volume": 14800,
+   "our_pos": null
+  },
+  {
+   "keyword": "how cure hangover",
+   "volume": 14800,
+   "our_pos": null
+  },
+  {
+   "keyword": "how.to cure a hangover",
+   "volume": 14800,
+   "our_pos": null
+  },
+  {
+   "keyword": "what helps with hangover",
+   "volume": 14800,
+   "our_pos": null
+  },
+  {
+   "keyword": "how cure a hangover",
+   "volume": 14800,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to hangover cure",
+   "volume": 14800,
+   "our_pos": null
+  },
+  {
+   "keyword": "what helps with a hangover",
+   "volume": 14800,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover 3 actors",
+   "volume": 14800,
+   "our_pos": null
+  },
+  {
+   "keyword": "how do i cure a hangover",
+   "volume": 14800,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to cure s hangover",
+   "volume": 14800,
+   "our_pos": null
+  },
+  {
+   "keyword": "where can i watch the hangover",
+   "volume": 14800,
+   "our_pos": null
+  },
+  {
+   "keyword": "what help for a hangover",
+   "volume": 14800,
+   "our_pos": null
+  },
+  {
+   "keyword": "where to watch hangover",
+   "volume": 14800,
+   "our_pos": null
+  },
+  {
+   "keyword": "how do you cure a hangover",
+   "volume": 14800,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to cure from hangover",
+   "volume": 14800,
+   "our_pos": null
+  },
+  {
+   "keyword": "what help a hangover",
+   "volume": 14800,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to remedy a hangover",
+   "volume": 14800,
+   "our_pos": null
+  },
+  {
+   "keyword": "what to help with hangover",
+   "volume": 14800,
+   "our_pos": null
+  },
+  {
+   "keyword": "where can i watch hangover",
+   "volume": 14800,
+   "our_pos": null
+  },
+  {
+   "keyword": "what helps a hangover",
+   "volume": 14800,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to clean and detox your liver",
+   "volume": 14800,
+   "our_pos": null
+  },
+  {
+   "keyword": "how detox your liver",
+   "volume": 14800,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to cleanse and detox your liver",
+   "volume": 14800,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to detox your liver",
+   "volume": 14800,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to detox and cleanse your liver",
+   "volume": 14800,
+   "our_pos": null
+  },
+  {
+   "keyword": "how can you detox your liver",
+   "volume": 14800,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover best remedy",
+   "volume": 12100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how can i cure a hangover fast",
+   "volume": 12100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to quickly cure a hangover",
+   "volume": 12100,
+   "our_pos": null
+  },
+  {
+   "keyword": "coconut juice hangover",
+   "volume": 12100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to treat a hangover fast",
+   "volume": 12100,
+   "our_pos": null
+  },
+  {
+   "keyword": "best hangover cures",
+   "volume": 12100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how do you cure a hangover fast",
+   "volume": 12100,
+   "our_pos": null
+  },
+  {
+   "keyword": "good cure for a hangover",
+   "volume": 12100,
+   "our_pos": null
+  },
+  {
+   "keyword": "the hangover game",
+   "volume": 12100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to cure hangover faster",
+   "volume": 12100,
+   "our_pos": null
+  },
+  {
+   "keyword": "best remedy for a hangover",
+   "volume": 12100,
+   "our_pos": null
+  },
+  {
+   "keyword": "best remedies for hangover",
+   "volume": 12100,
+   "our_pos": null
+  },
+  {
+   "keyword": "best cure of hangover",
+   "volume": 12100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to cure the hangover",
+   "volume": 12100,
+   "our_pos": null
+  },
+  {
+   "keyword": "coconut water and hangover",
+   "volume": 12100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to cure a hangover quick",
+   "volume": 12100,
+   "our_pos": null
+  },
+  {
+   "keyword": "best remedies for a hangover",
+   "volume": 12100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how do i cure a hangover fast",
+   "volume": 12100,
+   "our_pos": null
+  },
+  {
+   "keyword": "best hangover remedy",
+   "volume": 12100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to cure hangover fast",
+   "volume": 12100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to cure hangover quick",
+   "volume": 12100,
+   "our_pos": null
+  },
+  {
+   "keyword": "great hangover cures",
+   "volume": 12100,
+   "our_pos": null
+  },
+  {
+   "keyword": "best hangover cure",
+   "volume": 12100,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover cure best",
+   "volume": 12100,
+   "our_pos": null
+  },
+  {
+   "keyword": "good hangover cure",
+   "volume": 12100,
+   "our_pos": null
+  },
+  {
+   "keyword": "good hangover remedies",
+   "volume": 12100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to relieve a hangover fast",
+   "volume": 12100,
+   "our_pos": null
+  },
+  {
+   "keyword": "best cure for a hangover",
+   "volume": 12100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how cure a hangover fast",
+   "volume": 12100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to cure hangover quickly",
+   "volume": 12100,
+   "our_pos": null
+  },
+  {
+   "keyword": "best remedy hangover",
+   "volume": 12100,
+   "our_pos": null
+  },
+  {
+   "keyword": "good hangover cures",
+   "volume": 12100,
+   "our_pos": null
+  },
+  {
+   "keyword": "best to cure hangover",
+   "volume": 12100,
+   "our_pos": null
+  },
+  {
+   "keyword": "best remedy for hangover",
+   "volume": 12100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how.to cure hangover fast",
+   "volume": 12100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to relieve hangover fast",
+   "volume": 12100,
+   "our_pos": null
+  },
+  {
+   "keyword": "best hangover remedies",
+   "volume": 12100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to overcome a hangover fast",
+   "volume": 12100,
+   "our_pos": null
+  },
+  {
+   "keyword": "best cure for hangover",
+   "volume": 12100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to cure a hangover quickly",
+   "volume": 12100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to.avoid a hangover",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to reduce a hangover",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "how do i get rid of a hangover",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "bradley cooper from hangover",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover remedies",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "how can i avoid a hangover",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to get rid hangover",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "how can i get rid of hangover",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "remedy to cure hangover",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to get get rid of a hangover",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover bradley cooper",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "bradley cooper the hangover",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to prevent hangover",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "coconut water hangover",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover cure remedies",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover cure remedy",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to avoid hangover",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "coconut water for a hangover",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to not get hangover",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "how prevent hangover",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to rid of hangover",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover coconut water",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "how get rid of a hangover",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "coconut juice for hangover",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "coconut water for hangover",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "how do you get rid of a hangover",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "remedies to cure hangover",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to avoid a hangover",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "how get rid of hangover",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "egg for hangover",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover 4",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "remedies of hangover",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "the hangover bradley cooper",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "cures to hangover",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "how do i get rid of hangover",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to get rid of a hangover",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to prevent a hangover",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "how do i avoid a hangover",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "bradley cooper from the hangover",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover 4 film",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to not.get a hangover",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to get rid from hangover",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "bradley cooper hangover",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "how.to avoid hangover",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "cure to hangover",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox liver natural",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver natural detox",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "naturally detox liver",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox best",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "best detox for liver",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox liver supplements",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox supplements for liver",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "supplements liver detox",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "best cleanse for liver detox",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "natural detox of the liver",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "natural liver detox cleanse",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "good for liver detox",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox natural",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "supplement for liver detox",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "supplements that detox liver",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "good detox for liver",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox liver supplement",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox the liver naturally",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "best detox liver",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "natural detox liver cleanse",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "best liver cleanse detox",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "natural detox for the liver",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "best detox liver cleanse",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "best detox for the liver",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "natural detox of liver",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "natural liver cleanse detox",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox supplements",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "best liver cleanse and detox",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "best liver detox",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "best detox cleanse for the liver",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "natural liver detox",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "natural detox for liver cleansing",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver cleanse detox natural",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox cleanse liver naturally",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "supplements that detox the liver",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "best for liver detox",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "natural detox for liver",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox liver naturally",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox supplement",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "natural detox liver",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "best liver detox cleanse",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "supplements for liver detox",
+   "volume": 9900,
+   "our_pos": null
+  },
+  {
+   "keyword": "stu from the hangover",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "banana for hangover",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how can you get over a hangover",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover pedialyte",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "the hangover 4",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "remedy of hangover",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how get over a hangover",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover alka seltzer",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "weed for hangover",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "stu hangover",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "watch hangover 2",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "pedialyte hangover",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "foods for a hangover",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "eggs hangover",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "bananas for a hangover",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to get rid of hangover",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover food",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "stuart hangover",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "stuart price hangover",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to get over of hangover",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how do you get over hangover",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how can i prevent a hangover",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to not get a hangover",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to get over with hangover",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "watch the hangover two",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "eggs for a hangover",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "alka-seltzer for hangover",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "alka seltzer for hangover",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover foods",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "pedialyte for hangover",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "food for a hangover",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "food for hangover",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how can i get over a hangover",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover remedy",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "the hangover 2 watch",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "alka seltzer hangover",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover cures remedies",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "stu in the hangover",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to not have a hangover",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "watch hangover two",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover stu",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "thc hangover",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to get over a hangover",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "watch the hangover part two",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "stu from hangover",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to get over hangover",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "alka seltzer and hangover",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how do i get over a hangover",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how do you get over a hangover",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "foods for hangover",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "alka-seltzer and hangover",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "watch the hangover 2",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "stu the hangover",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "the hangover stu",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "eggs for hangover",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "watch the hangover part ii",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "pot hangover",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how get over hangover",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "alka-seltzer hangover",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "drinks that detox liver",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox the liver with food",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how detox liver",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to detox a liver",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "drinks for liver detox",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "food detox liver",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to do a liver detox",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox the liver foods",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver cleanse detox drink",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "drinks that detox the liver",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how detox the liver",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox how to",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "foods that detox liver",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "food that detox the liver",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox drinks",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to detox liver",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "food that detox liver",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how can you detox the liver",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox liver drink",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox foods",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "food for detox liver",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how do you detox liver",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox drinks for the liver",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how do you detox a liver",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how liver detox",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox drinks for liver",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to detox the liver",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how do you detox the liver",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox drink",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "drink for liver detox",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "foods for detox liver",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to liver detox",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox liver drinks",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how do i detox my liver",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox how",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox drink for liver",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how can i detox my liver",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox drinks liver",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "foods that detox the liver",
+   "volume": 8100,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to help hangover",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "alan from hangover",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to help a hangover",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "what does a hangover feel.like",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to help with hangover",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "banana hangover",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "what is a hangover",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to help with a hangover",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "what is hangover",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "bananas for hangover",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "banana for a hangover",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "what do a hangover feel like",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "what does a hangover feel like",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "what does hangover feel like",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "tea detox liver",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox tea for the liver",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox tea",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox for the liver and kidney",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "tea for liver detox",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox kidney liver",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox for liver and kidneys",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "kidney liver detox",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver and kidney detox cleanse",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox kidney and liver",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox liver tea",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox teas for liver",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox liver kidneys",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "tea liver detox",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox tea liver",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver kidney detox",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver and kidney detox",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver tea detox",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "tea for detox liver",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox liver and kidney",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "kidney & liver detox",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "teas for liver detox",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox liver and kidneys",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver and kidneys detox",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox kidneys and liver",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox for liver and kidney",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox of liver and kidneys",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox your liver and kidneys",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "teas that detox the liver",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox tea for liver",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox for kidney and liver",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox teas",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox the liver and kidneys",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver and kidney cleanse detox",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "kidneys and liver detox",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox kidneys liver",
+   "volume": 6600,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to remove hangover headache",
+   "volume": 5400,
+   "our_pos": null
+  },
+  {
+   "keyword": "how can i get rid of a hangover headache",
+   "volume": 5400,
+   "our_pos": null
+  },
+  {
+   "keyword": "what to eat hangover",
+   "volume": 5400,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to get rid hangover headache",
+   "volume": 5400,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to get rid of a headache hangover",
+   "volume": 5400,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to get rid of headache hangover",
+   "volume": 5400,
+   "our_pos": null
+  },
+  {
+   "keyword": "definition of hangover",
+   "volume": 5400,
+   "our_pos": null
+  },
+  {
+   "keyword": "comedy like hangover",
+   "volume": 5400,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to get rid of headache from hangover",
+   "volume": 5400,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover 1",
+   "volume": 5400,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover pills",
+   "volume": 5400,
+   "our_pos": null
+  },
+  {
+   "keyword": "alan the hangover",
+   "volume": 5400,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover memes",
+   "volume": 5400,
+   "our_pos": null
+  },
+  {
+   "keyword": "how do i get rid of a hangover headache",
+   "volume": 5400,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to detox and cleanse the liver",
+   "volume": 5400,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox fatty liver",
+   "volume": 5400,
+   "our_pos": null
+  },
+  {
+   "keyword": "fat liver detox",
+   "volume": 5400,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox a fatty liver",
+   "volume": 5400,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to cleanse and detox the liver",
+   "volume": 5400,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver fat detox",
+   "volume": 5400,
+   "our_pos": null
+  },
+  {
+   "keyword": "how long should i take milk thistle to detox liver",
+   "volume": 4400,
+   "our_pos": null
+  },
+  {
+   "keyword": "dihydromyricetin",
+   "volume": 3600,
+   "our_pos": 40
+  },
+  {
+   "keyword": "liver detox food",
+   "volume": 3600,
+   "our_pos": null
+  },
+  {
+   "keyword": "food liver detox",
+   "volume": 3600,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox diet for liver",
+   "volume": 3600,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver diet detox",
+   "volume": 3600,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox diet for liver cleanse",
+   "volume": 3600,
+   "our_pos": null
+  },
+  {
+   "keyword": "best detox supplements for liver",
+   "volume": 3600,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver foods detox",
+   "volume": 3600,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox cleanse diet",
+   "volume": 3600,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver food detox",
+   "volume": 3600,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox supplements best",
+   "volume": 3600,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox with food",
+   "volume": 3600,
+   "our_pos": null
+  },
+  {
+   "keyword": "signs of liver detox working",
+   "volume": 3600,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox foods for liver",
+   "volume": 3600,
+   "our_pos": null
+  },
+  {
+   "keyword": "best supplements for liver detox",
+   "volume": 3600,
+   "our_pos": null
+  },
+  {
+   "keyword": "best liver detox supplements",
+   "volume": 3600,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox diet to cleanse liver",
+   "volume": 3600,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox diet",
+   "volume": 3600,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox foods for the liver",
+   "volume": 3600,
+   "our_pos": null
+  },
+  {
+   "keyword": "food for liver detox",
+   "volume": 3600,
+   "our_pos": null
+  },
+  {
+   "keyword": "things to detox liver",
+   "volume": 3600,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox diets",
+   "volume": 3600,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox food for liver",
+   "volume": 3600,
+   "our_pos": null
+  },
+  {
+   "keyword": "good liver detox supplement",
+   "volume": 3600,
+   "our_pos": null
+  },
+  {
+   "keyword": "foods to detox the liver",
+   "volume": 3600,
+   "our_pos": null
+  },
+  {
+   "keyword": "diet for liver detox",
+   "volume": 3600,
+   "our_pos": null
+  },
+  {
+   "keyword": "signs liver detox is working",
+   "volume": 3600,
+   "our_pos": null
+  },
+  {
+   "keyword": "food to detox the liver",
+   "volume": 3600,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox foods liver",
+   "volume": 3600,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox diet liver",
+   "volume": 3600,
+   "our_pos": null
+  },
+  {
+   "keyword": "best liver detox supplement",
+   "volume": 3600,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver cleanse detox diet",
+   "volume": 3600,
+   "our_pos": null
+  },
+  {
+   "keyword": "foods liver detox",
+   "volume": 3600,
+   "our_pos": null
+  },
+  {
+   "keyword": "diet liver detox",
+   "volume": 3600,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox liver food",
+   "volume": 3600,
+   "our_pos": null
+  },
+  {
+   "keyword": "signs that a liver detox is working",
+   "volume": 3600,
+   "our_pos": null
+  },
+  {
+   "keyword": "foods for liver detox",
+   "volume": 3600,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox diet for the liver",
+   "volume": 3600,
+   "our_pos": null
+  },
+  {
+   "keyword": "supplements good for liver detox",
+   "volume": 3600,
+   "our_pos": null
+  },
+  {
+   "keyword": "best supplement for liver detox",
+   "volume": 3600,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox liver foods",
+   "volume": 3600,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox liver diet",
+   "volume": 3600,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox programme",
+   "volume": 3600,
+   "our_pos": null
+  },
+  {
+   "keyword": "dhm supplement",
+   "volume": 2900,
+   "our_pos": null
+  },
+  {
+   "keyword": "dihydromyricetin supplement",
+   "volume": 2900,
+   "our_pos": null
+  },
+  {
+   "keyword": "cheers hangover pills",
+   "volume": 2900,
+   "our_pos": null
+  },
+  {
+   "keyword": "prevent a hangover",
+   "volume": 2900,
+   "our_pos": null
+  },
+  {
+   "keyword": "prevent hangover",
+   "volume": 2900,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover prevent",
+   "volume": 2900,
+   "our_pos": null
+  },
+  {
+   "keyword": "juice cleanse for liver detox",
+   "volume": 2900,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox cleanse juice",
+   "volume": 2900,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox milk thistle",
+   "volume": 2900,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver juice detox",
+   "volume": 2900,
+   "our_pos": null
+  },
+  {
+   "keyword": "juice liver detox",
+   "volume": 2900,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox fruit juice",
+   "volume": 2900,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver cleanse detox juice",
+   "volume": 2900,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox juice cleanse",
+   "volume": 2900,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox juice",
+   "volume": 2900,
+   "our_pos": null
+  },
+  {
+   "keyword": "juice cleanse liver detox",
+   "volume": 2900,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox juices for liver",
+   "volume": 2900,
+   "our_pos": null
+  },
+  {
+   "keyword": "juice detox liver",
+   "volume": 2900,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox liver juice",
+   "volume": 2900,
+   "our_pos": null
+  },
+  {
+   "keyword": "milk thistle and liver detox",
+   "volume": 2900,
+   "our_pos": null
+  },
+  {
+   "keyword": "milk thistle to detox liver",
+   "volume": 2900,
+   "our_pos": null
+  },
+  {
+   "keyword": "juicing liver detox",
+   "volume": 2900,
+   "our_pos": null
+  },
+  {
+   "keyword": "juicing for liver detox",
+   "volume": 2900,
+   "our_pos": null
+  },
+  {
+   "keyword": "milk thistle detox liver",
+   "volume": 2900,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver juicing detox",
+   "volume": 2900,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox juice for liver",
+   "volume": 2900,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox with milk thistle",
+   "volume": 2900,
+   "our_pos": null
+  },
+  {
+   "keyword": "juice for liver detox",
+   "volume": 2900,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox liver milk thistle",
+   "volume": 2900,
+   "our_pos": null
+  },
+  {
+   "keyword": "juices that detox the liver",
+   "volume": 2900,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox juicing",
+   "volume": 2900,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox juices",
+   "volume": 2900,
+   "our_pos": null
+  },
+  {
+   "keyword": "fruit juice for liver detox",
+   "volume": 2900,
+   "our_pos": null
+  },
+  {
+   "keyword": "juices that detox liver",
+   "volume": 2900,
+   "our_pos": null
+  },
+  {
+   "keyword": "juice for detox liver",
+   "volume": 2900,
+   "our_pos": null
+  },
+  {
+   "keyword": "juice detox for liver",
+   "volume": 2900,
+   "our_pos": null
+  },
+  {
+   "keyword": "milk thistle for liver detox",
+   "volume": 2900,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox liver with milk thistle",
+   "volume": 2900,
+   "our_pos": null
+  },
+  {
+   "keyword": "milk thistle liver detox",
+   "volume": 2900,
+   "our_pos": null
+  },
+  {
+   "keyword": "fruit juice detox for liver",
+   "volume": 2900,
+   "our_pos": null
+  },
+  {
+   "keyword": "juices for liver detox",
+   "volume": 2900,
+   "our_pos": null
+  },
+  {
+   "keyword": "diet to detox liver",
+   "volume": 2400,
+   "our_pos": null
+  },
+  {
+   "keyword": "drinks to detox the liver",
+   "volume": 2400,
+   "our_pos": null
+  },
+  {
+   "keyword": "anxiety hangover",
+   "volume": 2400,
+   "our_pos": null
+  },
+  {
+   "keyword": "anxiety and hangover",
+   "volume": 2400,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover anxiety",
+   "volume": 2400,
+   "our_pos": null
+  },
+  {
+   "keyword": "anxiety with hangover",
+   "volume": 2400,
+   "our_pos": null
+  },
+  {
+   "keyword": "anxiety with a hangover",
+   "volume": 2400,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover and anxiety",
+   "volume": 2400,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover with anxiety",
+   "volume": 2400,
+   "our_pos": null
+  },
+  {
+   "keyword": "best liver detox diet",
+   "volume": 1900,
+   "our_pos": null
+  },
+  {
+   "keyword": "how do i naturally detox my liver",
+   "volume": 1900,
+   "our_pos": null
+  },
+  {
+   "keyword": "best detox foods for liver",
+   "volume": 1900,
+   "our_pos": null
+  },
+  {
+   "keyword": "herbs that detox the liver",
+   "volume": 1900,
+   "our_pos": null
+  },
+  {
+   "keyword": "foods good for the liver detox",
+   "volume": 1900,
+   "our_pos": null
+  },
+  {
+   "keyword": "food good for liver detox",
+   "volume": 1900,
+   "our_pos": null
+  },
+  {
+   "keyword": "best foods for detox liver",
+   "volume": 1900,
+   "our_pos": null
+  },
+  {
+   "keyword": "best detox foods for the liver",
+   "volume": 1900,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox herbs",
+   "volume": 1900,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox herbs for liver",
+   "volume": 1900,
+   "our_pos": null
+  },
+  {
+   "keyword": "herbs to detox the liver",
+   "volume": 1900,
+   "our_pos": null
+  },
+  {
+   "keyword": "best food for detox liver",
+   "volume": 1900,
+   "our_pos": null
+  },
+  {
+   "keyword": "foods good for liver detox",
+   "volume": 1900,
+   "our_pos": null
+  },
+  {
+   "keyword": "best liver detox food",
+   "volume": 1900,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox herbal",
+   "volume": 1900,
+   "our_pos": null
+  },
+  {
+   "keyword": "best food for liver detox",
+   "volume": 1900,
+   "our_pos": null
+  },
+  {
+   "keyword": "herbs for liver detox",
+   "volume": 1900,
+   "our_pos": null
+  },
+  {
+   "keyword": "foods good to detox liver",
+   "volume": 1900,
+   "our_pos": null
+  },
+  {
+   "keyword": "best foods for the liver detox",
+   "volume": 1900,
+   "our_pos": null
+  },
+  {
+   "keyword": "herb to detox liver",
+   "volume": 1900,
+   "our_pos": null
+  },
+  {
+   "keyword": "best detox diet for liver",
+   "volume": 1900,
+   "our_pos": null
+  },
+  {
+   "keyword": "good liver detox foods",
+   "volume": 1900,
+   "our_pos": null
+  },
+  {
+   "keyword": "best foods liver detox",
+   "volume": 1900,
+   "our_pos": null
+  },
+  {
+   "keyword": "best foods to detox liver",
+   "volume": 1900,
+   "our_pos": null
+  },
+  {
+   "keyword": "how can i detox my liver naturally",
+   "volume": 1900,
+   "our_pos": null
+  },
+  {
+   "keyword": "herbal liver detox",
+   "volume": 1900,
+   "our_pos": null
+  },
+  {
+   "keyword": "best foods for liver detox",
+   "volume": 1900,
+   "our_pos": null
+  },
+  {
+   "keyword": "herb for liver detox",
+   "volume": 1900,
+   "our_pos": null
+  },
+  {
+   "keyword": "herbal detox for liver",
+   "volume": 1900,
+   "our_pos": null
+  },
+  {
+   "keyword": "herbs to detox liver",
+   "volume": 1900,
+   "our_pos": null
+  },
+  {
+   "keyword": "herbal for liver detox",
+   "volume": 1900,
+   "our_pos": null
+  },
+  {
+   "keyword": "best diet for liver detox",
+   "volume": 1900,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver herbs detox",
+   "volume": 1900,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover anxiety attack",
+   "volume": 1900,
+   "our_pos": null
+  },
+  {
+   "keyword": "anxiety attack hangover",
+   "volume": 1900,
+   "our_pos": null
+  },
+  {
+   "keyword": "foods to detox fatty liver",
+   "volume": 1600,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to naturally detox your liver",
+   "volume": 1600,
+   "our_pos": null
+  },
+  {
+   "keyword": "best way detox liver",
+   "volume": 1600,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox water to cleanse liver",
+   "volume": 1600,
+   "our_pos": null
+  },
+  {
+   "keyword": "7 day liver detox diet",
+   "volume": 1600,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox diet for fatty liver",
+   "volume": 1600,
+   "our_pos": null
+  },
+  {
+   "keyword": "fatty liver diet detox",
+   "volume": 1600,
+   "our_pos": null
+  },
+  {
+   "keyword": "water detox liver",
+   "volume": 1600,
+   "our_pos": null
+  },
+  {
+   "keyword": "best ways to detox liver",
+   "volume": 1600,
+   "our_pos": null
+  },
+  {
+   "keyword": "what is a good liver detox",
+   "volume": 1600,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox fatty liver diet",
+   "volume": 1600,
+   "our_pos": null
+  },
+  {
+   "keyword": "what is the best detox for liver",
+   "volume": 1600,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox water for liver cleansing",
+   "volume": 1600,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox liver with water",
+   "volume": 1600,
+   "our_pos": null
+  },
+  {
+   "keyword": "what is best for liver detox",
+   "volume": 1600,
+   "our_pos": null
+  },
+  {
+   "keyword": "how do i detox my liver naturally",
+   "volume": 1600,
+   "our_pos": null
+  },
+  {
+   "keyword": "best ways to detox the liver",
+   "volume": 1600,
+   "our_pos": null
+  },
+  {
+   "keyword": "7-day liver detox diet",
+   "volume": 1600,
+   "our_pos": null
+  },
+  {
+   "keyword": "fatty liver detox diet",
+   "volume": 1600,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox water for liver",
+   "volume": 1600,
+   "our_pos": null
+  },
+  {
+   "keyword": "what is the best liver detox",
+   "volume": 1600,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox liver water",
+   "volume": 1600,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox water liver",
+   "volume": 1600,
+   "our_pos": null
+  },
+  {
+   "keyword": "what is the best liver detox cleanse",
+   "volume": 1600,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to prevent hangover nausea",
+   "volume": 1300,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox recipes",
+   "volume": 1300,
+   "our_pos": null
+  },
+  {
+   "keyword": "lemon water detox for liver",
+   "volume": 1300,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox liver symptoms",
+   "volume": 1300,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox recipe",
+   "volume": 1300,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to naturally detox liver",
+   "volume": 1300,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox liver cleanse recipe",
+   "volume": 1300,
+   "our_pos": null
+  },
+  {
+   "keyword": "teas to detox liver",
+   "volume": 1300,
+   "our_pos": null
+  },
+  {
+   "keyword": "teas to detox the liver",
+   "volume": 1300,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox your liver",
+   "volume": 1300,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox liver with lemon water",
+   "volume": 1300,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox for your liver",
+   "volume": 1300,
+   "our_pos": null
+  },
+  {
+   "keyword": "how detox liver naturally",
+   "volume": 1300,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to detox the liver and kidneys naturally",
+   "volume": 1300,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox with lemon water",
+   "volume": 1300,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox liver tablets",
+   "volume": 1300,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to detox the liver naturally",
+   "volume": 1300,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox effects",
+   "volume": 1300,
+   "our_pos": null
+  },
+  {
+   "keyword": "recipes for liver detox",
+   "volume": 1300,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to detox liver and kidneys naturally",
+   "volume": 1300,
+   "our_pos": null
+  },
+  {
+   "keyword": "recipe for liver detox",
+   "volume": 1300,
+   "our_pos": null
+  },
+  {
+   "keyword": "lemon water detox liver",
+   "volume": 1300,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox reactions",
+   "volume": 1300,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to detox liver naturally",
+   "volume": 1300,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to naturally detox liver and kidneys",
+   "volume": 1300,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver cleanse detox recipe",
+   "volume": 1300,
+   "our_pos": null
+  },
+  {
+   "keyword": "symptoms of liver detox",
+   "volume": 1300,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to naturally detox the liver",
+   "volume": 1300,
+   "our_pos": null
+  },
+  {
+   "keyword": "effects of liver detox",
+   "volume": 1300,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox my liver",
+   "volume": 1300,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to detox liver and kidney naturally",
+   "volume": 1300,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox symptoms",
+   "volume": 1300,
+   "our_pos": null
+  },
+  {
+   "keyword": "recipes to detox the liver",
+   "volume": 1300,
+   "our_pos": null
+  },
+  {
+   "keyword": "best pills for hangover",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "best hangover pills",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "good hangover pills",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox juice recipes",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "how do i do a liver detox",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "nutrapure liver detox",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox liver home remedies",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "tablets for liver detox",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "what detox liver",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox pill",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox homemade drink",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox juice recipe",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "how can detox my liver",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox juicing recipes",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "home remedy liver cleanse detox",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox juices recipes",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver cleanse juice detox recipe",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "benefits liver detox",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "homemade detox drinks for liver",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "homemade liver detox drinks",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "juice recipes for liver detox",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "natural way detox liver",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox natural remedies",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "benefits of liver detox",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "what is liver detox",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "how do you do a liver detox",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "natural way to detox liver",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox benefits",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "natural ways to detox the liver",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox juice recipe for liver",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox juice recipes for liver",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "dose liver detox",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox juice cleanse recipe",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "benefits of a liver detox",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox liver juice recipes",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox juicing recipe",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "how does the liver detox",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to do liver detox",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "homemade liver detox drink",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "nutra pure liver detox",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox pills",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "recipe for liver detox juice",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox recipe juicing",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "what is a liver detox",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "natural ways to detox liver",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "benefit of liver detox",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "natural liver detox methods",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "what detox the liver",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox tablets",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver cleanse detox juice recipe",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "juicing recipes for liver detox",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox liver benefits",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "fatty liver detox cleanse",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "home liver detox remedies",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "benefits of detox liver",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox and cleanse your liver",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "juicer recipes for liver detox",
+   "volume": 1000,
+   "our_pos": null
+  },
+  {
+   "keyword": "pills for hangover",
+   "volume": 880,
+   "our_pos": null
+  },
+  {
+   "keyword": "anti hangover pills",
+   "volume": 880,
+   "our_pos": null
+  },
+  {
+   "keyword": "prevent hangover drink",
+   "volume": 880,
+   "our_pos": null
+  },
+  {
+   "keyword": "best ways to prevent a hangover",
+   "volume": 880,
+   "our_pos": null
+  },
+  {
+   "keyword": "best ways to prevent hangover",
+   "volume": 880,
+   "our_pos": null
+  },
+  {
+   "keyword": "best way to prevent a hangover",
+   "volume": 880,
+   "our_pos": null
+  },
+  {
+   "keyword": "foods to eat for liver detox",
+   "volume": 880,
+   "our_pos": null
+  },
+  {
+   "keyword": "green tea for liver detox",
+   "volume": 880,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox shakes",
+   "volume": 880,
+   "our_pos": null
+  },
+  {
+   "keyword": "best ways to detox your liver",
+   "volume": 880,
+   "our_pos": null
+  },
+  {
+   "keyword": "green tea detox liver",
+   "volume": 880,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox liver pills",
+   "volume": 880,
+   "our_pos": null
+  },
+  {
+   "keyword": "foods to detox liver",
+   "volume": 880,
+   "our_pos": null
+  },
+  {
+   "keyword": "green tea and liver detox",
+   "volume": 880,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox smoothies for liver",
+   "volume": 880,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox foods to eat",
+   "volume": 880,
+   "our_pos": null
+  },
+  {
+   "keyword": "smoothie for liver detox",
+   "volume": 880,
+   "our_pos": null
+  },
+  {
+   "keyword": "foods to eat to detox liver",
+   "volume": 880,
+   "our_pos": null
+  },
+  {
+   "keyword": "green tea for detox liver",
+   "volume": 880,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox smoothie for liver",
+   "volume": 880,
+   "our_pos": null
+  },
+  {
+   "keyword": "green tea to detox liver",
+   "volume": 880,
+   "our_pos": null
+  },
+  {
+   "keyword": "smoothies for liver detox",
+   "volume": 880,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox smoothie",
+   "volume": 880,
+   "our_pos": null
+  },
+  {
+   "keyword": "food to eat for liver detox",
+   "volume": 880,
+   "our_pos": null
+  },
+  {
+   "keyword": "food to detox liver",
+   "volume": 880,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox smoothies",
+   "volume": 880,
+   "our_pos": null
+  },
+  {
+   "keyword": "detox liver smoothie",
+   "volume": 880,
+   "our_pos": null
+  },
+  {
+   "keyword": "green tea liver detox",
+   "volume": 880,
+   "our_pos": null
+  },
+  {
+   "keyword": "avoid hangover pills",
+   "volume": 720,
+   "our_pos": null
+  },
+  {
+   "keyword": "prevent hangover pills",
+   "volume": 720,
+   "our_pos": null
+  },
+  {
+   "keyword": "pills for hangover prevention",
+   "volume": 720,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover prevention pills",
+   "volume": 720,
+   "our_pos": null
+  },
+  {
+   "keyword": "what to take before drinking alcohol to prevent hangover",
+   "volume": 720,
+   "our_pos": null
+  },
+  {
+   "keyword": "prevent hangover pill",
+   "volume": 720,
+   "our_pos": null
+  },
+  {
+   "keyword": "tablets to prevent hangover",
+   "volume": 720,
+   "our_pos": null
+  },
+  {
+   "keyword": "herbal tea to detox liver",
+   "volume": 720,
+   "our_pos": null
+  },
+  {
+   "keyword": "liver detox walmart",
+   "volume": 720,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to prevent a hangover before bed",
+   "volume": 590,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to prevent hangover before bed",
+   "volume": 590,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to prevent a hangover after drinking",
+   "volume": 590,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to prevent hangover after drinking",
+   "volume": 590,
+   "our_pos": null
+  },
+  {
+   "keyword": "dihydromyricetin for hangovers",
+   "volume": 480,
+   "our_pos": null
+  },
+  {
+   "keyword": "dihydromyricetin hangover",
+   "volume": 480,
+   "our_pos": 36
+  },
+  {
+   "keyword": "best to prevent hangover",
+   "volume": 480,
+   "our_pos": null
+  },
+  {
+   "keyword": "dhm dihydromyricetin",
+   "volume": 390,
+   "our_pos": 22
+  },
+  {
+   "keyword": "dihydromyricetin dhm",
+   "volume": 390,
+   "our_pos": 24
+  },
+  {
+   "keyword": "charcoal pills hangover",
+   "volume": 390,
+   "our_pos": null
+  },
+  {
+   "keyword": "charcoal pills for hangover",
+   "volume": 390,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover charcoal pills",
+   "volume": 390,
+   "our_pos": null
+  },
+  {
+   "keyword": "what to take to prevent a hangover",
+   "volume": 390,
+   "our_pos": null
+  },
+  {
+   "keyword": "what to take to prevent hangover",
+   "volume": 390,
+   "our_pos": null
+  },
+  {
+   "keyword": "headache pills for hangover",
+   "volume": 320,
+   "our_pos": null
+  },
+  {
+   "keyword": "electrolyte pills hangover",
+   "volume": 320,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover pills cvs",
+   "volume": 320,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover pills at walgreens",
+   "volume": 320,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover pills walgreens",
+   "volume": 320,
+   "our_pos": null
+  },
+  {
+   "keyword": "cvs hangover pills",
+   "volume": 320,
+   "our_pos": null
+  },
+  {
+   "keyword": "no hangover pills",
+   "volume": 320,
+   "our_pos": null
+  },
+  {
+   "keyword": "walgreens hangover pills",
+   "volume": 320,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to prevent a hangover the night before",
+   "volume": 320,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to prevent hangover night before",
+   "volume": 320,
+   "our_pos": null
+  },
+  {
+   "keyword": "prevent hangover supplement",
+   "volume": 320,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to prevent hangover the night before",
+   "volume": 320,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to prevent a hangover night before",
+   "volume": 320,
+   "our_pos": null
+  },
+  {
+   "keyword": "prevent hangover supplements",
+   "volume": 320,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover anxiety remedy",
+   "volume": 320,
+   "our_pos": null
+  },
+  {
+   "keyword": "cures for hangover anxiety",
+   "volume": 320,
+   "our_pos": null
+  },
+  {
+   "keyword": "anxiety hangover cure",
+   "volume": 320,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover anxiety remedies",
+   "volume": 320,
+   "our_pos": null
+  },
+  {
+   "keyword": "cure hangover anxiety",
+   "volume": 320,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover anxiety cure",
+   "volume": 320,
+   "our_pos": null
+  },
+  {
+   "keyword": "cure for hangover anxiety",
+   "volume": 320,
+   "our_pos": null
+  },
+  {
+   "keyword": "japanese hangover pills",
+   "volume": 260,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover cure pills",
+   "volume": 260,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to get rid of hangover anxiety",
+   "volume": 260,
+   "our_pos": null
+  },
+  {
+   "keyword": "does hangover cause anxiety",
+   "volume": 260,
+   "our_pos": null
+  },
+  {
+   "keyword": "can a hangover cause anxiety",
+   "volume": 260,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to get rid of anxiety hangover",
+   "volume": 260,
+   "our_pos": null
+  },
+  {
+   "keyword": "does a hangover cause anxiety",
+   "volume": 260,
+   "our_pos": null
+  },
+  {
+   "keyword": "can hangover cause anxiety",
+   "volume": 260,
+   "our_pos": null
+  },
+  {
+   "keyword": "dihydromyricetin benefits",
+   "volume": 210,
+   "our_pos": 38
+  },
+  {
+   "keyword": "dihydromyricetin alcohol",
+   "volume": 210,
+   "our_pos": null
+  },
+  {
+   "keyword": "myrkl hangover pills",
+   "volume": 210,
+   "our_pos": null
+  },
+  {
+   "keyword": "best food to prevent hangover",
+   "volume": 210,
+   "our_pos": null
+  },
+  {
+   "keyword": "supplements to prevent hangover",
+   "volume": 210,
+   "our_pos": null
+  },
+  {
+   "keyword": "what to do to prevent a hangover",
+   "volume": 210,
+   "our_pos": null
+  },
+  {
+   "keyword": "best food to prevent a hangover",
+   "volume": 210,
+   "our_pos": null
+  },
+  {
+   "keyword": "supplement to prevent hangover",
+   "volume": 210,
+   "our_pos": null
+  },
+  {
+   "keyword": "ways to prevent hangover",
+   "volume": 210,
+   "our_pos": null
+  },
+  {
+   "keyword": "what to do to prevent hangover",
+   "volume": 210,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to prevent a hangover before drinking",
+   "volume": 210,
+   "our_pos": null
+  },
+  {
+   "keyword": "best drinks to prevent hangover",
+   "volume": 210,
+   "our_pos": null
+  },
+  {
+   "keyword": "best foods to prevent hangover",
+   "volume": 210,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to prevent hangover before drinking",
+   "volume": 210,
+   "our_pos": null
+  },
+  {
+   "keyword": "best drink to prevent hangover",
+   "volume": 210,
+   "our_pos": null
+  },
+  {
+   "keyword": "ways to prevent a hangover",
+   "volume": 210,
+   "our_pos": null
+  },
+  {
+   "keyword": "anxiety hangover symptoms",
+   "volume": 210,
+   "our_pos": null
+  },
+  {
+   "keyword": "symptoms of hangover anxiety",
+   "volume": 210,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover anxiety symptoms",
+   "volume": 210,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover symptoms anxiety",
+   "volume": 210,
+   "our_pos": null
+  },
+  {
+   "keyword": "dihydromyricetin side effects",
+   "volume": 170,
+   "our_pos": 33
+  },
+  {
+   "keyword": "cheers hangover pills reddit",
+   "volume": 170,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover relief pills",
+   "volume": 170,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to prevent hangover when drunk",
+   "volume": 170,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to prevent a hangover when drunk",
+   "volume": 170,
+   "our_pos": null
+  },
+  {
+   "keyword": "what to drink to prevent a hangover",
+   "volume": 170,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to prevent a hangover while drunk",
+   "volume": 170,
+   "our_pos": null
+  },
+  {
+   "keyword": "drink to prevent hangover",
+   "volume": 170,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to prevent hangover while drunk",
+   "volume": 170,
+   "our_pos": null
+  },
+  {
+   "keyword": "what to drink to prevent hangover",
+   "volume": 170,
+   "our_pos": null
+  },
+  {
+   "keyword": "what to eat to prevent hangover",
+   "volume": 170,
+   "our_pos": null
+  },
+  {
+   "keyword": "drinks to prevent hangover",
+   "volume": 170,
+   "our_pos": null
+  },
+  {
+   "keyword": "vitamins to prevent hangover",
+   "volume": 170,
+   "our_pos": null
+  },
+  {
+   "keyword": "why does a hangover cause anxiety",
+   "volume": 170,
+   "our_pos": null
+  },
+  {
+   "keyword": "why does hangover cause anxiety",
+   "volume": 170,
+   "our_pos": null
+  },
+  {
+   "keyword": "best hangover prevention pills",
+   "volume": 140,
+   "our_pos": null
+  },
+  {
+   "keyword": "pre hangover pills",
+   "volume": 140,
+   "our_pos": null
+  },
+  {
+   "keyword": "korean hangover pills",
+   "volume": 140,
+   "our_pos": null
+  },
+  {
+   "keyword": "best anti hangover pills",
+   "volume": 140,
+   "our_pos": null
+  },
+  {
+   "keyword": "best pills for hangover headache",
+   "volume": 140,
+   "our_pos": null
+  },
+  {
+   "keyword": "foods to prevent hangover",
+   "volume": 140,
+   "our_pos": null
+  },
+  {
+   "keyword": "food to prevent hangover",
+   "volume": 140,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to cure hangover anxiety reddit",
+   "volume": 140,
+   "our_pos": null
+  },
+  {
+   "keyword": "how long does anxiety hangover last",
+   "volume": 140,
+   "our_pos": null
+  },
+  {
+   "keyword": "how long does hangover anxiety last",
+   "volume": 140,
+   "our_pos": null
+  },
+  {
+   "keyword": "better morning hangover pills",
+   "volume": 110,
+   "our_pos": null
+  },
+  {
+   "keyword": "cheers hangover pills review",
+   "volume": 110,
+   "our_pos": null
+  },
+  {
+   "keyword": "super recovery hangover pills",
+   "volume": 110,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover pills at walmart",
+   "volume": 110,
+   "our_pos": null
+  },
+  {
+   "keyword": "walmart hangover pills",
+   "volume": 110,
+   "our_pos": null
+  },
+  {
+   "keyword": "cheers hangover pills reviews",
+   "volume": 110,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover pills walmart",
+   "volume": 110,
+   "our_pos": null
+  },
+  {
+   "keyword": "what pills to take for a hangover",
+   "volume": 110,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover pills near me",
+   "volume": 110,
+   "our_pos": null
+  },
+  {
+   "keyword": "purple tree hangover pills",
+   "volume": 110,
+   "our_pos": 26
+  },
+  {
+   "keyword": "pills to prevent hangover",
+   "volume": 110,
+   "our_pos": null
+  },
+  {
+   "keyword": "prevent hangover nausea",
+   "volume": 110,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to prevent a wine hangover",
+   "volume": 110,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to prevent hangover in the morning",
+   "volume": 110,
+   "our_pos": null
+  },
+  {
+   "keyword": "prevent hangover reddit",
+   "volume": 110,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to prevent wine hangover",
+   "volume": 110,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to prevent a hangover in the morning",
+   "volume": 110,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to prevent a hangover from wine",
+   "volume": 110,
+   "our_pos": null
+  },
+  {
+   "keyword": "will drinking water prevent a hangover",
+   "volume": 110,
+   "our_pos": null
+  },
+  {
+   "keyword": "what helps prevent hangover",
+   "volume": 110,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to cure anxiety from a hangover",
+   "volume": 110,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to ease hangover anxiety",
+   "volume": 110,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover anxiety reddit",
+   "volume": 110,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to cure hangover anxiety",
+   "volume": 110,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to relieve hangover anxiety",
+   "volume": 110,
+   "our_pos": null
+  },
+  {
+   "keyword": "dihydromyricetin reddit",
+   "volume": 90,
+   "our_pos": null
+  },
+  {
+   "keyword": "purple pills hangover",
+   "volume": 90,
+   "our_pos": null
+  },
+  {
+   "keyword": "chaser hangover pills",
+   "volume": 90,
+   "our_pos": null
+  },
+  {
+   "keyword": "party pills hangover",
+   "volume": 90,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover pills whole foods",
+   "volume": 90,
+   "our_pos": null
+  },
+  {
+   "keyword": "blowfish hangover pills",
+   "volume": 90,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover pills korea",
+   "volume": 90,
+   "our_pos": null
+  },
+  {
+   "keyword": "whole foods hangover pills",
+   "volume": 90,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover pills target",
+   "volume": 90,
+   "our_pos": null
+  },
+  {
+   "keyword": "target hangover pills",
+   "volume": 90,
+   "our_pos": null
+  },
+  {
+   "keyword": "do hangover pills work",
+   "volume": 90,
+   "our_pos": null
+  },
+  {
+   "keyword": "does hangover pills work",
+   "volume": 90,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to prevent a weed hangover",
+   "volume": 90,
+   "our_pos": null
+  },
+  {
+   "keyword": "tips to prevent hangover",
+   "volume": 90,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to prevent a hangover while drinking",
+   "volume": 90,
+   "our_pos": null
+  },
+  {
+   "keyword": "best thing to prevent hangover",
+   "volume": 90,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to prevent hangover while drinking",
+   "volume": 90,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to prevent a hangover when drinking",
+   "volume": 90,
+   "our_pos": null
+  },
+  {
+   "keyword": "tips to prevent a hangover",
+   "volume": 90,
+   "our_pos": null
+  },
+  {
+   "keyword": "best food to eat to prevent hangover",
+   "volume": 90,
+   "our_pos": null
+  },
+  {
+   "keyword": "what to take before drinking to prevent hangover",
+   "volume": 90,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to prevent a hangover the next day",
+   "volume": 90,
+   "our_pos": null
+  },
+  {
+   "keyword": "what is hangover anxiety",
+   "volume": 90,
+   "our_pos": null
+  },
+  {
+   "keyword": "what is dihydromyricetin",
+   "volume": 70,
+   "our_pos": 56
+  },
+  {
+   "keyword": "shark tank hangover pills",
+   "volume": 70,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover pills amazon",
+   "volume": 70,
+   "our_pos": null
+  },
+  {
+   "keyword": "amazon hangover pills",
+   "volume": 70,
+   "our_pos": null
+  },
+  {
+   "keyword": "last call hangover pills",
+   "volume": 70,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover pills blowfish",
+   "volume": 70,
+   "our_pos": null
+  },
+  {
+   "keyword": "what pills for hangover",
+   "volume": 70,
+   "our_pos": null
+  },
+  {
+   "keyword": "cheers hangover pills near me",
+   "volume": 70,
+   "our_pos": null
+  },
+  {
+   "keyword": "purple pills for hangover",
+   "volume": 70,
+   "our_pos": 38
+  },
+  {
+   "keyword": "hangover helper pills",
+   "volume": 70,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to prevent hangover reddit",
+   "volume": 70,
+   "our_pos": null
+  },
+  {
+   "keyword": "prevent hangover before bed",
+   "volume": 70,
+   "our_pos": null
+  },
+  {
+   "keyword": "best supplements to prevent hangover",
+   "volume": 70,
+   "our_pos": null
+  },
+  {
+   "keyword": "milk thistle to prevent hangover",
+   "volume": 70,
+   "our_pos": null
+  },
+  {
+   "keyword": "best supplement to prevent hangover",
+   "volume": 70,
+   "our_pos": null
+  },
+  {
+   "keyword": "prevent a hangover before bed",
+   "volume": 70,
+   "our_pos": null
+  },
+  {
+   "keyword": "milk thistle prevent hangover",
+   "volume": 70,
+   "our_pos": null
+  },
+  {
+   "keyword": "does liquid iv prevent hangover",
+   "volume": 70,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to reduce hangover anxiety",
+   "volume": 70,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to avoid hangover anxiety",
+   "volume": 70,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to stop hangover anxiety",
+   "volume": 70,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to sleep with hangover anxiety",
+   "volume": 70,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to treat hangover anxiety",
+   "volume": 70,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to deal with hangover anxiety",
+   "volume": 70,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to help hangover anxiety",
+   "volume": 70,
+   "our_pos": null
+  },
+  {
+   "keyword": "dhm supplement near me",
+   "volume": 50,
+   "our_pos": null
+  },
+  {
+   "keyword": "good morning hangover pills",
+   "volume": 50,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover pills shark tank",
+   "volume": 50,
+   "our_pos": null
+  },
+  {
+   "keyword": "pills for hangover headache",
+   "volume": 50,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover pills reddit",
+   "volume": 50,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover pills before drinking",
+   "volume": 50,
+   "our_pos": null
+  },
+  {
+   "keyword": "fly by hangover pills",
+   "volume": 50,
+   "our_pos": null
+  },
+  {
+   "keyword": "what to do before bed to prevent hangover",
+   "volume": 50,
+   "our_pos": null
+  },
+  {
+   "keyword": "does water prevent hangover",
+   "volume": 50,
+   "our_pos": null
+  },
+  {
+   "keyword": "prevent hangover after drinking",
+   "volume": 50,
+   "our_pos": null
+  },
+  {
+   "keyword": "what to drink before drinking to prevent hangover",
+   "volume": 50,
+   "our_pos": null
+  },
+  {
+   "keyword": "prevent hangover night before",
+   "volume": 50,
+   "our_pos": null
+  },
+  {
+   "keyword": "what to take after drinking alcohol to prevent hangover",
+   "volume": 50,
+   "our_pos": null
+  },
+  {
+   "keyword": "prevent a hangover after drinking",
+   "volume": 50,
+   "our_pos": null
+  },
+  {
+   "keyword": "what helps prevent a hangover",
+   "volume": 50,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to get over hangover anxiety",
+   "volume": 50,
+   "our_pos": null
+  },
+  {
+   "keyword": "anxiety attack hangover symptoms",
+   "volume": 50,
+   "our_pos": null
+  },
+  {
+   "keyword": "dhm supplement reddit",
+   "volume": 40,
+   "our_pos": null
+  },
+  {
+   "keyword": "dhm supplement hangover",
+   "volume": 40,
+   "our_pos": 29
+  },
+  {
+   "keyword": "dihydromyricetin near me",
+   "volume": 40,
+   "our_pos": null
+  },
+  {
+   "keyword": "best hangover pills reddit",
+   "volume": 40,
+   "our_pos": null
+  },
+  {
+   "keyword": "cheers hangover pills walgreens",
+   "volume": 40,
+   "our_pos": null
+  },
+  {
+   "keyword": "where to buy cheers hangover pills",
+   "volume": 40,
+   "our_pos": null
+  },
+  {
+   "keyword": "does drinking water help prevent hangover",
+   "volume": 40,
+   "our_pos": null
+  },
+  {
+   "keyword": "drink before alcohol to prevent hangover",
+   "volume": 40,
+   "our_pos": null
+  },
+  {
+   "keyword": "foods to eat to prevent a hangover",
+   "volume": 40,
+   "our_pos": null
+  },
+  {
+   "keyword": "what to take before drinking alcohol to prevent hangover reddit",
+   "volume": 40,
+   "our_pos": null
+  },
+  {
+   "keyword": "things to prevent a hangover",
+   "volume": 40,
+   "our_pos": null
+  },
+  {
+   "keyword": "activated charcoal to prevent hangover",
+   "volume": 40,
+   "our_pos": null
+  },
+  {
+   "keyword": "prevent wine hangover",
+   "volume": 40,
+   "our_pos": null
+  },
+  {
+   "keyword": "what is the best way to prevent a hangover",
+   "volume": 40,
+   "our_pos": null
+  },
+  {
+   "keyword": "what helps with hangover anxiety",
+   "volume": 40,
+   "our_pos": null
+  },
+  {
+   "keyword": "xanax for hangover anxiety",
+   "volume": 40,
+   "our_pos": null
+  },
+  {
+   "keyword": "hydroxyzine for hangover anxiety reddit",
+   "volume": 40,
+   "our_pos": null
+  },
+  {
+   "keyword": "anxiety caused by hangover",
+   "volume": 40,
+   "our_pos": null
+  },
+  {
+   "keyword": "what helps hangover anxiety",
+   "volume": 40,
+   "our_pos": null
+  },
+  {
+   "keyword": "what causes hangover anxiety",
+   "volume": 40,
+   "our_pos": null
+  },
+  {
+   "keyword": "dihydromyricetin dosage for weight loss",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "dihydromyricetin powder",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "over ez hangover pills",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "partysmart hangover pills",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover pills cheers",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "cheers anti hangover pills",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "over ez: hangover pills",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "activated charcoal pills for hangover",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "cheers hangover pills ingredients",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "ez hangover pills",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover pills nearby",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "activated charcoal pills hangover",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover recovery pills",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "easy tomorrow hangover pills",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "thrive hangover pills",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "japanese anti hangover pills",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "alcohol hangover pills",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "can you prevent hangover",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to prevent a hangover before bed reddit",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "ibuprofen prevent hangover",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to prevent a hangover reddit",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "what can prevent a hangover",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to prevent hangover headaches",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "prevent hangover before drinking",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "to prevent a hangover",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "pre alcohol drink to prevent hangover",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "nac to prevent hangover",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "prevent a hangover before drinking",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "to prevent hangover",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "patch to prevent hangover",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "water to alcohol ratio to prevent hangover",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to prevent hangover before going to bed",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "patches to prevent hangover",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "medicine to prevent hangover",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "ibuprofen to prevent hangover",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to prevent hangover headache",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "does taking a shot of olive oil prevent hangover",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "what to eat when drunk to prevent hangover",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "prevent hangover headache",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to prevent a hangover headache",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to prevent weed hangover reddit",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "best vitamins to prevent hangover",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "can you prevent a hangover",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "how to prevent a hangover before going to bed",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "best vitamin to prevent hangover",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "anxiety hangover reddit",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "lorazepam for hangover anxiety reddit",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "alcohol hangover anxiety",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "anxiety alcohol hangover",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "xanax hangover anxiety",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "beta blockers hangover anxiety",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "beta-blockers hangover anxiety",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "anxiety during hangover",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "anxiety from alcohol hangover",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "alcohol anxiety hangover",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "magnesium for hangover anxiety",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "lorazepam for hangover anxiety",
+   "volume": 30,
+   "our_pos": null
+  },
+  {
+   "keyword": "hangover causes anxiety",
+   "volume": 30,
+   "our_pos": null
+  }
+ ],
+ "relevant_covered": [
+  {
+   "keyword": "what is dhm supplement",
+   "volume": 170,
+   "our_pos": 15
+  },
+  {
+   "keyword": "purple hangover pills",
+   "volume": 110,
+   "our_pos": 20
+  },
+  {
+   "keyword": "best dhm supplement",
+   "volume": 90,
+   "our_pos": 7
+  },
+  {
+   "keyword": "dhm supplement benefits",
+   "volume": 70,
+   "our_pos": 20
+  },
+  {
+   "keyword": "dhm hangover pills",
+   "volume": 70,
+   "our_pos": 16
+  },
+  {
+   "keyword": "flyby hangover pills",
+   "volume": 50,
+   "our_pos": 15
+  },
+  {
+   "keyword": "dhm supplement side effects",
+   "volume": 40,
+   "our_pos": 18
+  },
+  {
+   "keyword": "dihydromyricetin before or after drinking",
+   "volume": 40,
+   "our_pos": 6
+  },
+  {
+   "keyword": "dihydromyricetin dosage",
+   "volume": 30,
+   "our_pos": 5
+  }
+ ]
+}

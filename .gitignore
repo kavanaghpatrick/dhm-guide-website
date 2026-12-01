@@ -240,3 +240,10 @@ docs/site-consistency-audit-2026-07-08/screenshots/
 # Visual-inspection ground-truth captures + audit evidence (regenerable: node scripts/visual-truth.mjs)
 docs/compare-visual-fix-2026-07-08/
 docs/visual-inspection-process-2026-07-08/ground-truth/
+
+# Local-only artifacts (2026-12 cleanup)
+__pycache__/
+*.pyc
+docs/seo/indexnow-log.jsonl
+backups/
+encoding-backup*/
