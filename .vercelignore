@@ -1,0 +1,7 @@
+# `vercel build` lists every file under the project folder before it runs,
+# then stats each listed file again. Agent worktrees live under .claude/
+# (each with a full dist), so without this rule a local prebuilt deploy run
+# from this checkout walks all of them, and a worktree removed mid-deploy kills
+# the deploy with ENOENT (arcompare's Dec 6 2026 production failure, PR #540).
+# Nothing under .claude/ is a build input.
+.claude

@@ -180,10 +180,9 @@ EOF
 - Additional features
 
 #### 9. Test & Deploy
-- Run relevant tests
-- Deploy to preview (Vercel preview deployments)
-- Test 3-5 real scenarios
-- Deploy to production
+- Run relevant tests locally (`npm run build` runs the dist tests too)
+- Test 3-5 real scenarios on a local build (Vercel no longer builds previews)
+- Merge, then deploy to production with `scripts/vercel/deploy-prebuilt.sh` (merging alone changes nothing live)
 - Monitor for issues
 
 #### 10. Document Learnings
@@ -228,7 +227,7 @@ LESSON: Use platform features instead of custom solutions
 
 ### Technical Stack
 - **Framework**: Vite + React + Tailwind CSS
-- **Deployment**: Vercel (automatic deploys from main branch)
+- **Deployment**: Vercel, local prebuilt uploads only. `vercel.json` has `"ignoreCommand": "exit 0"`, so Vercel never builds from git (no production or preview builds; its builders bill by the minute). After merging to main, run `scripts/vercel/deploy-prebuilt.sh` (`--dry-run` to build and check without uploading). Never remove the ignoreCommand; `src/lib/__tests__/vercel-no-cloud-builds.test.js` guards it.
 - **Analytics**: PostHog (primary), GA4, Vercel Speed Insights
 - **CMS**: JSON-based blog posts in `/src/newblog/data/posts/`
 
@@ -312,12 +311,14 @@ git push origin fix/issue-description
 gh pr create --title "Fix: [description]" --body "[details]"
 ```
 
-### Vercel Preview Testing
+### Production Deploy (local prebuilt, Vercel never builds)
 ```bash
-# Deploy creates automatic preview
-git push origin branch-name
-# Vercel bot comments with preview URL
-# Test 3-5 URLs on preview before merging
+# After the PR is merged to main:
+scripts/vercel/deploy-prebuilt.sh --dry-run   # builds origin/main in a temp worktree + preflights
+scripts/vercel/deploy-prebuilt.sh             # same, then vercel deploy --prebuilt --prod --archive=tgz
+# Dry-run a PR branch before merging:
+DEPLOY_REF=origin/branch-name scripts/vercel/deploy-prebuilt.sh --dry-run
+# Regression watch: any git-sourced deployment that is not CANCELED means Vercel built something.
 ```
 
 ---
