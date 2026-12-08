@@ -77,7 +77,7 @@ export const NOTES = {
     short: 'NusaPure',
     suits: 'The lowest cost per milligram of DHM',
     verdict: (p) =>
-      `${p.pricePerServing} for a ${doseLabel(p)} serving, with ${p.servings} servings in the bottle. Nothing else here gives you DHM for less per milligram. The catch is history: ${n(p.reviews)} Amazon ratings, the fewest of the eight, so there is less buyer experience to go on.`,
+      `${p.pricePerServing} for a ${doseLabel(p)} serving, with ${p.servings} servings in the bottle. Nothing else here gives you DHM for less per milligram. The catch is history: ${n(p.reviews)} Amazon ratings, the fewest of the ${numberWord(topProducts.length)}, so there is less buyer experience to go on.`,
     skip: () =>
       `Skip it if you would pay a little more for a longer record. Double Wood is ${P[2].pricePerServing} a serving with ${n(P[2].reviews)} ratings.`,
   },
@@ -97,19 +97,11 @@ export const NOTES = {
     skip: () =>
       `Skip it if you already know DHM suits you. NusaPure gives you ${doseLabel(P[4])} for ${P[4].pricePerServing}.`,
   },
-  9: {
-    short: 'Fuller Health',
-    suits: 'People set on this particular formula. On value, the 1,000 mg products beat it',
-    verdict: (p) =>
-      `${doseLabel(p)} of DHM a serving for ${p.pricePerServing}, which is ${usd(costPer1000(p))} per 1,000 mg. The only other component listed is "GABA support", with no ingredient or amount named, so it is hard to say what the extra money buys. At ${p.price} it is the most expensive bottle on the list, and the only one here without free shipping.`,
-    skip: () =>
-      `Skip it if you are buying on value. Double Wood gives you more DHM per serving for ${P[2].pricePerServing}.`,
-  },
   10: {
     short: 'DHM Depot',
-    suits: 'A small dose of plain DHM, from the cheapest bottle here',
+    suits: 'A small dose of plain DHM, from one of the cheapest bottles here',
     verdict: (p) =>
-      `The highest Amazon average on the list, ${Number(p.rating).toFixed(1)} from ${n(p.reviews)} ratings, and the cheapest bottle at ${p.price}. It is sold under the Double Wood Supplements name. The dose is the catch: ${doseLabel(p)} a serving, so a 1,000 mg dose costs ${usd(costPer1000(p))}, against ${P[2].pricePerServing} for Double Wood’s own 1,000 mg product.`,
+      `The highest Amazon average on the list, ${Number(p.rating).toFixed(1)} from ${n(p.reviews)} ratings, and one of the cheapest bottles at ${p.price}. It is sold under the Double Wood Supplements name. The dose is the catch: ${doseLabel(p)} a serving, so a 1,000 mg dose costs ${usd(costPer1000(p))}, against ${P[2].pricePerServing} for Double Wood’s own 1,000 mg product.`,
     skip: () => 'Skip it if you want a full 1,000 mg in a single serving. Double Wood sells that for less per milligram.',
   },
 }

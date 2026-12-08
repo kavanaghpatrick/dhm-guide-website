@@ -142,6 +142,10 @@ export default function ProductCardModern({ product, index, experimentKey, isWin
 
       <a
         className="btn btn-cta btn-block mt-auto"
+        // Inline 48px: calculator-enhancements.css has an unlayered 44px mobile
+        // rule that outranks layered utilities, and this card renders on pages
+        // (home) outside the Reviews page-scoped 48px <style>.
+        style={{ minHeight: 48 }}
         href={buildAffiliateUrl(product.affiliateLink, {
           componentId,
           experimentKey,

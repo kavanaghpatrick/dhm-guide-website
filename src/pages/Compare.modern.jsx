@@ -54,7 +54,6 @@ const MATCHUPS = [
   { title: 'Double Wood vs Cheers Restore', slug: 'double-wood-vs-cheers-restore-dhm-comparison-2025' },
   { title: 'Flyby vs No Days Wasted', slug: 'flyby-vs-no-days-wasted-complete-comparison-2025' },
   { title: 'No Days Wasted vs DHM Depot', slug: 'no-days-wasted-vs-dhm-depot-comparison-2025' },
-  { title: 'Double Wood vs Fuller Health', slug: 'double-wood-vs-fuller-health-after-party-comparison-2025' },
 ]
 
 function writeSelectionToUrl(ids) {
@@ -136,12 +135,24 @@ export default function CompareModern() {
     { label: 'Who it suits', text: true, cell: (p) => NOTES[p.id]?.suits ?? '' },
   ]
 
+  // Best overall among the picked products = the /reviews ranking score.
+  const bestOverall = picked.length > 1 ? picked.reduce((a, b) => (b.score > a.score ? b : a)) : null
+
   const value = picked.length > 1 ? bestOf(costPer1000, 'min') : null
   const rated = picked.length > 1 ? bestOf(rating, 'max') : null
   const popular = picked.length > 1 ? bestOf(reviewCount, 'max') : null
 
   return (
     <div className="theme-modern" data-money="compare">
+      {/* 48px touch targets for affiliate CTAs (Pattern #12) and the best-overall
+          column marker. Scoped <style> because money-pages.css belongs to another
+          workstream. */}
+      <style>{`
+        main .theme-modern[data-money="compare"] .btn-cta,
+        main .theme-modern[data-money="compare"] .m-textlink { min-height: 48px; }
+        main .theme-modern[data-money="compare"] .m-ctable thead th.is-best-col { background-color: var(--color-accent-soft); }
+        main .theme-modern[data-money="compare"] .m-bestlabel { display: block; margin-bottom: var(--space-1); }
+      `}</style>
       <div className="m-shell m-shell--wide">
         <div className="m-head" data-testid="compare-hero-modern">
           <p className="m-eyebrow t-label">Comparison tool</p>
@@ -213,7 +224,15 @@ export default function CompareModern() {
                   <tr>
                     <th scope="col"><span className="m-sr">Measure</span></th>
                     {picked.map((p, i) => (
-                      <th key={p.id} scope="col">
+                      <th
+                        key={p.id}
+                        scope="col"
+                        className={bestOverall?.id === p.id ? 'is-best-col' : undefined}
+                        data-testid={bestOverall?.id === p.id ? 'compare-best-overall' : undefined}
+                      >
+                        {bestOverall?.id === p.id && (
+                          <span className="m-label m-bestlabel">Best overall</span>
+                        )}
                         <span className="m-colname">{p.name}</span>
                         <AmazonLink
                           product={p}
@@ -296,8 +315,9 @@ export default function CompareModern() {
               ))}
             </div>
             <p className="m-small">
-              These only judge the products you picked. For our pick across all eight and
-              the reasoning behind it, read the <Link to="/reviews">DHM supplement reviews</Link>.
+              These only judge the products you picked. For our pick across all{' '}
+              {numberWord(topProductsData.length)} and the reasoning behind it, read the{' '}
+              <Link to="/reviews">DHM supplement reviews</Link>.
             </p>
           </section>
         )}
@@ -322,6 +342,11 @@ export default function CompareModern() {
             effectiveness.
             Human research on DHM is thin, and none of it shows that one brand works better
             than another. For dose and timing, see the <Link to="/guide">DHM guide</Link>.
+          </p>
+          <p>
+            &ldquo;Best overall&rdquo; marks the highest-ranked of your picks in our{' '}
+            <Link to="/reviews">DHM supplement reviews</Link>, which explain the full
+            ranking and what to expect from DHM.
           </p>
         </section>
 

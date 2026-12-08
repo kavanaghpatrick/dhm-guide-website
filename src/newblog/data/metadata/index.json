@@ -2382,9 +2382,9 @@
   },
   {
     "id": "dhm-medication-interactions-safety-guide-2025",
-    "title": "DHM Safety with Common Medications: Complete Interaction Guide",
+    "title": "DHM and Prescription Drugs: What's Known About Interactions",
     "slug": "dhm-medication-interactions-safety-guide-2025",
-    "excerpt": "Essential medical safety guide for DHM and prescription drug interactions. Comprehensive analysis of blood thinners, antidepressants, diabetes medications, birth control, and heart medications with DHM supplementation protocols.",
+    "excerpt": "No study in people has tested DHM alongside prescription drugs. Here's what the lab research found, why blood thinners, sedatives, diabetes drugs and narrow-margin medicines need extra care, and what to ask your pharmacist.",
     "date": "2025-07-05",
     "author": "DHM Guide Team",
     "tags": [
@@ -2400,7 +2400,7 @@
       "heart medications"
     ],
     "image": "/images/dhm-medication-interactions-safety-guide-2025-hero.webp",
-    "readTime": 16
+    "readTime": 17
   },
   {
     "id": "dhm-women-hormonal-considerations-safety-2025",
@@ -11316,7 +11316,7 @@
   },
   {
     "id": 15946393,
-    "title": "Alcohol and Sleep Apnea: Why Drinking Makes Snoring Worse",
+    "title": "Alcohol and Sleep Apnea: How Drinking Worsens Breathing at Night",
     "slug": "alcohol-and-sleep-apnea",
     "excerpt": "How alcohol relaxes your airway and worsens sleep apnea and snoring, what the research shows, how to drink more safely with CPAP, and when to get a sleep test.",
     "date": "2026-11-26",
@@ -14659,6 +14659,3486 @@
       "dhm"
     ],
     "readTime": 19,
+    "image": null
+  },
+  {
+    "id": 20481137,
+    "title": "Acamprosate and Alcohol: What Happens If You Drink on Campral",
+    "slug": "acamprosate-and-alcohol",
+    "excerpt": "Drinking on acamprosate won't make you sick — it's not Antabuse. How Campral works on glutamate and cravings, and why you keep taking it after a lapse.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "acamprosate and alcohol",
+      "campral",
+      "alcohol recovery",
+      "medication safety",
+      "naltrexone",
+      "cravings"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 93120347,
+    "title": "Albuterol and Alcohol: Drinking With an Inhaler in Your Pocket",
+    "slug": "albuterol-and-alcohol",
+    "excerpt": "Can you drink while using albuterol? Why the combo is usually low risk, how alcohol itself can trigger asthma, and when to skip drinking entirely.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "albuterol and alcohol",
+      "asthma and alcohol",
+      "medication safety",
+      "alcohol intolerance",
+      "wine and asthma"
+    ],
+    "readTime": 15,
+    "image": null
+  },
+  {
+    "id": 84417418,
+    "title": "Alcohol and Psoriasis: How Drinking Triggers Flares",
+    "slug": "alcohol-and-psoriasis",
+    "excerpt": "How alcohol triggers psoriasis flares, the inflammation behind it, why drinking on methotrexate is risky, and what happens to skin when you quit.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "psoriasis and alcohol",
+      "alcohol and psoriasis",
+      "psoriasis flare",
+      "methotrexate and alcohol",
+      "skin health",
+      "dhm"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 48219481,
+    "title": "Amiodarone and Alcohol: Liver Load on a Long-Haul Heart Drug",
+    "slug": "amiodarone-and-alcohol",
+    "excerpt": "Amiodarone stays in your body for months, so there's no alcohol-free window to wait for. How drinking stacks liver risk and masks the drug's toxicity.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "amiodarone and alcohol",
+      "atrial fibrillation",
+      "heart medications",
+      "medication safety",
+      "liver health"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 20811208,
+    "title": "Antabuse and Alcohol: What the Disulfiram Reaction Feels Like",
+    "slug": "antabuse-and-alcohol",
+    "excerpt": "Drinking on Antabuse triggers a fast, miserable reaction by design. How the acetaldehyde buildup works, hidden alcohol traps, and how long the risk lasts.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "antabuse and alcohol",
+      "disulfiram",
+      "alcohol use disorder",
+      "medication safety",
+      "acetaldehyde"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 15141991,
+    "title": "Apple Cider Vinegar for Hangovers: Hype vs Evidence",
+    "slug": "apple-cider-vinegar-for-hangover",
+    "excerpt": "Does apple cider vinegar help a hangover? Why there's no direct evidence, the one blood sugar angle, and why ACV can make nausea and heartburn worse.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "apple cider vinegar hangover",
+      "hangover remedies",
+      "hangover myths",
+      "hangover nausea",
+      "dhm"
+    ],
+    "readTime": 10,
+    "image": null
+  },
+  {
+    "id": 21512081,
+    "title": "Artichoke Extract for Liver and Bile: What Studies Show",
+    "slug": "artichoke-extract-for-liver",
+    "excerpt": "Artichoke extract has real randomized-trial data for fatty liver: lower liver enzymes and better ultrasound findings. The studies, dose, and limits.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "artichoke extract",
+      "liver health",
+      "fatty liver",
+      "bile flow",
+      "liver supplements"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 73418256,
+    "title": "Azathioprine and Alcohol: IBD and Transplant Drinking Rules",
+    "slug": "azathioprine-and-alcohol",
+    "excerpt": "Can you drink on azathioprine (Imuran)? How liver, pancreas, and blood-count risks stack with alcohol, IBD flare advice, transplant rules, and warning signs.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "azathioprine and alcohol",
+      "imuran",
+      "inflammatory bowel disease",
+      "transplant medications",
+      "medication safety"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 27419083,
+    "title": "Banana Bag Oral Solution Review: The Hospital Drip, Drinkable?",
+    "slug": "banana-bag-oral-solution-review",
+    "excerpt": "A banana bag oral solution review: what the hospital banana bag really is, what drinkable versions contain, and how they stack up to Liquid IV.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "banana bag",
+      "oral banana bag",
+      "hangover drinks",
+      "electrolytes",
+      "b vitamins",
+      "brand review"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 73915264,
+    "title": "BeatBox Hangover: The Party Punch That Punches Back",
+    "slug": "beatbox-hangover",
+    "excerpt": "Why BeatBox hangovers hit so hard: one carton is about three drinks, plus sugar, heat, and festival dehydration. How it compares and how to pace it.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "beatbox hangover",
+      "party punch",
+      "festival drinking",
+      "standard drinks",
+      "hangover prevention",
+      "dhm"
+    ],
+    "readTime": 13,
+    "image": null
+  },
+  {
+    "id": 84417521,
+    "title": "Bedwetting After Drinking: Why Adults Wet the Bed When Drunk",
+    "slug": "bedwetting-after-drinking",
+    "excerpt": "Why adults wet the bed after drinking: alcohol floods your bladder and silences the wake-up signal. It's more common than you think, and it's fixable.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "bedwetting after drinking",
+      "adult bedwetting",
+      "alcohol and ADH",
+      "nocturnal enuresis",
+      "alcohol and sleep",
+      "dhm"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 53452094,
+    "title": "Beef Liver Supplements: Nutrient Powerhouse or Trend?",
+    "slug": "beef-liver-supplements",
+    "excerpt": "Beef liver supplements are a real nutrient source — B12, retinol, copper, heme iron — but they don't 'fix' your liver, and the vitamin A math has limits.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "beef liver supplements",
+      "desiccated liver",
+      "vitamin a",
+      "ancestral diet",
+      "organ supplements",
+      "liver health"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 93120427,
+    "title": "Benzonatate and Alcohol: Can You Drink on Tessalon Perles?",
+    "slug": "benzonatate-and-alcohol",
+    "excerpt": "Can you drink on benzonatate (Tessalon Perles)? How the cough capsule's sedation stacks with alcohol, the numbing-capsule danger, and how long to wait.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "benzonatate and alcohol",
+      "tessalon perles",
+      "cough medicine",
+      "medication safety",
+      "sedation",
+      "dhm"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 15930241,
+    "title": "Berberine for Fatty Liver: Metabolic Fix or Hype?",
+    "slug": "berberine-for-fatty-liver",
+    "excerpt": "Berberine is pitched as a metabolic fix for fatty liver. What human trials show about liver fat and enzymes, how to dose it, and who should skip it.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "berberine for fatty liver",
+      "berberine",
+      "fatty liver",
+      "insulin resistance",
+      "liver health",
+      "supplement safety"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 15981207,
+    "title": "Best Wine for No Hangover: What to Pick and What to Skip",
+    "slug": "best-wine-for-no-hangover",
+    "excerpt": "Which wines are least likely to leave you hungover? Why dry beats sweet, why alcohol percentage matters more than color, and whether natural wine helps.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "best wine for no hangover",
+      "wine hangover",
+      "sulfites",
+      "congeners",
+      "hangover prevention",
+      "dhm"
+    ],
+    "readTime": 13,
+    "image": null
+  },
+  {
+    "id": 98120841,
+    "title": "Biktarvy and Alcohol: The Reassuring Answer for HIV Treatment",
+    "slug": "biktarvy-and-alcohol",
+    "excerpt": "Can you drink on Biktarvy? Why there's no meaningful alcohol interaction, why missed doses are the real risk, and what matters for your liver.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "biktarvy and alcohol",
+      "hiv medication",
+      "medication safety",
+      "liver health",
+      "dhm"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 15931459,
+    "title": "BIOLYTE Review: Is the 'IV in a Bottle' Real?",
+    "slug": "biolyte-review",
+    "excerpt": "A BIOLYTE review: what the 'IV in a bottle' slogan really means, the 6.5 teaspoons of sugar on the label, and how it compares to Pedialyte.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "biolyte review",
+      "electrolyte drinks",
+      "hangover hydration",
+      "iv in a bottle",
+      "brand review",
+      "rehydration"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 15929261,
+    "title": "BIOLYTE vs Liquid IV: The 'IV in a Bottle' Face-Off",
+    "slug": "biolyte-vs-liquid-iv",
+    "excerpt": "BIOLYTE vs Liquid IV, compared: how each 'IV in a bottle' works, electrolytes and sugar side by side, cost per use, and which suits a hangover.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "biolyte vs liquid iv",
+      "liquid iv vs biolyte",
+      "biolyte",
+      "liquid iv",
+      "electrolyte drinks",
+      "hangover hydration"
+    ],
+    "readTime": 14,
+    "image": null
+  },
+  {
+    "id": 19271942,
+    "title": "Birth Control and Alcohol: Does Drinking Make the Pill Fail?",
+    "slug": "birth-control-and-alcohol",
+    "excerpt": "Alcohol doesn't break down birth control hormones. The real risks are vomiting soon after your pill and forgetting doses — here's exactly what to do.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "birth control and alcohol",
+      "the pill",
+      "contraception",
+      "medication safety",
+      "vomiting window",
+      "dhm"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 41730926,
+    "title": "Blood in Urine After Drinking Alcohol: What It Means",
+    "slug": "blood-in-urine-after-drinking",
+    "excerpt": "Why you might see blood in your urine after drinking, what alcohol reveals rather than causes, red urine that isn't blood, and when to get checked.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "blood in urine after drinking",
+      "hematuria",
+      "alcohol and kidneys",
+      "kidney stones",
+      "hangover symptoms"
+    ],
+    "readTime": 15,
+    "image": null
+  },
+  {
+    "id": 15928460,
+    "title": "Bloodshot Eyes After Drinking: Why Alcohol Makes Your Eyes Red",
+    "slug": "bloodshot-eyes-after-drinking",
+    "excerpt": "Why alcohol leaves your eyes bloodshot, how to clear the redness fast, the red-vs-yellow eyes distinction that actually matters, and how to prevent it.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "bloodshot eyes after drinking",
+      "alcohol and eyes",
+      "hangover symptoms",
+      "red eyes",
+      "dehydration",
+      "dhm"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 70028885,
+    "title": "Bloody Mary for a Hangover: Cure, Myth, or Delay Tactic?",
+    "slug": "bloody-mary-for-hangover",
+    "excerpt": "Does a bloody mary cure a hangover? The tomato juice and salt help, but the vodka only delays symptoms. Verdict plus better morning drinks.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "bloody mary hangover",
+      "hair of the dog",
+      "hangover cure myths",
+      "tomato juice",
+      "electrolytes",
+      "dhm"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 15931517,
+    "title": "Blowfish Wingman Review: The Aspirin Brand Tries DHM",
+    "slug": "blowfish-wingman-review",
+    "excerpt": "Blowfish Wingman review: what's in the aspirin brand's DHM capsule, how it compares with Cheers and No Days Wasted, and whether to stack it with Blowfish.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "blowfish wingman",
+      "blowfish review",
+      "hangover supplements",
+      "dhm",
+      "brand review"
+    ],
+    "readTime": 14,
+    "image": null
+  },
+  {
+    "id": 19274512,
+    "title": "Blurry Vision After Drinking: Causes and When to Worry",
+    "slug": "blurry-vision-after-drinking",
+    "excerpt": "Why alcohol blurs or doubles your vision, why it can linger into the hangover, the methanol red flag, and the signs that mean you should get medical help.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "blurry vision after drinking",
+      "alcohol and eyes",
+      "hangover symptoms",
+      "methanol poisoning",
+      "low blood sugar",
+      "dhm"
+    ],
+    "readTime": 13,
+    "image": null
+  },
+  {
+    "id": 15929318,
+    "title": "BodyArmor for Hangover: Coconut Water Base, Real Help?",
+    "slug": "body-armor-for-hangover",
+    "excerpt": "Does BodyArmor help a hangover? Why its high-potassium, low-sodium mix falls short, how Lyte and Prime compare, and what to drink instead.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "body armor for hangover",
+      "electrolytes",
+      "hydration",
+      "hangover drinks",
+      "hangover",
+      "dhm"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 58204127,
+    "title": "Brilinta and Alcohol: Drinking After a Stent or Heart Attack",
+    "slug": "brilinta-and-alcohol",
+    "excerpt": "Can you drink on Brilinta? Why bleeding risk stacks with aspirin and alcohol, what to take for a hangover, and the bleeding signs that need a doctor.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "brilinta and alcohol",
+      "ticagrelor",
+      "blood thinners",
+      "heart attack recovery",
+      "medication safety"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 15930418,
+    "title": "Bruising After Drinking: Why Alcohol Causes Mystery Bruises",
+    "slug": "bruising-after-drinking",
+    "excerpt": "Why you wake up with bruises after drinking: alcohol's effect on platelets, bumps you don't remember, risky medicine combos, and when it points to your liver.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "bruising after drinking",
+      "alcohol and bruising",
+      "alcohol and platelets",
+      "blood thinners",
+      "alcohol and liver",
+      "hangover symptoms"
+    ],
+    "readTime": 17,
+    "image": null
+  },
+  {
+    "id": 93120487,
+    "title": "Budesonide and Alcohol: Why the Form You Take Changes the Answer",
+    "slug": "budesonide-and-alcohol",
+    "excerpt": "Can you drink on budesonide? Why inhaled, nasal, and oral Crohn's/UC forms carry different risks, and when the real issue is your gut, not the drug.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "budesonide and alcohol",
+      "corticosteroids and alcohol",
+      "crohn's disease",
+      "ulcerative colitis",
+      "medication safety",
+      "liver health"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 61837425,
+    "title": "Burning When You Pee After Drinking: Irritation or Infection?",
+    "slug": "burning-pee-after-drinking",
+    "excerpt": "Why it burns when you pee after drinking alcohol, how to tell bladder irritation from a UTI or STI, what helps the morning after, and when to get tested.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "burning urination after drinking",
+      "burning pee",
+      "bladder irritation",
+      "uti",
+      "dehydration"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 52611900,
+    "title": "BuzzBallz Hangover: Why One Ball Hits Like Two Drinks",
+    "slug": "buzzballz-hangover",
+    "excerpt": "Why BuzzBallz hangovers hit so hard: one 200 ml ball at 15% ABV is about 1.7 standard drinks that taste like juice. The math and how to pace them.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "buzzballz hangover",
+      "ready-to-drink cocktails",
+      "standard drinks",
+      "hangover prevention",
+      "dhm"
+    ],
+    "readTime": 10,
+    "image": null
+  },
+  {
+    "id": 98124417,
+    "title": "Captain Morgan Hangover: Spiced Rum's Congener Double-Hit",
+    "slug": "captain-morgan-hangover",
+    "excerpt": "Why Captain and Coke has a rough reputation: heavy home pours, sweet spiced rum that hides the alcohol, cola caffeine, rum congeners, and smarter habits.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "captain morgan hangover",
+      "spiced rum hangover",
+      "rum hangover",
+      "congeners",
+      "rum and coke",
+      "dhm"
+    ],
+    "readTime": 10,
+    "image": null
+  },
+  {
+    "id": 64173958,
+    "title": "Carafate and Alcohol: Protecting an Ulcer You Keep Splashing",
+    "slug": "carafate-and-alcohol",
+    "excerpt": "Can you drink on Carafate? Why sucralfate works like a bandage, how alcohol slows ulcer healing, the empty-stomach dose timing, and when to see a doctor.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "carafate and alcohol",
+      "sucralfate",
+      "stomach ulcer",
+      "medication safety",
+      "dhm"
+    ],
+    "readTime": 14,
+    "image": null
+  },
+  {
+    "id": 19284511,
+    "title": "Carbamazepine (Tegretol) and Alcohol: Enzyme Wars Explained",
+    "slug": "carbamazepine-and-alcohol",
+    "excerpt": "Can you drink on carbamazepine? Why chronic drinking lowers your levels, a binge can raise them, what it means for seizures, and the blood tests that matter.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "carbamazepine and alcohol",
+      "tegretol and alcohol",
+      "seizure medication",
+      "medication safety",
+      "drug interactions"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 61847203,
+    "title": "Carbidopa-Levodopa and Alcohol: Parkinson's and the Evening Glass",
+    "slug": "carbidopa-levodopa-and-alcohol",
+    "excerpt": "Can you drink on carbidopa-levodopa? Why falls are the real risk, how alcohol affects blood pressure, dose timing, and sleep, and when to call a doctor.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "carbidopa levodopa and alcohol",
+      "parkinson's disease",
+      "sinemet",
+      "medication safety",
+      "falls prevention",
+      "dhm"
+    ],
+    "readTime": 13,
+    "image": null
+  },
+  {
+    "id": 19281208,
+    "title": "Casamigos Hangover: Does the Celebrity Tequila Hit Different?",
+    "slug": "casamigos-hangover",
+    "excerpt": "Why Casamigos gets blamed for rough mornings: what 100% agave really means, the additive debate, how it compares with Don Julio and 818, and smarter drinking.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "casamigos hangover",
+      "tequila hangover",
+      "tequila additives",
+      "celebrity tequila",
+      "dhm"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 15928212,
+    "title": "Cheers Restore Alternatives: 6 Products That Do the Same Job",
+    "slug": "cheers-alternatives",
+    "excerpt": "Looking for a Cheers Restore alternative? Six DHM products compared on DHM per dollar, ingredients and real evidence, plus non-DHM options.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "cheers alternatives",
+      "cheers restore",
+      "dhm supplements",
+      "hangover supplements",
+      "dhm price comparison"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 98120911,
+    "title": "Choline and Alcohol: The Liver Nutrient Drinking Depletes",
+    "slug": "choline-and-alcohol",
+    "excerpt": "Is it safe to take choline and drink? Yes. The real story is how regular drinking strains the liver pathways choline supports, and what to do about it.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "choline and alcohol",
+      "choline",
+      "liver health",
+      "fatty liver",
+      "supplements",
+      "nutrition"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 53452199,
+    "title": "Choline for Fatty Liver: The Deficiency Connection",
+    "slug": "choline-for-fatty-liver",
+    "excerpt": "Choline deficiency directly causes fatty liver by stalling VLDL fat export. Who's actually deficient, how much you need, and what supplements can't do.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "choline for fatty liver",
+      "choline deficiency",
+      "fatty liver disease",
+      "nafld",
+      "phosphatidylcholine",
+      "liver health"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 19281207,
+    "title": "Codeine and Alcohol: Cough Syrup, Painkillers, and Real Risks",
+    "slug": "codeine-and-alcohol",
+    "excerpt": "Mixing codeine and alcohol slows your breathing, and CYP2D6 genetics make the same dose far more dangerous for some people. What to know before drinking.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "codeine and alcohol",
+      "tylenol 3 and alcohol",
+      "opioid safety",
+      "cough syrup",
+      "medication safety"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 53452088,
+    "title": "Coffee and Liver Health: The Strongest Evidence in the Field",
+    "slug": "coffee-and-liver-health",
+    "excerpt": "Coffee drinkers show consistently lower rates of cirrhosis and liver cancer in large studies. How strong is that evidence really — and does decaf count?",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "coffee and liver health",
+      "coffee",
+      "liver health",
+      "cirrhosis",
+      "liver cancer",
+      "decaf coffee"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 91238457,
+    "title": "Cold Sore After Drinking: Why Alcohol Triggers Outbreaks",
+    "slug": "cold-sores-after-drinking",
+    "excerpt": "Why a cold sore shows up after drinking: alcohol's short immune dip, plus sleep loss, stress and sun. How to treat it early and prevent the next one.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "cold sores after drinking",
+      "cold sore triggers",
+      "alcohol and immune system",
+      "herpes simplex",
+      "dhm"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 19283507,
+    "title": "Contrave and Alcohol: Seizure Risk Meets Weight-Loss Goals",
+    "slug": "contrave-and-alcohol",
+    "excerpt": "Can you drink on Contrave? Why bupropion raises seizure risk with alcohol, why naltrexone makes drinks feel flat, and what it means for weight loss.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "contrave and alcohol",
+      "bupropion",
+      "naltrexone",
+      "weight loss medication",
+      "medication safety"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 77337748,
+    "title": "Cure Hydration Review: Coconut Water ORS, Tested",
+    "slug": "cure-hydration-review",
+    "excerpt": "A Cure Hydration review: the no-added-sugar coconut water formula, how it stacks up against Liquid IV, and whether it earns a spot after a night out.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "cure hydration",
+      "electrolyte powder review",
+      "oral rehydration solution",
+      "hangover hydration",
+      "brand review"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 52611901,
+    "title": "Cutwater Hangover: Canned Cocktails Are Stronger Than You Think",
+    "slug": "cutwater-hangover",
+    "excerpt": "Why Cutwater canned cocktails cause rough hangovers: ABV by flavor, how one can compares to shots and hard seltzers, and how to drink them without paying for it.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "cutwater hangover",
+      "canned cocktails",
+      "ready to drink cocktails",
+      "hard seltzer",
+      "hangover prevention",
+      "dhm"
+    ],
+    "readTime": 13,
+    "image": null
+  },
+  {
+    "id": 15940244,
+    "title": "Dandelion Root for Liver Detox: Tradition vs Evidence",
+    "slug": "dandelion-root-for-liver",
+    "excerpt": "Dandelion root is in every liver cleanse, but the human evidence is nearly zero. What the animal data shows, real safety concerns, and better-studied options.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "dandelion root for liver",
+      "liver detox",
+      "liver cleanse myths",
+      "herbal supplements",
+      "liver health"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 30561284,
+    "title": "Dark Urine After Drinking Alcohol: Dehydration or Worse?",
+    "slug": "dark-urine-after-drinking",
+    "excerpt": "Why urine turns dark after drinking, the color ladder from amber (dehydration) to cola (red flag), how to rehydrate properly, and when to see a doctor.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "dark urine after drinking",
+      "alcohol and dehydration",
+      "hangover symptoms",
+      "rhabdomyolysis",
+      "urine color",
+      "dhm"
+    ],
+    "readTime": 16,
+    "image": null
+  },
+  {
+    "id": "dhm-and-nac-stack",
+    "title": "DHM and NAC Together: The Liver Stack Explained",
+    "slug": "dhm-and-nac-stack",
+    "excerpt": "How to stack DHM and NAC: DHM before drinking, NAC the morning after. Exact timing, study-matched doses, what to add, and when it's overkill.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "DHM and NAC",
+      "DHM NAC stack",
+      "NAC timing alcohol",
+      "liver supplement stack",
+      "hangover supplements"
+    ],
+    "readTime": 10,
+    "image": null
+  },
+  {
+    "id": 64903997,
+    "title": "Dicyclomine (Bentyl) and Alcohol: IBS Meds and Your Next Drink",
+    "slug": "dicyclomine-and-alcohol",
+    "excerpt": "Can you drink on dicyclomine (Bentyl)? How the drowsiness stacks with alcohol, why drinking flares IBS anyway, dose timing, and gut-friendlier drink choices.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "dicyclomine and alcohol",
+      "bentyl and alcohol",
+      "IBS",
+      "medication safety",
+      "digestive health",
+      "dhm"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 73418259,
+    "title": "Digoxin and Alcohol: Old Drug, Narrow Window, Real Stakes",
+    "slug": "digoxin-and-alcohol",
+    "excerpt": "Can you drink on digoxin? Why dehydration and low potassium after drinking can push levels toxic, the yellow-vision warning sign, and advice for seniors.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "digoxin and alcohol",
+      "lanoxin",
+      "heart medication",
+      "medication safety",
+      "atrial fibrillation"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 19283745,
+    "title": "Diltiazem and Alcohol: Heart-Rate Meds and Happy Hour",
+    "slug": "diltiazem-and-alcohol",
+    "excerpt": "Can you drink on diltiazem? Why the combination drops blood pressure, why alcohol triggers AFib on its own, and the warning signs that need a doctor.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "diltiazem and alcohol",
+      "calcium channel blockers",
+      "atrial fibrillation",
+      "blood pressure medication",
+      "medication safety",
+      "heart health"
+    ],
+    "readTime": 13,
+    "image": null
+  },
+  {
+    "id": 15931287,
+    "title": "Does a Shower Help a Hangover? Hot vs Cold",
+    "slug": "does-a-shower-help-a-hangover",
+    "excerpt": "A shower can make a hangover feel much more manageable, but it doesn't sober you up. What hot, cold, and contrast showers actually do, and when to be careful.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "does a shower help a hangover",
+      "hangover",
+      "cold shower",
+      "hot shower",
+      "hangover remedies",
+      "dhm"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 17364582,
+    "title": "Does Sugar Make Hangovers Worse? The Sweet-Drink Effect",
+    "slug": "does-sugar-make-hangovers-worse",
+    "excerpt": "Sugar doesn't cause hangovers, but sugary drinks make them worse: hidden alcohol, faster drinking, and an overnight blood sugar crash. How to drink sweet smarter.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "does sugar make hangovers worse",
+      "sugary drinks hangover",
+      "blood sugar crash",
+      "sweet cocktails",
+      "hangover prevention",
+      "dhm"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 52837520,
+    "title": "Does Throwing Up Help a Hangover? What Vomiting Actually Does",
+    "slug": "does-throwing-up-help-a-hangover",
+    "excerpt": "Why vomiting only helps before alcohol is absorbed, why you feel better afterward anyway, why forcing it is dangerous, and the signs that need a doctor.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "does throwing up help a hangover",
+      "hangover",
+      "vomiting after drinking",
+      "alcohol poisoning",
+      "hangover nausea",
+      "stomach health"
+    ],
+    "readTime": 14,
+    "image": null
+  },
+  {
+    "id": 63741208,
+    "title": "Donepezil and Alcohol: A Caregiver's Guide to Aricept Safety",
+    "slug": "donepezil-and-alcohol",
+    "excerpt": "Can someone on donepezil (Aricept) drink? Why alcohol works against the drug, the real risks of confusion and falls, and how caregivers can handle it.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "donepezil and alcohol",
+      "aricept",
+      "alzheimers",
+      "medication safety",
+      "caregiving",
+      "seniors"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 26120823,
+    "title": "Drip Drop Review: Medical-Grade ORS or Marketing?",
+    "slug": "drip-drop-review",
+    "excerpt": "A Drip Drop review: what an oral rehydration solution is, how it compares with sports drinks, and whether it earns its premium price.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "drip drop review",
+      "oral rehydration solution",
+      "electrolyte powder",
+      "hangover hydration",
+      "brand review"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 50100092,
+    "title": "Dry Heaving After Drinking: How to Stop It When Nothing Comes Up",
+    "slug": "dry-heaving-after-drinking",
+    "excerpt": "Why you dry heave after drinking when your stomach is empty, a step-by-step protocol to stop the retching, and the warning signs that need a doctor.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "dry heaving after drinking",
+      "hangover nausea",
+      "retching",
+      "alcohol and stomach",
+      "hangover remedies",
+      "dhm"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 48201175,
+    "title": "Dupixent and Alcohol: Good News for Eczema and Asthma Patients",
+    "slug": "dupixent-and-alcohol",
+    "excerpt": "Can you drink on Dupixent? Why this biologic has no known alcohol interaction, why alcohol still flares eczema and asthma, and injection-day timing.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "dupixent and alcohol",
+      "dupilumab",
+      "eczema and alcohol",
+      "biologics and alcohol",
+      "medication safety",
+      "dhm"
+    ],
+    "readTime": 16,
+    "image": null
+  },
+  {
+    "id": 41353670,
+    "title": "Dutasteride and Alcohol: Can You Drink on Avodart?",
+    "slug": "dutasteride-and-alcohol",
+    "excerpt": "Can you drink on dutasteride (Avodart)? How alcohol overlaps with its effects on DHT, hair, the prostate and libido, and why its months-long half-life matters.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "dutasteride and alcohol",
+      "avodart",
+      "finasteride",
+      "hair loss",
+      "prostate",
+      "medication safety"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 84417529,
+    "title": "Ear Pain After Drinking Alcohol: 5 Real Causes",
+    "slug": "ear-pain-after-drinking",
+    "excerpt": "Why your ears hurt after drinking: eustachian tube congestion, jaw clenching, referred throat pain, loud noise, and the rare lymph-node warning sign.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "ear pain after drinking",
+      "eustachian tube",
+      "tmj",
+      "teeth grinding",
+      "hangover symptoms",
+      "dhm"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 61208437,
+    "title": "Eggnog Hangover: The Heaviest Holiday Morning After",
+    "slug": "eggnog-hangover",
+    "excerpt": "Why spiked eggnog hangovers feel so heavy, how much booze is really in a cup, how it compares with mulled wine and champagne, and lighter ways to drink it.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "eggnog hangover",
+      "holiday drinking",
+      "spiked eggnog",
+      "congeners",
+      "hangover prevention",
+      "dhm"
+    ],
+    "readTime": 13,
+    "image": null
+  },
+  {
+    "id": 57284913,
+    "title": "Entresto and Alcohol: Heart Failure and the Drinking Question",
+    "slug": "entresto-and-alcohol",
+    "excerpt": "Can you drink on Entresto? Why the combination drops blood pressure, what alcohol does to a weakened heart, and the warning signs that need your cardiologist.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "entresto and alcohol",
+      "sacubitril valsartan",
+      "heart failure",
+      "medication safety",
+      "blood pressure"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 52961847,
+    "title": "Fainting After Drinking Alcohol: Why People Pass Out Cold",
+    "slug": "fainting-after-drinking",
+    "excerpt": "Why alcohol can make you faint, how a simple faint differs from passing out drunk or alcohol poisoning, and what to do when someone goes down.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "fainting after drinking",
+      "alcohol and blood pressure",
+      "alcohol poisoning",
+      "hangover symptoms",
+      "low blood sugar"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 20261208,
+    "title": "Fenofibrate and Alcohol: Triglycerides vs Your Tab",
+    "slug": "fenofibrate-and-alcohol",
+    "excerpt": "Can you drink on fenofibrate? Alcohol raises the triglycerides the drug lowers. The liver, muscle, and pancreatitis risks, plus how to handle both.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "fenofibrate and alcohol",
+      "triglycerides",
+      "medication safety",
+      "liver health",
+      "cholesterol",
+      "dhm"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 19271958,
+    "title": "Fentanyl and Alcohol: Patches, Potency, and Overdose Risk",
+    "slug": "fentanyl-and-alcohol",
+    "excerpt": "There is no safe amount of alcohol with fentanyl. Why the combination stops breathing, how heat changes patch absorption, and the overdose signs to know.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "fentanyl and alcohol",
+      "fentanyl patch",
+      "opioids and alcohol",
+      "medication safety",
+      "overdose prevention"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 38349944,
+    "title": "Flecainide and Alcohol: When Your Rhythm Drug Meets Its Trigger",
+    "slug": "flecainide-and-alcohol",
+    "excerpt": "Alcohol doesn't just mix with flecainide — it triggers the AFib the drug treats. What that means for drinking, pill-in-the-pocket use, and warning signs.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "flecainide and alcohol",
+      "atrial fibrillation",
+      "antiarrhythmic",
+      "medication safety",
+      "heart rhythm"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 15929301,
+    "title": "Flyby vs Morning Recovery: Capsules vs the DHM Drink",
+    "slug": "flyby-vs-morning-recovery",
+    "excerpt": "Flyby vs Morning Recovery, compared: DHM dose, what else is inside, when to take each, cost per night, and which one is the better buy for you.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "flyby vs morning recovery",
+      "morning recovery vs flyby",
+      "flyby recovery",
+      "morning recovery",
+      "hangover supplements",
+      "dhm"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": "foods-to-avoid-with-fatty-liver",
+    "title": "Foods to Avoid With Fatty Liver: The Short List That Matters",
+    "slug": "foods-to-avoid-with-fatty-liver",
+    "excerpt": "The foods to avoid with fatty liver, ranked by what actually matters: sugary drinks, alcohol, and fried food first — not 20-item fear lists.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "foods to avoid with fatty liver",
+      "fatty liver diet",
+      "liver health",
+      "fructose",
+      "nutrition"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 41050800,
+    "title": "Four Loko Hangover: Surviving the 14% Can",
+    "slug": "four-loko-hangover",
+    "excerpt": "Why one Four Loko wrecks the next day: a 14% can is about 5.5 standard drinks, plus the caffeine history, BuzzBallz math, and a morning-after plan.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "four loko hangover",
+      "four loko",
+      "malt beverage hangover",
+      "caffeine and alcohol",
+      "standard drinks",
+      "dhm"
+    ],
+    "readTime": 16,
+    "image": null
+  },
+  {
+    "id": 97523418,
+    "title": "Gatorlyte Review: Gatorade's Rapid-Rehydration Play",
+    "slug": "gatorlyte-review",
+    "excerpt": "A Gatorlyte review: how it differs from regular Gatorade, how its label compares with Pedialyte and Liquid IV, and if it helps hangovers.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "gatorlyte",
+      "gatorlyte review",
+      "electrolyte drinks",
+      "hangover hydration",
+      "brand review"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 75911150,
+    "title": "Glimepiride and Alcohol: The Hypo Risk With a Longer Tail",
+    "slug": "glimepiride-and-alcohol",
+    "excerpt": "Can you drink on glimepiride? Why it and alcohol both lower blood sugar, why the risk lasts all night, and how to tell drunk from a dangerous low.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "glimepiride and alcohol",
+      "diabetes",
+      "low blood sugar",
+      "medication safety",
+      "sulfonylureas",
+      "dhm"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 15929701,
+    "title": "Glutathione for Liver Health: What Works and What's Wasted",
+    "slug": "glutathione-for-liver",
+    "excerpt": "Glutathione matters for liver health, but most pills are wasted money. What the absorption research shows, and the cheaper precursor strategy that works.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "glutathione for liver",
+      "liver health",
+      "nac",
+      "liposomal glutathione",
+      "liver supplements",
+      "glutathione"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 19283114,
+    "title": "Haldol and Alcohol: A High-Risk Mix, Explained Without Judgment",
+    "slug": "haldol-and-alcohol",
+    "excerpt": "Haldol and alcohol stack sedation and heart rhythm risks. What actually happens, the danger signs family should know, and why depot injections have no off-day.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "haldol and alcohol",
+      "haloperidol",
+      "antipsychotics and alcohol",
+      "medication safety",
+      "qt prolongation"
+    ],
+    "readTime": 15,
+    "image": null
+  },
+  {
+    "id": 98121044,
+    "title": "Hennessy Hangover: Why Cognac Is One of the Worst Offenders",
+    "slug": "hennessy-hangover",
+    "excerpt": "Why Hennessy hangovers feel so rough: cognac's high congener load, VS vs VSOP vs XO, what mixers do, and how to drink it and still function tomorrow.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "hennessy hangover",
+      "cognac hangover",
+      "congeners",
+      "liquor hangover",
+      "dark liquor",
+      "dhm"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 83920417,
+    "title": "High Noon Hangover: Can Vodka Seltzers Really Wreck You?",
+    "slug": "high-noon-hangover",
+    "excerpt": "Why High Noon vodka seltzers cause hangovers, how much alcohol is in each can, vodka vs malt seltzers, and simple can-counting math to avoid a rough morning.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "high noon hangover",
+      "hard seltzer",
+      "vodka seltzer",
+      "hangover prevention",
+      "dhm"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 69022865,
+    "title": "Hives After Drinking Alcohol: Histamine, Allergy, or Intolerance?",
+    "slug": "hives-after-drinking",
+    "excerpt": "Why hives appear after drinking: histamine in wine and beer, intolerance vs true allergy, how to treat a breakout safely, and when to call 911.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "hives after drinking",
+      "alcohol allergy",
+      "histamine intolerance",
+      "alcohol flush",
+      "antihistamines",
+      "dhm"
+    ],
+    "readTime": 13,
+    "image": null
+  },
+  {
+    "id": 84417500,
+    "title": "Hoarse Voice After Drinking: Why You Lose Your Voice",
+    "slug": "hoarse-voice-after-drinking",
+    "excerpt": "Why your voice goes hoarse after drinking: overnight reflux, dry vocal cords and shouting over music, how to get it back, and when hoarseness needs a doctor.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "hoarse voice after drinking",
+      "losing voice after drinking",
+      "laryngopharyngeal reflux",
+      "acid reflux",
+      "vocal strain",
+      "dhm"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 30423292,
+    "title": "Holiday Heart Syndrome: Irregular Heartbeat After Drinking",
+    "slug": "holiday-heart-syndrome",
+    "excerpt": "What holiday heart syndrome is, how a binge can trigger atrial fibrillation, the symptoms to recognize, when to go to the ER, and how to stop it recurring.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "holiday heart syndrome",
+      "irregular heartbeat after drinking",
+      "atrial fibrillation and alcohol",
+      "binge drinking",
+      "heart palpitations"
+    ],
+    "readTime": 14,
+    "image": null
+  },
+  {
+    "id": 18407808,
+    "title": "Hot Tubs and Alcohol: Why the Combo Hits Harder",
+    "slug": "hot-tub-and-alcohol",
+    "excerpt": "Why alcohol hits harder in a hot tub, the real fainting and drowning risks, harm-reduction rules if you drink anyway, and who should never combine the two.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "hot tub and alcohol",
+      "drowning risk",
+      "dehydration",
+      "heat safety",
+      "hangover"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 46986961,
+    "title": "How Long Does Alcohol Stay in Breast Milk? Timing by Drink",
+    "slug": "how-long-does-alcohol-stay-in-breast-milk",
+    "excerpt": "How long alcohol stays in breast milk, why it tracks your blood alcohol, why pumping and dumping doesn't work, and a timing chart by drinks and weight.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "how long does alcohol stay in breast milk",
+      "breastfeeding and alcohol",
+      "pump and dump",
+      "alcohol metabolism",
+      "breast milk alcohol test strips"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 15931771,
+    "title": "How Long Does Alcohol Stay in Saliva? Mouth Swab Test Windows",
+    "slug": "how-long-does-alcohol-stay-in-saliva",
+    "excerpt": "How long alcohol shows up in a mouth swab: the typical 12-24 hour window, how saliva tests compare to breath and urine, and what causes false positives.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "how long does alcohol stay in saliva",
+      "saliva alcohol test",
+      "mouth swab test",
+      "alcohol metabolism",
+      "alcohol testing",
+      "dhm"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 78893159,
+    "title": "How Long Does Alcohol Stay in Your Hair? The 90-Day Test Window",
+    "slug": "how-long-does-alcohol-stay-in-your-hair",
+    "excerpt": "Hair alcohol tests can detect drinking for up to 90 days via EtG and FAEE markers. How the test works, what one night shows, and why wash-out tricks fail.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "how long does alcohol stay in your hair",
+      "hair follicle alcohol test",
+      "etg hair test",
+      "alcohol testing",
+      "alcohol metabolism",
+      "dhm"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 15940201,
+    "title": "How Long Does Milk Thistle Take to Work? A Realistic Timeline",
+    "slug": "how-long-does-milk-thistle-take-to-work",
+    "excerpt": "Milk thistle isn't something you can feel. Trials ran 8-12 weeks or longer before measuring changes. Here's the realistic timeline and how to track it.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "how long does milk thistle take to work",
+      "milk thistle",
+      "silymarin",
+      "liver enzymes",
+      "liver health"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 15928211,
+    "title": "How to Help a Drunk Person: What Works and What's Dangerous",
+    "slug": "how-to-help-a-drunk-person",
+    "excerpt": "What to do for a drunk friend: how to judge how drunk they are, the recovery position step by step, the mistakes that kill, and when to call 911.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "how to help a drunk person",
+      "alcohol poisoning",
+      "recovery position",
+      "drinking safety",
+      "sober up"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 27466412,
+    "title": "How to Lower Liver Enzymes: What Actually Moves the Numbers",
+    "slug": "how-to-lower-liver-enzymes",
+    "excerpt": "High liver enzymes on a blood test? What actually lowers ALT and AST, ranked by effect, how fast the numbers fall, and the red flags to act on.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "how to lower liver enzymes",
+      "high ALT",
+      "liver health",
+      "fatty liver",
+      "liver function tests"
+    ],
+    "readTime": 14,
+    "image": null
+  },
+  {
+    "id": 52611977,
+    "title": "Hugo Spritz Hangover: The Elderflower Trend Drink, Examined",
+    "slug": "hugo-spritz-hangover",
+    "excerpt": "Why a Hugo spritz can leave you hungover, how much alcohol is in one, how it compares with an Aperol spritz, and how to pace a sunny spritz afternoon.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "hugo spritz hangover",
+      "hugo spritz",
+      "cocktails",
+      "prosecco",
+      "hangover prevention",
+      "dhm"
+    ],
+    "readTime": 13,
+    "image": null
+  },
+  {
+    "id": 94817226,
+    "title": "Humira and Alcohol: What the Data Says for Biologic Users",
+    "slug": "humira-and-alcohol",
+    "excerpt": "Can you drink on Humira? Why the biologic itself rarely interacts with alcohol, and why co-prescribed methotrexate is the factor that changes the answer.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "humira and alcohol",
+      "adalimumab and alcohol",
+      "biologics and alcohol",
+      "methotrexate",
+      "medication safety",
+      "liver health"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 44860184,
+    "title": "Hungover at Work: How to Get Through the Day",
+    "slug": "hungover-at-work",
+    "excerpt": "An hour-by-hour plan for being hungover at work: triage in the first 15 minutes, desk food that helps, surviving meetings, and when to just go home.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "hungover at work",
+      "hangover survival",
+      "hangover remedies",
+      "alcohol breath",
+      "dhm"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 19341208,
+    "title": "Hydralazine and Alcohol: A Vasodilator Double-Down",
+    "slug": "hydralazine-and-alcohol",
+    "excerpt": "Hydralazine and alcohol both widen blood vessels. Here's why that means bigger pressure drops, flushing, headaches and a racing heart, and how to stay safe.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "hydralazine and alcohol",
+      "blood pressure medication",
+      "resistant hypertension",
+      "heart racing",
+      "medication safety",
+      "dhm"
+    ],
+    "readTime": 15,
+    "image": null
+  },
+  {
+    "id": 15931843,
+    "title": "Hydralyte vs Pedialyte: Which ORS Rehydrates Faster?",
+    "slug": "hydralyte-vs-pedialyte",
+    "excerpt": "Hydralyte vs Pedialyte, compared: sodium, glucose and osmolarity, which works for a hangover, formats, cost per dose, and who should pick which.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "hydralyte vs pedialyte",
+      "hydralyte",
+      "pedialyte",
+      "oral rehydration",
+      "electrolytes",
+      "hangover drinks"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 15934120,
+    "title": "Hydrant Review: The Understated Electrolyte Mix",
+    "slug": "hydrant-review",
+    "excerpt": "A Hydrant review: how its ORS-style electrolyte formula compares with Liquid IV on ratio and price, and what it can and can't do for a hangover.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "hydrant review",
+      "hydrant electrolytes",
+      "electrolyte drinks",
+      "liquid iv alternative",
+      "brand review",
+      "hangover hydration"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 73528146,
+    "title": "Hydroxychloroquine and Alcohol: Can You Drink on Plaquenil?",
+    "slug": "hydroxychloroquine-and-alcohol",
+    "excerpt": "Can you drink on hydroxychloroquine? Why moderate alcohol is usually fine with Plaquenil alone, how methotrexate changes the math, and what to ask your doctor.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "hydroxychloroquine and alcohol",
+      "plaquenil",
+      "lupus",
+      "rheumatoid arthritis",
+      "methotrexate",
+      "medication safety"
+    ],
+    "readTime": 13,
+    "image": null
+  },
+  {
+    "id": 19283417,
+    "title": "Indomethacin and Alcohol: The Gout Flare Drinking Dilemma",
+    "slug": "indomethacin-and-alcohol",
+    "excerpt": "Alcohol triggers the gout flare indomethacin treats, and raises your GI bleeding risk while you take it. What's actually safe, and how long to wait.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "indomethacin and alcohol",
+      "gout",
+      "nsaid safety",
+      "medication safety",
+      "gi bleeding",
+      "dhm"
+    ],
+    "readTime": 13,
+    "image": null
+  },
+  {
+    "id": 19384726,
+    "title": "Inositol and Alcohol: Safety, Sleep, and PCOS Considerations",
+    "slug": "inositol-and-alcohol",
+    "excerpt": "Can you drink on inositol? Why there's no known dangerous interaction, how alcohol's blood sugar swings work against it, sleep timing, and PCOS notes.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "inositol and alcohol",
+      "supplement interactions",
+      "pcos",
+      "blood sugar",
+      "sleep",
+      "dhm"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 19271951,
+    "title": "Insulin and Alcohol: Planning for the Delayed Low",
+    "slug": "insulin-and-alcohol",
+    "excerpt": "Drinking on insulin? The dangerous low often hits hours later, while you sleep. How to tell drunk from hypo, plus a night-out protocol that works.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "insulin and alcohol",
+      "diabetes",
+      "hypoglycemia",
+      "blood sugar",
+      "medication safety"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": "is-milk-thistle-good-for-your-liver",
+    "title": "Is Milk Thistle Good for Your Liver? An Evidence Read",
+    "slug": "is-milk-thistle-good-for-your-liver",
+    "excerpt": "A read of the milk thistle evidence: real benefits, oversold detox claims, and how it stacks up against DHM, NAC, and TUDCA for liver health.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "is milk thistle good for your liver",
+      "milk thistle benefits",
+      "milk thistle liver",
+      "silymarin",
+      "liver supplements",
+      "milk thistle vs dhm"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 15928413,
+    "title": "Jack Daniels Hangover: What Tennessee Whiskey Does to You",
+    "slug": "jack-daniels-hangover",
+    "excerpt": "Why Jack Daniel's nights hit hard: what charcoal mellowing really does, the Jack and Coke pour problem, and how Tennessee whiskey compares with bourbon.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "jack daniels hangover",
+      "whiskey hangover",
+      "tennessee whiskey",
+      "congeners",
+      "dhm"
+    ],
+    "readTime": 14,
+    "image": null
+  },
+  {
+    "id": 15928405,
+    "title": "Jameson Hangover: Is Irish Whiskey Really Smoother on You?",
+    "slug": "jameson-hangover",
+    "excerpt": "Is Jameson really easier on you the next day? How triple distillation affects congeners, how it compares with bourbon and scotch, and what actually helps.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "jameson hangover",
+      "irish whiskey",
+      "whiskey hangover",
+      "congeners",
+      "dhm"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 15931872,
+    "title": "Jocko Hydrate Review: Discipline Meets Electrolytes",
+    "slug": "jocko-hydrate-review",
+    "excerpt": "A Jocko Hydrate review: what's in the sugar-free electrolyte mix, where its sodium sits between Nuun and LMNT, and whether it helps a hangover.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "jocko hydrate",
+      "electrolyte drinks",
+      "hangover hydration",
+      "brand review",
+      "lmnt alternatives"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 73915917,
+    "title": "Jose Cuervo Hangover: Is Mixto Tequila Worse?",
+    "slug": "jose-cuervo-hangover",
+    "excerpt": "Why Jose Cuervo has a brutal hangover reputation: what mixto tequila is, Especial vs Tradicional, the margarita-mix problem, and how to drink it smarter.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "jose cuervo hangover",
+      "tequila hangover",
+      "mixto tequila",
+      "margarita hangover",
+      "dhm"
+    ],
+    "readTime": 14,
+    "image": null
+  },
+  {
+    "id": 73518246,
+    "title": "Ketamine and Alcohol: How Long to Wait Around Therapy Sessions",
+    "slug": "ketamine-and-alcohol",
+    "excerpt": "Drinking windows around ketamine therapy: the 24-hour rules clinics use, how alcohol can blunt the antidepressant effect, and why mixing is dangerous.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "ketamine and alcohol",
+      "ketamine therapy",
+      "spravato",
+      "medication safety",
+      "depression"
+    ],
+    "readTime": 14,
+    "image": null
+  },
+  {
+    "id": 89675503,
+    "title": "Kratom and Alcohol: Why the Mix Is Riskier Than Either Alone",
+    "slug": "kratom-and-alcohol",
+    "excerpt": "Kratom acts on the same opioid receptors that make mixing painkillers and alcohol dangerous. How the sedation stacks, why strains matter, and when to get help.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "kratom and alcohol",
+      "kratom",
+      "medication safety",
+      "alcohol interactions",
+      "cns depressants"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 80780848,
+    "title": "Linzess and Alcohol: IBS-C, Drinks, and Your Gut",
+    "slug": "linzess-and-alcohol",
+    "excerpt": "Can you drink on Linzess? There's no direct interaction, but Linzess diarrhea and alcohol's gut effects stack, and alcohol itself triggers IBS. What helps.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "linzess and alcohol",
+      "linaclotide",
+      "ibs-c",
+      "medication safety",
+      "gut health",
+      "dhm"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 15928214,
+    "title": "7 Liquid IV Alternatives That Cost Less or Work Better",
+    "slug": "liquid-iv-alternatives",
+    "excerpt": "Seven Liquid IV alternatives ranked by sodium, sugar and cost per serving, from LMNT and DripDrop to a homemade mix that costs pennies.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "liquid iv alternatives",
+      "liquid iv",
+      "electrolytes",
+      "lmnt",
+      "hydration",
+      "hangover hydration"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 15931501,
+    "title": "Liquid IV Review: Does It Really Work?",
+    "slug": "liquid-iv-review",
+    "excerpt": "A Liquid IV review: what's in each stick, whether the Cellular Transport Technology claim holds up, how it does for hangovers, and cheaper options.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "liquid iv",
+      "liquid iv review",
+      "electrolytes",
+      "hydration",
+      "hangover remedies"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 22019440,
+    "title": "Liver Enzyme Blood Test Explained: ALT, AST, and Your Results",
+    "slug": "liver-enzyme-blood-test-explained",
+    "excerpt": "Decoding your liver panel: what ALT, AST, ALP, and GGT actually measure, why normal ranges differ between labs, and what mildly elevated results usually mean.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "blood test for liver enzymes",
+      "liver function test",
+      "ALT and AST",
+      "GGT and alcohol",
+      "liver health"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": "liver-recovery-after-quitting-alcohol",
+    "title": "Liver Recovery After Quitting Alcohol: A Realistic Timeline",
+    "slug": "liver-recovery-after-quitting-alcohol",
+    "excerpt": "Quit drinking and wondering when your liver recovers? A realistic week-by-week timeline, what reverses fully or partially, and how to confirm it with tests.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "liver recovery after quitting alcohol",
+      "liver health",
+      "quitting alcohol",
+      "fatty liver",
+      "liver enzymes"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 96574003,
+    "title": "LMNT Review: Is the Salt Worth the Price?",
+    "slug": "lmnt-review",
+    "excerpt": "A LMNT review: the thinking behind 1,000mg of sodium, straight taste notes, how it performs for hangovers, the cost math, and who should skip it.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "lmnt",
+      "lmnt review",
+      "electrolytes",
+      "hydration",
+      "hangover hydration",
+      "brand review"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 52611907,
+    "title": "Malibu Hangover: Why Coconut Rum Mornings Are So Rough",
+    "slug": "malibu-hangover",
+    "excerpt": "Malibu is a sweet 21% liqueur, not a strong rum. Here's why coconut rum hangovers hit so hard anyway, how it compares with dark and white rum, and what helps.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "malibu hangover",
+      "coconut rum",
+      "rum hangover",
+      "cocktails",
+      "hangover prevention",
+      "dhm"
+    ],
+    "readTime": 14,
+    "image": null
+  },
+  {
+    "id": 19275513,
+    "title": "Methadone and Alcohol: What MAT Patients Need to Know",
+    "slug": "methadone-and-alcohol",
+    "excerpt": "Methadone stays active far longer than you feel it. What that means for drinking, the overdose and heart-rhythm risks, clinic testing, and methadone vs Suboxone.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "methadone and alcohol",
+      "medication-assisted treatment",
+      "opioids and alcohol",
+      "medication safety",
+      "respiratory depression"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 19283471,
+    "title": "Methimazole and Alcohol: Drinking With an Overactive Thyroid",
+    "slug": "methimazole-and-alcohol",
+    "excerpt": "Can you drink on methimazole? What liver enzyme monitoring means for alcohol, the racing-heart overlap, the fever rule, and when drinking gets safer.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "methimazole and alcohol",
+      "hyperthyroidism",
+      "thyroid",
+      "liver health",
+      "medication safety",
+      "dhm"
+    ],
+    "readTime": 13,
+    "image": null
+  },
+  {
+    "id": 15960812,
+    "title": "Can You Take Milk Thistle and NAC Together?",
+    "slug": "milk-thistle-and-nac-together",
+    "excerpt": "Yes, milk thistle and NAC can be taken together. What each covers, common doses, timing around drinking, side effects, and whether combining is worth it.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "milk thistle and nac",
+      "nac",
+      "milk thistle",
+      "liver supplements",
+      "liver health"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 15940188,
+    "title": "Milk Thistle Dosage: How Much Silymarin You Actually Need",
+    "slug": "milk-thistle-dosage",
+    "excerpt": "How much milk thistle should you take? Study-based silymarin doses by goal, how to decode misleading labels, timing, absorption, and upper limits.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "milk thistle dosage",
+      "silymarin dosage",
+      "milk thistle",
+      "liver supplements",
+      "supplement dosing"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 53450998,
+    "title": "Milk Thistle for Fatty Liver: Does It Actually Work?",
+    "slug": "milk-thistle-for-fatty-liver",
+    "excerpt": "Milk thistle is the default post-diagnosis supplement. What silymarin actually does, why enzyme drops aren't fat loss, and when to skip it.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "milk thistle for fatty liver",
+      "silymarin",
+      "fatty liver disease",
+      "nafld",
+      "liver supplements",
+      "vitamin e"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": "milk-thistle-for-hangover",
+    "title": "Milk Thistle for Hangover: What the Evidence Says",
+    "slug": "milk-thistle-for-hangover",
+    "excerpt": "Milk thistle is a slow, daily liver-support supplement, not a morning-after fix. Here's what the research actually shows and what works for the acute job.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "milk thistle for hangover",
+      "milk thistle hangover",
+      "silymarin",
+      "liver support supplements",
+      "hangover prevention",
+      "dhm vs milk thistle"
+    ],
+    "readTime": 9,
+    "image": null
+  },
+  {
+    "id": 98121207,
+    "title": "Morning Recovery vs Cheers Restore: Drink or Pills?",
+    "slug": "morning-recovery-vs-cheers",
+    "excerpt": "Morning Recovery vs Cheers Restore, compared: drink vs capsules, DHM dose, ingredients, price per serving, and which one is worth trying.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "morning recovery vs cheers",
+      "cheers vs morning recovery",
+      "morning recovery",
+      "cheers restore",
+      "hangover pills",
+      "dhm"
+    ],
+    "readTime": 13,
+    "image": null
+  },
+  {
+    "id": 19287412,
+    "title": "Morphine and Alcohol: Why This Mix Can Stop Your Breathing",
+    "slug": "morphine-and-alcohol",
+    "excerpt": "No amount of alcohol is safe with morphine. How the two stack on breathing, why extended-release pills can dose-dump, and the overdose signs to know.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "morphine and alcohol",
+      "opioids and alcohol",
+      "respiratory depression",
+      "medication safety",
+      "overdose prevention"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 73519846,
+    "title": "Mouth Ulcers After Drinking: Why Alcohol Triggers Canker Sores",
+    "slug": "mouth-ulcers-after-drinking",
+    "excerpt": "Why you get mouth ulcers after drinking: spirits irritating soft tissue, dehydration, B-vitamin depletion, how to heal faster, and when to get checked.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "mouth ulcers after drinking",
+      "canker sores",
+      "alcohol and oral health",
+      "b vitamins",
+      "dhm"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 52612208,
+    "title": "Mulled Wine Hangover: Why Gluhwein Mornings Hurt More",
+    "slug": "mulled-wine-hangover",
+    "excerpt": "Why mulled wine hangovers hit so hard: bigger mugs, hidden brandy, sugar, and heat that burns off less alcohol than you think. How to enjoy it safely.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "mulled wine hangover",
+      "gluhwein",
+      "holiday drinking",
+      "wine",
+      "hangover prevention",
+      "dhm"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 38271957,
+    "title": "NAC Dosage: How Much to Take for Each Goal",
+    "slug": "nac-dosage",
+    "excerpt": "How much NAC should you take? Typical doses by goal, what studies actually used, timing around drinking, food vs. empty stomach, and side effects at higher doses.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "nac dosage",
+      "n-acetylcysteine",
+      "liver health",
+      "glutathione",
+      "supplements"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": "nac-for-hangover",
+    "title": "NAC for Hangover: Timing Is Everything",
+    "slug": "nac-for-hangover",
+    "excerpt": "NAC can support acetaldehyde clearance, but when you take it matters more than how much. The real evidence, timing rules, and how it stacks with DHM.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "NAC for hangover",
+      "N-acetylcysteine",
+      "hangover prevention",
+      "acetaldehyde",
+      "NAC timing",
+      "NAC vs DHM"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": "nac-for-liver",
+    "title": "NAC for Liver Health: Evidence, Dose, and Limits",
+    "slug": "nac-for-liver",
+    "excerpt": "What NAC actually does for your liver: proven in hospitals, modest as a daily supplement. Real evidence, dosing, timing for drinkers, and comparisons.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "NAC for liver",
+      "N-acetylcysteine",
+      "NAC liver benefits",
+      "glutathione",
+      "liver supplements",
+      "NAC dosage"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": "nac-vs-glutathione",
+    "title": "NAC vs Glutathione: Precursor or the Real Thing?",
+    "slug": "nac-vs-glutathione",
+    "excerpt": "NAC vs glutathione compared: why swallowing glutathione mostly fails, when liposomal is worth it, cost per effective dose, and which fits drinking nights.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "NAC vs glutathione",
+      "glutathione supplements",
+      "NAC benefits",
+      "liposomal glutathione",
+      "liver support",
+      "antioxidant supplements"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 39543886,
+    "title": "Naltrexone and Alcohol: What Happens When You Drink on It",
+    "slug": "naltrexone-and-alcohol",
+    "excerpt": "Drinking on naltrexone isn't dangerous like Antabuse — it blunts the buzz instead. How it works, the Sinclair Method, side effects, and the real risks.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "naltrexone and alcohol",
+      "vivitrol and alcohol",
+      "sinclair method",
+      "alcohol use disorder",
+      "medication safety"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 84417401,
+    "title": "Neck Pain After Drinking: Common Causes and One Red Flag",
+    "slug": "neck-pain-after-drinking",
+    "excerpt": "Why your neck hurts after drinking: dehydration, sleeping in a bad position, and tension, plus the lymph node pain red flag that needs a doctor.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "neck pain after drinking",
+      "hangover body aches",
+      "dehydration",
+      "lymph nodes",
+      "sleeping position",
+      "dhm"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 19628950,
+    "title": "Nexium and Alcohol: Reflux Meds and Your Night Out",
+    "slug": "nexium-and-alcohol",
+    "excerpt": "Can you drink on Nexium? There's no dangerous interaction, but alcohol feeds the reflux Nexium treats. Drink choices, dose timing, and when to see a doctor.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "nexium and alcohol",
+      "esomeprazole",
+      "acid reflux",
+      "heartburn",
+      "medication safety",
+      "dhm"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 63675302,
+    "title": "Nifedipine and Alcohol: Blood Pressure Dips and Drinking",
+    "slug": "nifedipine-and-alcohol",
+    "excerpt": "Is alcohol safe with nifedipine? How drinking can raise nifedipine levels, why dizziness and flushing stack, and when a blood pressure dip is dangerous.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "nifedipine and alcohol",
+      "blood pressure medication",
+      "calcium channel blockers",
+      "medication safety",
+      "dizziness after drinking",
+      "dhm"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 73915428,
+    "title": "Nitroglycerin and Alcohol: The Pressure Drop That Causes Fainting",
+    "slug": "nitroglycerin-and-alcohol",
+    "excerpt": "Nitroglycerin and alcohol both widen blood vessels. Why that can make you faint, patches vs tablets, chest pain while drinking, and when to call 911.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "nitroglycerin and alcohol",
+      "angina",
+      "low blood pressure",
+      "medication safety",
+      "heart health"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 54669030,
+    "title": "NMN and Alcohol: Does Drinking Drain Your NAD?",
+    "slug": "nmn-and-alcohol",
+    "excerpt": "Alcohol uses up the NAD+ that NMN is meant to raise. What one night really costs, whether NMN and alcohol are safe together, and how to time your dose.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "nmn and alcohol",
+      "nmn",
+      "nad+",
+      "supplements",
+      "liver health"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 72682914,
+    "title": "Nuun Review: Light Electrolytes, Light Results?",
+    "slug": "nuun-review",
+    "excerpt": "A Nuun review: what's in the fizzy tablets, why the sodium dose suits workouts more than hangovers, and how it stacks up against LMNT and Liquid I.V.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "nuun review",
+      "nuun sport",
+      "electrolyte tablets",
+      "hangover hydration",
+      "brand review"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 15927981,
+    "title": "Omega-3 for Fatty Liver: Fish Oil's Real Effect on Liver Fat",
+    "slug": "omega-3-for-fatty-liver",
+    "excerpt": "Omega-3 reliably lowers liver fat and triglycerides in trials. What the meta-analyses show, the EPA/DHA doses that work, and where fish oil falls short.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "omega 3 for fatty liver",
+      "fish oil",
+      "fatty liver",
+      "triglycerides",
+      "liver health",
+      "supplement safety"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 23804417,
+    "title": "Orlistat and Alcohol: Calories Your Fat Blocker Can't Touch",
+    "slug": "orlistat-and-alcohol",
+    "excerpt": "Orlistat (Alli, Xenical) blocks some fat but no alcohol calories. Why drunk eating triggers its side effects, liver cautions, and how to drink smarter.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "orlistat and alcohol",
+      "alli and alcohol",
+      "weight loss",
+      "medication safety",
+      "dhm"
+    ],
+    "readTime": 13,
+    "image": null
+  },
+  {
+    "id": 93120421,
+    "title": "Otezla and Alcohol: Psoriasis Patients' Drinking Verdict",
+    "slug": "otezla-and-alcohol",
+    "excerpt": "Can you drink on Otezla? There's no formal interaction, but alcohol can flare psoriasis and pile onto Otezla's stomach side effects. Here's the verdict.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "otezla and alcohol",
+      "apremilast and alcohol",
+      "psoriasis and alcohol",
+      "medication safety",
+      "skin health",
+      "dhm"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 19272051,
+    "title": "Oxcarbazepine and Alcohol: Seizure Risk and the Sodium Problem",
+    "slug": "oxcarbazepine-and-alcohol",
+    "excerpt": "Why drinking on oxcarbazepine (Trileptal) is riskier than it feels: added sedation, a lower seizure threshold, and a double hit to your sodium levels.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "oxcarbazepine and alcohol",
+      "trileptal",
+      "seizure medications",
+      "hyponatremia",
+      "medication safety"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 20681208,
+    "title": "Oxybutynin and Alcohol: Overactive Bladder Meets Diuretic Drinks",
+    "slug": "oxybutynin-and-alcohol",
+    "excerpt": "Can you drink on oxybutynin? How alcohol adds to its drowsiness and dry mouth, irritates your bladder, and which drinks are easier on an overactive bladder.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "oxybutynin and alcohol",
+      "overactive bladder",
+      "medication safety",
+      "bladder irritants",
+      "dhm"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 33105303,
+    "title": "Party Patch Review: Can a Sticker Prevent Hangovers?",
+    "slug": "party-patch-review",
+    "excerpt": "A Party Patch review: what's on the B1 sticker, whether vitamins can really cross skin, how it compares to Bytox, and what to use instead.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "party patch",
+      "hangover patch",
+      "transdermal b1",
+      "hangover supplements",
+      "brand review",
+      "bytox"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 26120811,
+    "title": "Pedialyte for Hangover: Does It Actually Work?",
+    "slug": "pedialyte-for-hangover",
+    "excerpt": "Does Pedialyte help a hangover? What it fixes (dehydration) and what it can't, which product to pick, before-bed vs morning timing, and what to pair it with.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "pedialyte for hangover",
+      "electrolytes",
+      "dehydration",
+      "hangover recovery",
+      "hangover drinks"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 95926099,
+    "title": "Percocet and Alcohol: Two Ways This Combination Hurts You",
+    "slug": "percocet-and-alcohol",
+    "excerpt": "Why mixing Percocet and alcohol is dangerous twice over: oxycodone slows your breathing while acetaminophen strains your liver. How long to wait.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "percocet and alcohol",
+      "oxycodone and alcohol",
+      "acetaminophen",
+      "opioid safety",
+      "medication safety",
+      "liver health"
+    ],
+    "readTime": 13,
+    "image": null
+  },
+  {
+    "id": 19284633,
+    "title": "Phenytoin (Dilantin) and Alcohol: Levels That Swing Both Ways",
+    "slug": "phenytoin-and-alcohol",
+    "excerpt": "Alcohol can push phenytoin levels up or down. How binges and daily drinking change Dilantin levels, toxicity signs, and seizure risks to know.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "phenytoin and alcohol",
+      "dilantin and alcohol",
+      "seizure medication",
+      "epilepsy",
+      "medication safety"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 17144499,
+    "title": "Phosphatidylcholine Benefits: Liver Evidence First",
+    "slug": "phosphatidylcholine-benefits",
+    "excerpt": "What phosphatidylcholine actually does for your liver — the membrane and bile evidence that holds up, the hype that doesn't, and how to dose it.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "phosphatidylcholine",
+      "choline",
+      "lecithin",
+      "liver health",
+      "fatty liver",
+      "supplements"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 64281937,
+    "title": "Pink Whitney Hangover: Why the Pink Lemonade Shot Bites Back",
+    "slug": "pink-whitney-hangover",
+    "excerpt": "Pink Whitney is only 30% ABV, so why the brutal mornings? The candy-shot pacing trap, what's in it, shots vs mixed, and how to drink it without regret.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "pink whitney hangover",
+      "vodka hangover",
+      "flavored vodka",
+      "shots",
+      "hangover prevention",
+      "dhm"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 15929402,
+    "title": "Powerade for Hangover: Fine, But Not the Best Choice",
+    "slug": "powerade-for-hangover",
+    "excerpt": "Does Powerade help a hangover? What it fixes, what it doesn't, how it stacks up against Gatorade and Pedialyte, and when the sugar helps or hurts.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "powerade for hangover",
+      "electrolytes",
+      "hydration",
+      "hangover drinks",
+      "hangover"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 61293038,
+    "title": "Pradaxa and Alcohol: Is It Safe to Drink on Dabigatran?",
+    "slug": "pradaxa-and-alcohol",
+    "excerpt": "Can you drink on Pradaxa? Why dabigatran's stomach bleeding risk makes alcohol trickier, how falls and binges raise danger, and when to get help.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "pradaxa and alcohol",
+      "dabigatran and alcohol",
+      "blood thinners",
+      "medication safety",
+      "bleeding risk"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 42051608,
+    "title": "Pre-Alcohol Supplements Ranked: What to Take Before Drinking",
+    "slug": "pre-alcohol-supplements",
+    "excerpt": "Pre-alcohol supplements ranked by evidence and cost: DHM capsules lead, probiotic drinks and NAC follow, and several popular options aren't worth buying.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "pre alcohol supplement",
+      "what to take before drinking",
+      "dhm",
+      "zbiotics",
+      "hangover prevention",
+      "supplement reviews"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 67478732,
+    "title": "Pristiq and Alcohol: What Desvenlafaxine Users Should Know",
+    "slug": "pristiq-and-alcohol",
+    "excerpt": "Can you drink on Pristiq? How alcohol interacts with desvenlafaxine, why blood pressure is the overlooked risk, and safer rules if you do have a drink.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "pristiq and alcohol",
+      "desvenlafaxine",
+      "antidepressants and alcohol",
+      "snri",
+      "medication safety",
+      "dhm"
+    ],
+    "readTime": 17,
+    "image": null
+  },
+  {
+    "id": 49048219,
+    "title": "Puffy Eyes After Drinking: Why It Happens and Fast Fixes",
+    "slug": "puffy-eyes-after-drinking",
+    "excerpt": "Why alcohol leaves your eyes puffy and baggy the next morning, how to deflate them in about 20 minutes, and the night-before routine that prevents it.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "puffy eyes after drinking",
+      "eye bags",
+      "alcohol bloating",
+      "dehydration",
+      "hangover",
+      "dhm"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 15960808,
+    "title": "Purple Tree vs Cheers Restore: Liposomal vs Classic DHM",
+    "slug": "purple-tree-vs-cheers",
+    "excerpt": "Purple Tree vs Cheers Restore: the liposomal absorption claim vs a 1,000 mg DHM dose, cost per night, safety, and who should pick which.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "purple tree vs cheers",
+      "purple tree",
+      "cheers restore",
+      "liposomal dhm",
+      "dhm"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 15933871,
+    "title": "Ranch Water Hangover: Is It Really the Clean Tequila Drink?",
+    "slug": "ranch-water-hangover",
+    "excerpt": "Ranch water is cleaner than a margarita, but it isn't a no-hangover drink. Why it earns the reputation, where the pours get you, and the cleanest orders.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "ranch water hangover",
+      "tequila hangover",
+      "margarita vs ranch water",
+      "least hangover drinks",
+      "hangover prevention",
+      "dhm"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 73950618,
+    "title": "Restless Legs After Drinking: Why Alcohol Triggers RLS at Night",
+    "slug": "restless-legs-after-drinking",
+    "excerpt": "Why alcohol sets off restless legs at night: dopamine rebound, broken sleep, and iron and folate issues, plus same-night relief and when to see a doctor.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "restless legs after drinking",
+      "restless legs syndrome",
+      "alcohol and sleep",
+      "iron deficiency",
+      "dopamine",
+      "dhm"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 19283746,
+    "title": "Rexulti and Alcohol: Drinking on an Add-On Antipsychotic",
+    "slug": "rexulti-and-alcohol",
+    "excerpt": "Can you drink on Rexulti (brexpiprazole)? The label says avoid alcohol — the SSRI triple stack, akathisia, impulse effects, and talking to your psychiatrist.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "rexulti and alcohol",
+      "brexpiprazole",
+      "antipsychotics",
+      "antidepressants",
+      "medication safety",
+      "mental health"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 65256834,
+    "title": "Rizatriptan (Maxalt) and Alcohol: Drinking Around a Migraine Pill",
+    "slug": "rizatriptan-and-alcohol",
+    "excerpt": "Can you take rizatriptan (Maxalt) after drinking? The dizziness stacking to know about, wine-triggered migraines, and how to tell a hangover headache apart.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "rizatriptan and alcohol",
+      "maxalt",
+      "migraine",
+      "triptans",
+      "medication safety",
+      "dhm"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 48613207,
+    "title": "Ropinirole and Alcohol: RLS, Sleep Attacks, and Evening Drinks",
+    "slug": "ropinirole-and-alcohol",
+    "excerpt": "Can you drink on ropinirole (Requip)? Why alcohol adds to sudden sleep episodes, can worsen restless legs, and clashes with evening RLS dosing.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "ropinirole and alcohol",
+      "requip and alcohol",
+      "restless legs syndrome",
+      "medication safety",
+      "sleep",
+      "dhm"
+    ],
+    "readTime": 14,
+    "image": null
+  },
+  {
+    "id": 35698627,
+    "title": "Rosuvastatin (Crestor) and Alcohol: Liver Math for Statin Users",
+    "slug": "rosuvastatin-and-alcohol",
+    "excerpt": "Is it safe to drink on rosuvastatin? How alcohol and Crestor each affect your liver, how much drinking is too much, and the warning signs to watch for.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "rosuvastatin and alcohol",
+      "crestor and alcohol",
+      "statins",
+      "liver health",
+      "medication safety",
+      "dhm"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 15960814,
+    "title": "Seizure After Drinking Alcohol: Causes and What to Do",
+    "slug": "seizure-after-drinking",
+    "excerpt": "Why seizures happen after drinking, from withdrawal 6 to 48 hours later to a lowered threshold in epilepsy, what to do in the moment, and when to call 911.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "seizure after drinking",
+      "alcohol withdrawal seizures",
+      "alcohol and epilepsy",
+      "seizure first aid",
+      "alcohol withdrawal"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 15928847,
+    "title": "Shoulder Pain After Drinking Alcohol: Why It Happens",
+    "slug": "shoulder-pain-after-drinking",
+    "excerpt": "Why your shoulder can hurt after drinking: sleep position, pressed nerves, hangover aches, and when right shoulder pain points to your liver or gallbladder.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "shoulder pain after drinking",
+      "liver pain",
+      "referred pain",
+      "hangover symptoms",
+      "alcohol and liver",
+      "dhm"
+    ],
+    "readTime": 18,
+    "image": null
+  },
+  {
+    "id": 19271977,
+    "title": "Simvastatin and Alcohol: The Evening Dose Collision",
+    "slug": "simvastatin-and-alcohol",
+    "excerpt": "Can you drink on simvastatin? Why its evening dose collides with drinking, the grapefruit cocktail trap, muscle and liver risks, and when to see a doctor.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "simvastatin and alcohol",
+      "statins",
+      "cholesterol medication",
+      "medication safety",
+      "dhm"
+    ],
+    "readTime": 13,
+    "image": null
+  },
+  {
+    "id": 91111227,
+    "title": "Sleep Paralysis After Drinking: Why Alcohol Makes It More Likely",
+    "slug": "sleep-paralysis-after-drinking",
+    "excerpt": "Why sleep paralysis is more likely after drinking: REM rebound, broken sleep and back sleeping, what an episode is, and how to lower the odds next time.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "sleep paralysis after drinking",
+      "rem rebound",
+      "alcohol and sleep",
+      "sleep paralysis",
+      "dhm"
+    ],
+    "readTime": 10,
+    "image": null
+  },
+  {
+    "id": 73920518,
+    "title": "Sneezing After Drinking Alcohol: Why It Happens and What Helps",
+    "slug": "sneezing-after-drinking",
+    "excerpt": "Why you sneeze after drinking alcohol: histamine and sulfites in wine and beer, vasomotor rhinitis, ALDH2 intolerance, and which drinks to switch to.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "sneezing after drinking",
+      "alcohol and histamine",
+      "sulfites",
+      "vasomotor rhinitis",
+      "alcohol intolerance",
+      "dhm"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 85433012,
+    "title": "Snoring After Drinking: Why Alcohol Makes You Snore Louder",
+    "slug": "snoring-after-drinking",
+    "excerpt": "Why alcohol makes you snore louder, how the 3-hour rule helps, how to tell snoring from sleep apnea, and simple ways to quiet a night of drinking.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "snoring after drinking",
+      "alcohol and snoring",
+      "sleep apnea",
+      "alcohol and sleep",
+      "dhm"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 51730946,
+    "title": "Still Feel Drunk the Next Day? Residual Alcohol Explained",
+    "slug": "still-feel-drunk-next-day",
+    "excerpt": "Why you still feel drunk the next day: how slowly alcohol really clears, why the room still spins, and how to tell if you're safe to drive.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "still feel drunk the next day",
+      "residual alcohol",
+      "blood alcohol",
+      "drunk driving",
+      "hangover",
+      "dhm"
+    ],
+    "readTime": 13,
+    "image": null
+  },
+  {
+    "id": 51569986,
+    "title": "Suboxone and Alcohol: The Interaction Recovery Patients Ask About",
+    "slug": "suboxone-and-alcohol",
+    "excerpt": "Can you drink on Suboxone? Why the ceiling effect doesn't protect you with alcohol, how risk compares to methadone, and how to talk to your prescriber.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "suboxone and alcohol",
+      "buprenorphine",
+      "medication safety",
+      "opioid recovery",
+      "alcohol interactions"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 48273519,
+    "title": "Sulfasalazine and Alcohol: UC, RA, and the Folate Problem",
+    "slug": "sulfasalazine-and-alcohol",
+    "excerpt": "Can you drink on sulfasalazine? Why the drug and alcohol both drain folate, what liver tests to expect, and when drinking with UC or RA needs a doctor's OK.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "sulfasalazine and alcohol",
+      "ulcerative colitis",
+      "rheumatoid arthritis",
+      "folate",
+      "medication safety"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 15939502,
+    "title": "SuperBonsai Review: Recovery Capsules Dose Audit & Verdict",
+    "slug": "superbonsai-review",
+    "excerpt": "A SuperBonsai Super Recovery review: the full ingredient list, a dose audit against the research, and how it stacks up against DHM products.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "superbonsai review",
+      "superbonsai",
+      "hangover supplements",
+      "dhm supplements",
+      "brand review",
+      "dhm"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 98572857,
+    "title": "Surfside Hangover: Vodka Iced Teas and the Morning After",
+    "slug": "surfside-hangover",
+    "excerpt": "Why Surfside vodka iced teas cause hangovers, how much alcohol is in a can, how they compare with High Noon and Twisted Tea, and simple pacing rules.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "surfside hangover",
+      "canned cocktails",
+      "hard iced tea",
+      "vodka",
+      "hangover prevention",
+      "dhm"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 84417391,
+    "title": "Swollen Hands After Drinking: Why Fingers Swell and How to Fix It",
+    "slug": "swollen-hands-after-drinking",
+    "excerpt": "Why your hands and fingers swell after drinking, from widened blood vessels to salt and water retention, how long it lasts, and when to see a doctor.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "swollen hands after drinking",
+      "swollen fingers",
+      "water retention",
+      "alcohol and swelling",
+      "edema",
+      "dhm"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 48219412,
+    "title": "Tacrolimus and Alcohol: Transplant Patients' Drinking Rules",
+    "slug": "tacrolimus-and-alcohol",
+    "excerpt": "Can you drink on tacrolimus? Why trough levels matter, the extended-release alcohol warning, the Protopic flush, and what to ask your transplant team.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "tacrolimus and alcohol",
+      "transplant medications",
+      "immunosuppressants",
+      "medication safety",
+      "prograf"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 48219402,
+    "title": "Tamoxifen and Alcohol: The Recurrence Question, Answered",
+    "slug": "tamoxifen-and-alcohol",
+    "excerpt": "Can you drink on tamoxifen? No direct drug interaction. The real question is recurrence, and the risk signal starts at about three to four drinks a week.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "tamoxifen and alcohol",
+      "breast cancer",
+      "medication safety",
+      "estrogen",
+      "hormone therapy"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 17482523,
+    "title": "Taurine for Liver Health: The Overlooked Amino Acid",
+    "slug": "taurine-for-liver",
+    "excerpt": "Taurine is the T in TUDCA and a core part of how your liver makes bile. What it really does, the fatty liver evidence, dosing, and where the hype stops.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "taurine for liver",
+      "taurine",
+      "fatty liver",
+      "tudca",
+      "liver health supplements"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 15940817,
+    "title": "Tequila vs Whiskey Hangover: Which Spirit Costs You More?",
+    "slug": "tequila-vs-whiskey-hangover",
+    "excerpt": "Tequila or whiskey: which leaves the worse hangover? How congeners in blanco, bourbon and scotch compare, why cheap mixto flips the answer, and how to order.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "tequila vs whiskey hangover",
+      "tequila hangover",
+      "whiskey hangover",
+      "congeners",
+      "dhm"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 53464097,
+    "title": "Testicle Pain After Drinking Alcohol: Causes and When to Worry",
+    "slug": "testicle-pain-after-drinking",
+    "excerpt": "Why your testicles can ache after drinking, from kidney stones and varicoceles to infections, and the sudden-pain warning signs that need the ER.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "testicle pain after drinking",
+      "alcohol and testicle pain",
+      "kidney stones",
+      "varicocele",
+      "hangover symptoms"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 81472936,
+    "title": "THC Drink Hangover: Do Weed Seltzers Leave a Morning After?",
+    "slug": "thc-drinks-hangover",
+    "excerpt": "Do THC seltzers cause hangovers? How weed grogginess differs from an alcohol hangover, what dose and timing do, and the real risks of mixing with alcohol.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "thc drink hangover",
+      "thc seltzer",
+      "cannabis",
+      "crossfading",
+      "hangover prevention"
+    ],
+    "readTime": 14,
+    "image": null
+  },
+  {
+    "id": 81921591,
+    "title": "Thorne Liver Cleanse Review: Premium Price, Premium Formula?",
+    "slug": "thorne-liver-cleanse-review",
+    "excerpt": "A Thorne Liver Cleanse review: what's in the botanical blend, how its doses compare with studies, and who should pay the premium.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "thorne liver cleanse",
+      "liver supplements",
+      "milk thistle",
+      "brand review",
+      "liver health",
+      "dhm"
+    ],
+    "readTime": 15,
+    "image": null
+  },
+  {
+    "id": 14292088,
+    "title": "Tito's Hangover: Why 'Clean' Vodka Still Wrecks Your Morning",
+    "slug": "titos-hangover",
+    "excerpt": "Tito's is a clean, low-congener vodka, but there's no good evidence it gives a milder hangover than other vodkas. The dose drives the morning, not the brand.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "titos hangover",
+      "vodka hangover",
+      "clean vodka",
+      "congeners",
+      "hangover prevention",
+      "dhm"
+    ],
+    "readTime": 14,
+    "image": null
+  },
+  {
+    "id": 15932791,
+    "title": "Tomato Juice for a Hangover: What the Research Shows",
+    "slug": "tomato-juice-for-hangover",
+    "excerpt": "Does tomato juice help a hangover? What the alcohol-metabolism study found, what lycopene and potassium do, and why a Bloody Mary's vodka undoes it.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "tomato juice for hangover",
+      "bloody mary hangover",
+      "hangover drinks",
+      "hangover remedies",
+      "hydration"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 41773430,
+    "title": "Toradol (Ketorolac) and Alcohol: Why This NSAID Is a Harder No",
+    "slug": "toradol-and-alcohol",
+    "excerpt": "Just got a Toradol shot and wondering about drinks tonight? Why ketorolac's stomach-bleed risk tops other NSAIDs, how long it lasts, and what to do instead.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "toradol and alcohol",
+      "ketorolac",
+      "nsaids",
+      "medication safety",
+      "pain relief",
+      "dhm"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 19283457,
+    "title": "TRT and Alcohol: Does Drinking Undermine Testosterone Therapy?",
+    "slug": "trt-and-alcohol",
+    "excerpt": "Can you drink on TRT? What alcohol does to your injections, estrogen conversion, hematocrit, and bloodwork — and drinking habits that fit your goals.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "trt and alcohol",
+      "testosterone replacement therapy",
+      "alcohol and hormones",
+      "medication safety",
+      "mens health",
+      "dhm"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 15951421,
+    "title": "TUDCA Benefits: What the Evidence Actually Supports",
+    "slug": "tudca-benefits",
+    "excerpt": "TUDCA's claimed benefits ranked by evidence strength: which ones have real human studies behind them, which are animal-only, plus dosing and side effects.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "tudca benefits",
+      "tudca",
+      "liver health",
+      "liver supplements",
+      "bile acids",
+      "dhm"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 83830777,
+    "title": "TUDCA Dosage: How Much to Take and When",
+    "slug": "tudca-dosage",
+    "excerpt": "How much TUDCA should you take? The doses real human studies used, standard vs liver-support amounts, timing with food, cycling, and stacking with DHM or NAC.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "tudca dosage",
+      "tudca",
+      "liver supplements",
+      "liver health",
+      "dhm"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 53452181,
+    "title": "TUDCA for Fatty Liver: What Studies Show",
+    "slug": "tudca-for-fatty-liver",
+    "excerpt": "Does TUDCA help fatty liver? The read: the mechanism is real, but direct human NAFLD evidence is limited to one small study — here's how it compares to vitamin E and choline.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "tudca for fatty liver",
+      "tudca",
+      "fatty liver disease",
+      "nafld",
+      "bile acids",
+      "liver health"
+    ],
+    "readTime": 10,
+    "image": null
+  },
+  {
+    "id": 15928561,
+    "title": "TUDCA vs NAC: Which Liver Supplement Fits Your Goal",
+    "slug": "tudca-vs-nac",
+    "excerpt": "TUDCA vs NAC compared: bile flow vs glutathione, what human research shows for each goal, whether you can take both, cost, and which we'd pick.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "tudca vs nac",
+      "tudca",
+      "nac",
+      "liver health",
+      "supplement comparison",
+      "dhm"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 58204173,
+    "title": "Turmeric for Liver Health: Benefit and a Rare Risk",
+    "slug": "turmeric-for-liver",
+    "excerpt": "Does turmeric help your liver? What curcumin trials in fatty liver actually show, the documented cases of turmeric liver injury, and how to dose it safely.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "turmeric for liver",
+      "curcumin",
+      "fatty liver",
+      "liver injury",
+      "liver health",
+      "supplement safety"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 32607468,
+    "title": "Ubrelvy and Alcohol: Treating a Drink-Triggered Migraine",
+    "slug": "ubrelvy-and-alcohol",
+    "excerpt": "Can you take Ubrelvy after drinking? What's known about ubrogepant and alcohol, how gepants differ from triptans, and when a headache needs a doctor.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "ubrelvy and alcohol",
+      "nurtec and alcohol",
+      "migraine",
+      "alcohol headache",
+      "medication safety",
+      "dhm"
+    ],
+    "readTime": 13,
+    "image": null
+  },
+  {
+    "id": 47928408,
+    "title": "Ultima Replenisher Review: Zero Sugar, Enough Sodium?",
+    "slug": "ultima-replenisher-review",
+    "excerpt": "A Ultima Replenisher review: what's in the zero-sugar powder, why 55 mg of sodium is the catch, and which mixes are dosed for real rehydration.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "ultima replenisher",
+      "electrolyte powder",
+      "hydration",
+      "hangover hydration",
+      "brand review"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 48219512,
+    "title": "Ursodiol and Alcohol: How Drinking Affects Your Liver Treatment",
+    "slug": "ursodiol-and-alcohol",
+    "excerpt": "Can you drink on ursodiol? Why there's no direct interaction, why it depends on gallstones vs PBC, and what to ask your hepatologist.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "ursodiol and alcohol",
+      "ursodeoxycholic acid",
+      "primary biliary cholangitis",
+      "gallstones",
+      "medication safety"
+    ],
+    "readTime": 13,
+    "image": null
+  },
+  {
+    "id": 99004479,
+    "title": "Verapamil and Alcohol: Levels Rise, Pressure Falls",
+    "slug": "verapamil-and-alcohol",
+    "excerpt": "Verapamil can raise your blood alcohol and keep you drunk longer, while both lower blood pressure. What the research shows and how to drink more safely.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "verapamil and alcohol",
+      "calcium channel blockers",
+      "blood pressure",
+      "migraine prevention",
+      "medication safety",
+      "dhm"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 73915482,
+    "title": "Vimpat and Alcohol: Seizure Control, Dizziness and Heart Risks",
+    "slug": "vimpat-and-alcohol",
+    "excerpt": "Can you drink on Vimpat (lacosamide)? How alcohol stacks with its dizziness, why drinking can trigger seizures, and the heart-rhythm check to know about.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "vimpat and alcohol",
+      "lacosamide",
+      "seizure medication",
+      "epilepsy",
+      "medication safety"
+    ],
+    "readTime": 13,
+    "image": null
+  },
+  {
+    "id": 53452131,
+    "title": "Vitamin E for Fatty Liver: The Supplement Doctors Actually Use",
+    "slug": "vitamin-e-for-fatty-liver",
+    "excerpt": "Vitamin E is the one supplement in actual NASH guidelines — backed by the PIVENS trial, limited to a narrow group, and carrying real high-dose risks.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "vitamin e for fatty liver",
+      "vitamin e",
+      "fatty liver",
+      "nash",
+      "pivens trial",
+      "liver health"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 53452098,
+    "title": "Vitamins for Liver Repair: What Deficiency Science Supports",
+    "slug": "vitamins-for-liver-repair",
+    "excerpt": "Vitamins don't rebuild a liver — but fixing the deficiencies heavy drinking causes (B1, folate, zinc, vitamin D) removes real obstacles to recovery.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "vitamins for liver repair",
+      "liver repair",
+      "b vitamins",
+      "thiamine",
+      "zinc",
+      "vitamin d"
+    ],
+    "readTime": 10,
+    "image": null
+  },
+  {
+    "id": 52612207,
+    "title": "Vodka Red Bull Hangover: The Crash After the Wide-Awake Drunk",
+    "slug": "vodka-red-bull-hangover",
+    "excerpt": "Why vodka Red Bull hangovers feel like two hangovers at once: caffeine hides how drunk you are, wrecks your sleep, and adds a crash on top.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "vodka red bull hangover",
+      "energy drinks and alcohol",
+      "caffeine",
+      "cocktails",
+      "hangover prevention",
+      "dhm"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": 20827053,
+    "title": "Water Retention After Drinking: Why You Weigh More the Day After",
+    "slug": "water-retention-after-drinking",
+    "excerpt": "Why you retain water after drinking: alcohol dehydrates you, then your body hoards fluid. How salt adds to it, how long it lasts, and when to worry.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "water retention after drinking",
+      "water weight",
+      "bloating",
+      "alcohol and weight",
+      "dehydration",
+      "dhm"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 15931441,
+    "title": "Waterboy Review: The Hangover Electrolyte Brand, Tested",
+    "slug": "waterboy-review",
+    "excerpt": "A Waterboy review: what's in Weekend Recovery, what big sodium and zero sugar do for a hangover, and how it compares to Liquid IV and LMNT.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "waterboy",
+      "waterboy review",
+      "electrolytes for hangover",
+      "weekend recovery",
+      "hydration",
+      "brand review"
+    ],
+    "readTime": 13,
+    "image": null
+  },
+  {
+    "id": 31857204,
+    "title": "What Causes Elevated Liver Enzymes: The Full Checklist",
+    "slug": "what-causes-elevated-liver-enzymes",
+    "excerpt": "Elevated liver enzymes on a blood test? The most likely causes ranked, the medications and supplements that raise them, and what your numbers mean.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "elevated liver enzymes",
+      "high liver enzymes causes",
+      "ALT and AST",
+      "fatty liver",
+      "liver health",
+      "alcohol and liver"
+    ],
+    "readTime": 13,
+    "image": null
+  },
+  {
+    "id": 18392047,
+    "title": "Whiskey vs Vodka Hangover: The Congener Gap, Measured",
+    "slug": "whiskey-vs-vodka-hangover",
+    "excerpt": "Does whiskey give a worse hangover than vodka? What the bourbon vs vodka study measured, how congeners compare, and when vodka nights end worse anyway.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "whiskey vs vodka hangover",
+      "whiskey hangover",
+      "vodka hangover",
+      "congeners",
+      "bourbon",
+      "dhm"
+    ],
+    "readTime": 14,
+    "image": null
+  },
+  {
+    "id": 15928463,
+    "title": "Why Do I Feel Hungover When I Didn't Drink? 6 Causes Explained",
+    "slug": "why-do-i-feel-hungover-without-drinking",
+    "excerpt": "Feeling hungover without drinking usually means sleep debt, dehydration, low blood sugar, migraine, allergies, or anxiety. How to tell which, and what helps.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "hungover without drinking",
+      "sleep debt",
+      "dehydration",
+      "migraine",
+      "anxiety",
+      "hangover symptoms"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 52918467,
+    "title": "Why Does Alcohol Make You Sweat? (And How to Stop It)",
+    "slug": "why-does-alcohol-make-you-sweat",
+    "excerpt": "Alcohol makes you sweat by widening blood vessels, building up acetaldehyde, and triggering a mini-withdrawal as it wears off. Here's how to stop it.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "why does alcohol make you sweat",
+      "alcohol sweating",
+      "acetaldehyde",
+      "alcohol flush",
+      "hangover sweats",
+      "vasodilation"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 51873246,
+    "title": "Xifaxan and Alcohol: Why the Answer Depends on Your Diagnosis",
+    "slug": "xifaxan-and-alcohol",
+    "excerpt": "Can you drink on Xifaxan? No direct interaction exists, but the real answer depends on why you take it: IBS-D is one conversation, liver disease another.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "xifaxan and alcohol",
+      "rifaximin",
+      "ibs-d",
+      "hepatic encephalopathy",
+      "medication safety",
+      "liver health"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 48215730,
+    "title": "Zantac 360 and Alcohol: The New Formula's Drinking Rules",
+    "slug": "zantac-and-alcohol",
+    "excerpt": "Zantac 360 is famotidine now, not ranitidine. Whether you can drink on it, taking it before drinking, and why hiding Asian flush with it is risky.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "zantac and alcohol",
+      "famotidine",
+      "heartburn",
+      "asian flush",
+      "medication safety",
+      "dhm"
+    ],
+    "readTime": 12,
+    "image": null
+  },
+  {
+    "id": "zbiotics-vs-liquid-iv",
+    "title": "ZBiotics vs Liquid IV: Prevention vs Rehydration",
+    "slug": "zbiotics-vs-liquid-iv",
+    "excerpt": "ZBiotics vs Liquid IV: one targets gut acetaldehyde before you drink, the other rehydrates after. What each does, cost per night, and how to use both.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "zbiotics vs liquid iv",
+      "zbiotics",
+      "liquid iv",
+      "hangover prevention",
+      "hangover hydration",
+      "dhm"
+    ],
+    "readTime": 11,
+    "image": null
+  },
+  {
+    "id": 31499094,
+    "title": "Zyn and Alcohol: Why Pouches Hit Different When You're Drinking",
+    "slug": "zyn-and-alcohol",
+    "excerpt": "Why Zyn pouches hit harder when you drink, how to tell nicotine sickness from the spins, why nicotine won't sober you up, and how it affects your hangover.",
+    "date": "2026-12-08",
+    "author": "DHM Guide Team",
+    "tags": [
+      "zyn and alcohol",
+      "nicotine pouches",
+      "nicotine and alcohol",
+      "hangover",
+      "medication safety",
+      "dhm"
+    ],
+    "readTime": 12,
     "image": null
   }
 ]

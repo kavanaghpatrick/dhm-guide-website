@@ -105,9 +105,17 @@ function Layout({ children }) {
     boxShadow: 'none',
   }
 
-  // Get navigation items from centralized router
+  // Get navigation items from centralized router.
+  // Money-page label overrides (growth wave 1): make /reviews read as the explicit
+  // money destination and shorten /compare so the lg row still fits 7 items + CTA.
+  // Net label width is shorter than before ("Compare Solutions" → "Compare" frees
+  // more space than "Best DHM Supplements" adds).
+  const NAV_LABEL_OVERRIDES = {
+    '/reviews': 'Best DHM Supplements',
+    '/compare': 'Compare',
+  }
   const navItems = getNavItems().map(route => ({
-    name: route.name,
+    name: NAV_LABEL_OVERRIDES[route.path] || route.name,
     href: route.path
   }))
 
@@ -524,7 +532,7 @@ function Layout({ children }) {
         }}
       >
         <div className="container mx-auto px-4">
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-5 gap-8">
             <div className="col-span-1 md:col-span-2">
               <div className="flex items-center space-x-2 mb-4">
                 <div
@@ -549,6 +557,42 @@ function Layout({ children }) {
               <p className="text-sm mt-3" style={{ color: 'var(--color-ink-soft)' }}>
                 As an Amazon Associate I earn from qualifying purchases made through links on this site, at no additional cost to you.
               </p>
+            </div>
+
+            {/* Start here — the money pages, first link column for prominence.
+                Internal nav links only (no affiliate CTAs in the footer, no orange). */}
+            <div>
+              <h3
+                className="font-semibold mb-4"
+                style={{ fontFamily: 'var(--font-display)', color: 'var(--color-ink)' }}
+              >
+                Start Here
+              </h3>
+              <ul className="space-y-1">
+                {[
+                  { href: '/reviews', label: 'Best DHM Supplements' },
+                  { href: '/compare', label: 'Compare DHM Products' },
+                  { href: '/never-hungover/dhm-dosage-guide-2025', label: 'DHM Dosage Guide' },
+                  { href: '/never-hungover/when-to-take-dhm-timing-guide-2025', label: 'When to Take DHM' },
+                ].map((link) => (
+                  <li key={link.href}>
+                    <a
+                      href={link.href}
+                      onClick={(e) => {
+                        if (e.metaKey || e.ctrlKey) return;
+                        e.preventDefault();
+                        handleNavigation(link.href);
+                      }}
+                      data-component-id="footer-start-here"
+                      data-placement="footer"
+                      className="nav-link text-sm"
+                      style={{ display: 'inline-flex', alignItems: 'center', minHeight: '48px' }}
+                    >
+                      {link.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
             </div>
 
             <div>

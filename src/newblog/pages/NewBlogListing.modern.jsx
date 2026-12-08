@@ -67,6 +67,14 @@ const FEATURED_SLUGS = [
   'dhm-safety-complete-guide-2025',
 ];
 
+// Pinned "essential guides": the four money pages, before the chronological list.
+const ESSENTIAL_GUIDES = [
+  { to: '/never-hungover/dhm-dosage-guide-2025', label: 'DHM dosage guide', id: 'hub-pin-dosage-guide' },
+  { to: '/never-hungover/when-to-take-dhm-timing-guide-2025', label: 'When to take DHM', id: 'hub-pin-timing-guide' },
+  { to: '/reviews', label: 'Best DHM supplements, ranked', id: 'hub-pin-reviews' },
+  { to: '/compare', label: 'Compare top brands', id: 'hub-pin-compare' },
+];
+
 // Dates in words, day first ("29 July 2025"), per the brief.
 const formatDate = (date) =>
   new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }).format(date);
@@ -271,6 +279,82 @@ const NewBlogListingModern = () => {
         </div>
       </header>
 
+      {/* ============================ TOP PICK STRIP ============================
+          The one buy button on the page. In-flow, never sticky; browse state only.
+          Sits above the fold because most affiliate clicks happen early in scroll. */}
+      {isBrowsing && railProduct && (
+        <aside className="blog-section blog-section--tight" aria-label="Our top pick">
+          <div className="blog-listing__wrap">
+            <div className="blog-rail blog-rail--top">
+              <div className="blog-rail__text">
+                <p className="blog-label">Our top pick</p>
+                <h3 className="blog-rail__name">{railProduct.name}</h3>
+                <p className="blog-rail__meta">
+                  <span className="stars" role="img" aria-label={`Rated ${railRating} out of 5`}>
+                    {Array.from({ length: 5 }, (_, i) => i < Math.round(railRating)).map((filled, i) => (
+                      <Star
+                        key={i}
+                        aria-hidden="true"
+                        style={
+                          filled
+                            ? { fill: 'currentColor', stroke: 'currentColor' }
+                            : { fill: 'none', color: 'var(--color-rule, #E7E3DB)' }
+                        }
+                      />
+                    ))}
+                  </span>
+                  <span>
+                    {railRating} from {(railProduct.reviews ?? 0).toLocaleString('en-US')} reviews ·{' '}
+                    {railProduct.price}
+                  </span>
+                  <CustomLink to="/reviews" className="blog-rail__all" data-component-id="hub-top-pick-full-list" data-placement="hub-top-pick">
+                    See the full ranked list
+                  </CustomLink>
+                </p>
+              </div>
+              <a
+                className="btn btn-cta btn-lg"
+                href={buildAffiliateUrl(railProduct.affiliateLink, {
+                  componentId: railComponentId,
+                  experimentKey: EXPERIMENT_KEY,
+                  variant: 'modern',
+                })}
+                target="_blank"
+                rel="nofollow sponsored noopener noreferrer"
+                data-experiment-key={EXPERIMENT_KEY}
+                data-variant="modern"
+                data-component-id={railComponentId}
+                data-placement="hub-top-pick"
+                data-product-name={railProduct.name}
+              >
+                Check Price on Amazon
+              </a>
+            </div>
+          </div>
+        </aside>
+      )}
+
+      {/* ============================ ESSENTIAL GUIDES ============================ */}
+      <nav className="blog-section blog-section--tight" aria-label="Essential guides">
+        <div className="blog-listing__wrap">
+          <p className="blog-label" id="blog-pins-label">Essential guides</p>
+          <div className="blog-pins" role="list" aria-labelledby="blog-pins-label">
+            {ESSENTIAL_GUIDES.map((g) => (
+              <CustomLink
+                key={g.id}
+                to={g.to}
+                className="blog-pin"
+                role="listitem"
+                data-component-id={g.id}
+                data-placement="hub-essential-guides"
+              >
+                {g.label}
+              </CustomLink>
+            ))}
+          </div>
+        </div>
+      </nav>
+
       {/* ============================ START HERE ============================ */}
       {isBrowsing && featuredPost && (
         <section className="blog-section" aria-labelledby="blog-start-here">
@@ -306,57 +390,6 @@ const NewBlogListingModern = () => {
             </CustomLink>
           </div>
         </section>
-      )}
-
-      {/* ============================ PRODUCT RAIL ============================
-          The one buy button on the page. In-flow, never sticky; browse state only. */}
-      {isBrowsing && railProduct && (
-        <aside className="blog-section blog-section--tight" aria-label="Our top-rated DHM supplement">
-          <div className="blog-listing__wrap">
-            <div className="blog-rail">
-              <div className="blog-rail__text">
-                <p className="blog-label">Our top-rated DHM supplement</p>
-                <h3 className="blog-rail__name">{railProduct.name}</h3>
-                <p className="blog-rail__meta">
-                  <span className="stars" role="img" aria-label={`Rated ${railRating} out of 5`}>
-                    {Array.from({ length: 5 }, (_, i) => i < Math.round(railRating)).map((filled, i) => (
-                      <Star
-                        key={i}
-                        aria-hidden="true"
-                        style={
-                          filled
-                            ? { fill: 'currentColor', stroke: 'currentColor' }
-                            : { fill: 'none', color: 'var(--color-rule, #E7E3DB)' }
-                        }
-                      />
-                    ))}
-                  </span>
-                  <span>
-                    {railRating} from {(railProduct.reviews ?? 0).toLocaleString('en-US')} reviews ·{' '}
-                    {railProduct.price}
-                  </span>
-                </p>
-              </div>
-              <a
-                className="btn btn-cta btn-lg"
-                href={buildAffiliateUrl(railProduct.affiliateLink, {
-                  componentId: railComponentId,
-                  experimentKey: EXPERIMENT_KEY,
-                  variant: 'modern',
-                })}
-                target="_blank"
-                rel="nofollow sponsored noopener noreferrer"
-                data-experiment-key={EXPERIMENT_KEY}
-                data-variant="modern"
-                data-component-id={railComponentId}
-                data-placement="hub_product_rail"
-                data-product-name={railProduct.name}
-              >
-                Check Price on Amazon
-              </a>
-            </div>
-          </div>
-        </aside>
       )}
 
       {/* ============================== ALL ARTICLES ============================== */}

@@ -74,6 +74,18 @@ export default function ReviewsModern() {
 
   return (
     <div className="theme-modern" data-money="reviews">
+      {/* 48px touch targets for every affiliate CTA on this page (Pattern #12).
+          Scoped <style> because money-pages.css belongs to another workstream. */}
+      <style>{`
+        main .theme-modern[data-money="reviews"] .btn-cta,
+        main .theme-modern[data-money="reviews"] .m-textlink { min-height: 48px; }
+        /* Inline prose affiliate anchors (the verdict's NusaPure / Double Wood
+           links) stay inline for reading flow, but vertical padding expands
+           their hit area to >=48px without moving the line box. */
+        main .theme-modern[data-money="reviews"] .m-alt a[data-placement="reviews_verdict_text"] {
+          padding-block: 14px;
+        }
+      `}</style>
       <div className="m-shell m-shell--wide">
         <div className="m-head" data-testid="reviews-hero-modern">
           <p className="m-eyebrow t-label">Buying guide</p>
