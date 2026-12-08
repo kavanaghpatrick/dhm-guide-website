@@ -95,10 +95,24 @@ const detectElementType = (element) => {
  * Extract element metadata
  */
 const getElementMetadata = (element, elementType) => {
+  // Stable element_id: explicit data-component-id (on the element or its
+  // anchor/button), else the element's own DOM id. When none exists this is
+  // left unset and trackElementClick falls back to the element type, so the
+  // property is never null (it was null on 319/319 events in the 60d to
+  // 2026-12-08).
+  const interactive = element.closest('a, button');
+  const elementId =
+    element.dataset?.componentId ||
+    interactive?.dataset?.componentId ||
+    element.id ||
+    interactive?.id ||
+    null;
+
   const metadata = {
     element_text: element.textContent?.trim().substring(0, 50) || '',
     scroll_depth_at_click: getScrollDepth()
   };
+  if (elementId) metadata.element_id = elementId;
 
   // Add type-specific metadata
   switch (elementType) {

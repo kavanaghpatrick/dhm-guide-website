@@ -27,6 +27,27 @@ const NEW_CONTENT = (process.env.CONTENT_SLUGS || 'how-to-prevent-a-hangover,bes
 // these slugs skip ONLY the ">=1 affiliate CTA" assertion.
 const AFFILIATE_EXEMPT = new Set(['xanax-and-alcohol', 'eliquis-and-alcohol', 'blackout-drunk', 'kava-and-alcohol', 'ativan-and-alcohol', 'seroquel-and-alcohol', 'muscle-relaxers-and-alcohol', 'klonopin-and-alcohol', 'oxycodone-and-alcohol', 'chest-pain-after-drinking', 'lithium-and-alcohol', 'vomiting-blood-after-drinking', 'black-stool-after-drinking', 'liver-pain-after-drinking', 'methotrexate-and-alcohol', 'abilify-and-alcohol', 'keppra-and-alcohol', 'alcohol-and-depression', 'severe-hangover-symptoms', 'topiramate-and-alcohol', 'valium-and-alcohol', 'anxiety-medication-and-alcohol', 'baclofen-and-alcohol', 'sleep-aids-and-alcohol', 'is-drinking-every-day-bad', 'olanzapine-and-alcohol', 'latuda-and-alcohol', 'warfarin-and-alcohol', 'xarelto-and-alcohol', 'plavix-and-alcohol', 'tramadol-and-alcohol', 'depakote-and-alcohol', 'breath-smells-like-alcohol-without-drinking', 'ambien-and-alcohol', 'shortness-of-breath-after-drinking', 'left-side-pain-after-drinking', 'st-johns-wort-and-alcohol', 'swollen-lymph-nodes-after-drinking', 'yellow-eyes-after-drinking', 'risperidone-and-alcohol', 'vraylar-and-alcohol', 'hydrocodone-and-alcohol', 'fioricet-and-alcohol']);
 
+// First-affiliate-link placement gate (2026-12-08 link-placement pilot,
+// docs/seo/link-pilot-2026-12-08.md). PostHog: 112 of 133 affiliate clicks
+// happen above 25% scroll depth, but the expansion template buried its first
+// link at 74-86% content depth. Proven converters place it at 3-9%.
+// Rule: first affiliate link must sit within the first 30% of content.
+// Scope: opt-in allowlist, NOT the whole gated cohort — 567 of 585 existing
+// non-exempt gated posts have deep-only links and would fail wholesale.
+// MECHANISM: every NEW monetizable (non-AFFILIATE_EXEMPT) post added to
+// NEW_CONTENT from 2026-12-08 onward MUST also be added here. If the pilot's
+// 2027-01-05 read proves out and legacy posts are migrated, flip this to
+// default-on with a grandfather list instead.
+const FIRST_LINK_EARLY = new Set([
+  'zbiotics-vs-morning-recovery',
+  'coricidin-and-alcohol',
+  'gaviscon-and-alcohol',
+  'iron-infusion-and-alcohol',
+  'theraflu-and-alcohol',
+]);
+const FIRST_LINK_MAX_DEPTH = 0.30;
+const AFFILIATE_LINK_RE = /amzn\.to\/\w+|amazon\.[a-z.]+\/dp\//i;
+
 // Unambiguous medical OVERCLAIMS that must never appear (health-content policy).
 // Deliberately tight so honest discussion ("you can't truly cure a hangover")
 // does NOT trip it — only guarantees / absolutes do.
@@ -165,6 +186,16 @@ for (const slug of NEW_CONTENT) {
       }
       const internal = (c.match(/\]\(\/(reviews|guide|compare|research|dhm-dosage-calculator|never-hungover)[^)]*\)/g) || []).length;
       expect(internal, '>= 2 internal links to money pages / posts').toBeGreaterThanOrEqual(2);
+    });
+
+    test('monetization: first affiliate link within the first 30% of content', () => {
+      test.skip(!post, 'post missing');
+      test.skip(!FIRST_LINK_EARLY.has(slug), 'not in the first-link-early cohort (see FIRST_LINK_EARLY mechanism note)');
+      const c = post.content || '';
+      const m = c.match(AFFILIATE_LINK_RE);
+      expect(m, 'has at least one affiliate link').toBeTruthy();
+      const depth = m.index / c.length;
+      expect(depth, `first affiliate link at ${(depth * 100).toFixed(1)}% depth; must be <= ${FIRST_LINK_MAX_DEPTH * 100}%`).toBeLessThanOrEqual(FIRST_LINK_MAX_DEPTH);
     });
 
     test('health-content compliance: no overclaiming language', () => {
