@@ -18,6 +18,7 @@ import Picture from '../../components/Picture';
 import { Link as CustomLink } from '../../components/CustomLink';
 import { trackElementClick } from '../../lib/posthog';
 import InlineComparisonTable from '../../components/InlineComparisonTable';
+import TopPickStrip, { shouldShowTopPick, TOP_PICK_EXEMPT_SLUGS } from './TopPickStrip';
 import { cleanMarkdown } from '../utils/cleanMarkdown.js';
 import '../../styles/theme-modern.css';
 
@@ -973,6 +974,32 @@ const NewBlogPost = () => {
                     return <>{parts}</>;
                   };
 
+                  // Auto-inject the TopPick affiliate strip right after the
+                  // intro (before the first H2). shouldShowTopPick suppresses
+                  // it on AFFILIATE_EXEMPT safety pages, skipReviewsCta posts,
+                  // and posts whose first 30% already carries an affiliate
+                  // link or inline comparison table (no doubling up).
+                  const showTopPick = shouldShowTopPick(post, fullContent);
+                  const renderWithTopPick = (md, keyPrefix) => {
+                    if (!showTopPick) return renderMarkdownWithMarkers(md, keyPrefix);
+                    const h2Idx = md.indexOf('\n## ');
+                    if (h2Idx === -1) {
+                      return (
+                        <>
+                          {renderMarkdownWithMarkers(md, keyPrefix)}
+                          <TopPickStrip postSlug={post.slug} />
+                        </>
+                      );
+                    }
+                    return (
+                      <>
+                        {renderMarkdownWithMarkers(md.slice(0, h2Idx), `${keyPrefix}-intro`)}
+                        <TopPickStrip postSlug={post.slug} />
+                        {renderMarkdownWithMarkers(md.slice(h2Idx + 1), `${keyPrefix}-rest`)}
+                      </>
+                    );
+                  };
+
                   // Auto-inject template-level /reviews CTA at ~30% and end of body.
                   // Skip if: post opts out (post.skipReviewsCta), slug is in skip list
                   // (already has in-content /reviews CTAs), or body is too short.
@@ -983,13 +1010,13 @@ const NewBlogPost = () => {
                     fullContent.length >= TEMPLATE_CTA_MIN_CONTENT_LENGTH;
 
                   if (!showTemplateCta) {
-                    return renderMarkdownWithMarkers(fullContent, 'full');
+                    return renderWithTopPick(fullContent, 'full');
                   }
 
                   const [contentBefore, contentAfter] = splitContentAtRatio(fullContent, 0.3);
                   return (
                     <>
-                      {renderMarkdownWithMarkers(contentBefore, 'before')}
+                      {renderWithTopPick(contentBefore, 'before')}
                       {contentAfter && (
                         <>
                           <InlineReviewsCTA placement="blog_template_mid" postSlug={post.slug} />
@@ -1019,6 +1046,30 @@ const NewBlogPost = () => {
               ))}
             </ul>
           </section>
+        )}
+
+        {post && !post.skipReviewsCta && !TOP_PICK_EXEMPT_SLUGS.has(post.slug) && (
+          <nav className="post-related" aria-label="DHM buying guides">
+            <h2 className="post-related__title">Choosing a DHM supplement?</h2>
+            <div className="not-prose flex flex-wrap gap-3 mt-3">
+              <CustomLink
+                to="/reviews"
+                className="touch-target min-h-[48px] px-5 py-3 rounded-lg border border-gray-300 text-sm font-medium text-gray-900 hover:border-green-700 hover:text-green-700 transition-colors"
+                data-placement="post-footer-nav"
+                data-component-id="post-footer-reviews"
+              >
+                Read our DHM supplement reviews
+              </CustomLink>
+              <CustomLink
+                to="/compare"
+                className="touch-target min-h-[48px] px-5 py-3 rounded-lg border border-gray-300 text-sm font-medium text-gray-900 hover:border-green-700 hover:text-green-700 transition-colors"
+                data-placement="post-footer-nav"
+                data-component-id="post-footer-compare"
+              >
+                Compare brands side by side
+              </CustomLink>
+            </div>
+          </nav>
         )}
       </div>
     </div>

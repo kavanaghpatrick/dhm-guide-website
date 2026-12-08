@@ -1,60 +1,98 @@
 import React, { useState, useEffect, useRef, useCallback } from 'react';
-import { X, Star } from 'lucide-react';
+import { X } from 'lucide-react';
 import topProductsData from '../data/topProducts.json';
 import { useMobileOptimization } from '../hooks/useMobileOptimization';
+import { useRouter } from '../hooks/useRouter';
 import { trackElementClick } from '../lib/posthog';
 import { buildAffiliateUrl } from '../lib/utm-builder';
 
 /**
- * StickyMobileCTA - Persistent floating CTA bar for mobile devices
+ * StickyMobileCTA - Contextual sticky bar for mobile blog posts.
  *
- * Ships 100% to mobile (no feature flag). Surfaces topProductsData[0]
- * directly with Amazon affiliate link. Scroll-up shows / scroll-down hides
- * (UX standard). Dismiss persists per-session via sessionStorage.
+ * Redesigned 2026-12-08 (gas-pedal wave 1): the old always-on bar earned
+ * 22 dismisses per click in 90 days. Now it is polite and contextual:
+ *  - Blog posts only (/never-hungover/:slug), never on money pages or home.
+ *  - Appears only past 40% scroll depth (engaged readers).
+ *  - AFFILIATE_EXEMPT posts never show it: exempt posts carry zero affiliate
+ *    links in their content, so we gate on an affiliate link existing inside
+ *    <main>. The bar itself renders outside <main>, so it never self-matches.
+ *  - Slim single line: "Top pick: <product>" + "Check price".
+ *  - Dismiss remembered for the session (sessionStorage, try/catch).
  *
- * Pattern #12: orange-500/600 gradient (high-contrast CTA).
- * Pattern #16: z-40 sits above main content, below modals (z-50+).
+ * Tracking: element_ids mobile-sticky-cta-primary / mobile-sticky-cta-dismiss
+ * are unchanged so dashboards stay continuous. The affiliate click itself is
+ * counted by the global listener (useAffiliateTracking) via the anchor's
+ * data-component-id / data-placement — no per-button affiliate onClick.
+ *
+ * Pattern #12: orange CTA. Pattern #16: z-40 above content, below modals.
  */
+
+const SCROLL_DEPTH_THRESHOLD = 0.4;
+const DISMISS_KEY = 'sticky-cta-dismissed';
+
+function readDismissed() {
+  try {
+    return sessionStorage.getItem(DISMISS_KEY) === '1';
+  } catch {
+    return false;
+  }
+}
+
 export default function StickyMobileCTA() {
   const product = topProductsData[0];
+  const { currentPath } = useRouter();
   const [visible, setVisible] = useState(false);
-  const [dismissed, setDismissed] = useState(false);
-  const lastScrollY = useRef(0);
+  const [dismissed, setDismissed] = useState(readDismissed);
   const ticking = useRef(false);
   const { hapticFeedback } = useMobileOptimization();
 
+  // Blog post pages only (not the /never-hungover listing).
+  const isBlogPost = /^\/never-hungover\/./.test(currentPath);
+
   const updateVisibility = useCallback(() => {
-    const currentY = window.scrollY;
-    const distanceFromBottom = document.documentElement.scrollHeight - (currentY + window.innerHeight);
-    const scrollingUp = currentY < lastScrollY.current;
-    // Show: past 200px AND scrolling up AND not near footer. Else hide.
-    setVisible(currentY > 200 && scrollingUp && distanceFromBottom > 600);
-    lastScrollY.current = currentY;
     ticking.current = false;
+    const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+    const depth = scrollable > 0 ? window.scrollY / scrollable : 0;
+    if (depth < SCROLL_DEPTH_THRESHOLD) {
+      setVisible(false);
+      return;
+    }
+    // Monetizable = the post content carries at least one AFFILIATE link
+    // (amzn.to short link or our tag). AFFILIATE_EXEMPT posts have none, so
+    // this respects the exemption without duplicating the slug list. A plain
+    // untagged amazon.com citation must NOT count — an exempt safety post may
+    // legitimately cite one, and matching it would leak the CTA there.
+    const monetizable = !!document.querySelector(
+      'main a[href*="amzn.to"], main a[href*="tag=dhmguide-20"]'
+    );
+    setVisible(monetizable);
   }, []);
 
   const handleScroll = useCallback(() => {
     if (!ticking.current) {
-      window.requestAnimationFrame(updateVisibility);
       ticking.current = true;
+      window.requestAnimationFrame(updateVisibility);
     }
   }, [updateVisibility]);
 
   useEffect(() => {
-    if (sessionStorage.getItem('sticky-cta-dismissed')) {
-      setDismissed(true);
-      return;
-    }
-    lastScrollY.current = window.scrollY;
+    setVisible(false);
+    if (dismissed || !isBlogPost) return undefined;
     window.addEventListener('scroll', handleScroll, { passive: true });
+    // Evaluate immediately: covers restored scroll positions / anchor jumps.
+    handleScroll();
     return () => window.removeEventListener('scroll', handleScroll);
-  }, [handleScroll]);
+  }, [dismissed, isBlogPost, currentPath, handleScroll]);
 
-  if (dismissed || !visible) return null;
+  if (dismissed || !isBlogPost || !visible) return null;
 
   const handleDismiss = () => {
     setDismissed(true);
-    sessionStorage.setItem('sticky-cta-dismissed', '1');
+    try {
+      sessionStorage.setItem(DISMISS_KEY, '1');
+    } catch {
+      // Private mode / blocked storage: in-memory dismiss still applies.
+    }
     trackElementClick('mobile_sticky_cta_dismiss', {
       product_name: product.name,
       element_id: 'mobile-sticky-cta-dismiss',
@@ -79,36 +117,17 @@ export default function StickyMobileCTA() {
     <div
       className="md:hidden fixed bottom-0 inset-x-0 z-40 pb-[env(safe-area-inset-bottom)] animate-in slide-in-from-bottom duration-300"
       style={{
-        // Modern warm surface + warm hairline top border (border-first, subtle warm
-        // shadow) — replaces the cold bg-white / border-gray-200 / heavy shadow-lg.
         backgroundColor: '#FFFFFF',
         borderTop: '1px solid #E7E3DB', // --color-border
         boxShadow: '0 -1px 2px rgb(26 29 26 / 0.04), 0 -8px 24px -8px rgb(26 29 26 / 0.08)',
       }}
       role="complementary"
-      aria-label="Top DHM product quick access"
+      aria-label="Top pick quick link"
     >
-      <div className="flex items-center gap-2 px-3 py-2 min-h-[56px]">
-        <div className="flex-1 min-w-0">
-          <div className="flex items-center gap-1.5">
-            {/* Rank badge — brand green (orange is reserved for the buy CTA only). */}
-            <span
-              className="inline-flex items-center justify-center text-[10px] font-bold rounded-full w-5 h-5 flex-shrink-0"
-              style={{ backgroundColor: '#15803d', color: '#ffffff' }} // solid brand green + white "1" → AA (~4.9:1)
-            >
-              1
-            </span>
-            <p className="text-sm font-semibold text-gray-900 truncate">{product.name}</p>
-          </div>
-          <div className="flex items-center gap-2 text-xs text-gray-600 mt-0.5">
-            <span className="font-semibold text-gray-900">{product.price}</span>
-            <span className="inline-flex items-center gap-0.5">
-              {/* Warm-gold star (--color-star) — review convention, distinct from CTA orange. */}
-              <Star className="w-3 h-3" style={{ fill: '#E8A317', color: '#E8A317' }} aria-hidden="true" />
-              {product.rating}
-            </span>
-          </div>
-        </div>
+      <div className="flex items-center gap-2 pl-4 pr-1 py-1">
+        <p className="flex-1 min-w-0 text-sm text-gray-700 truncate">
+          Top pick: <span className="font-semibold text-gray-900">{product.name}</span>
+        </p>
 
         <a
           href={href}
@@ -118,15 +137,20 @@ export default function StickyMobileCTA() {
           data-product-name={product.name}
           data-component-id="mobile-sticky-cta-primary"
           onClick={handleClick}
-          className="flex-shrink-0 bg-gradient-to-r from-orange-500 to-orange-600 hover:from-orange-600 hover:to-orange-700 active:opacity-90 text-white px-4 py-2.5 rounded-lg text-sm font-semibold whitespace-nowrap min-h-[44px] flex items-center transition-all"
+          // Inline min sizes: calculator-enhancements.css has an unlayered
+          // mobile rule (button/input 44px) that outranks Tailwind's layered
+          // utilities, so the 48px touch target must be inline.
+          style={{ minHeight: '48px' }}
+          className="flex-shrink-0 bg-gradient-to-r from-orange-500 to-orange-600 hover:from-orange-600 hover:to-orange-700 active:opacity-90 text-white px-4 rounded-lg text-sm font-semibold whitespace-nowrap flex items-center transition-all"
         >
-          Check Price
+          Check price
         </a>
 
         <button
           onClick={handleDismiss}
           aria-label="Dismiss"
-          className="flex-shrink-0 text-gray-400 hover:text-gray-600 active:opacity-90 min-h-[44px] min-w-[44px] flex items-center justify-center transition-colors"
+          style={{ minHeight: '48px', minWidth: '48px' }}
+          className="flex-shrink-0 text-gray-400 hover:text-gray-600 active:opacity-90 flex items-center justify-center transition-colors"
         >
           <X className="w-5 h-5" aria-hidden="true" />
         </button>

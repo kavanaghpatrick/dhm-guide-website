@@ -103,9 +103,11 @@ export default function About() {
 
             <p className="lead">
               DHM Guide explains what the published research says about DHM
-              (dihydromyricetin) and hangovers, and compares DHM supplements on
-              dose, price per serving and Amazon ratings. We read labels against
-              the studies. We do not lab-test products.
+              (dihydromyricetin) and hangovers, and{' '}
+              <Link to="/reviews">compares DHM supplements</Link> on dose, price
+              per serving and Amazon ratings. We read labels against the studies,
+              including <Link to="/never-hungover/dhm-dosage-guide-2025">how much to take</Link>.
+              We do not lab-test products.
             </p>
 
             <div
@@ -315,6 +317,33 @@ export default function About() {
                 </div>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ============================ REVIEWS FUNNEL ============================ */}
+      <section className="section">
+        <div className="container">
+          <div className="cta-band card">
+            <span className="eyebrow">Where to go next</span>
+            <h2>Ready to try DHM?</h2>
+            <p className="lead">
+              See the seven DHM supplements we compared on dose, price per serving
+              and Amazon ratings, and the one we would pick.
+            </p>
+            <div className="cta-band__actions">
+              <Link
+                to="/reviews"
+                className="btn btn-secondary btn-lg"
+                style={{ textDecoration: 'none' }}
+                data-track="cta"
+                data-cta-text="See the comparison"
+                data-cta-destination="/reviews"
+              >
+                See the comparison
+                <ArrowRight aria-hidden="true" />
+              </Link>
+            </div>
           </div>
         </div>
       </section>

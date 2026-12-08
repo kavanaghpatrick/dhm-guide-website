@@ -179,7 +179,7 @@ export default function DosageCalculatorEnhanced() {
 
   const minW = weightUnit === 'lbs' ? 90 : 40
   const maxW = weightUnit === 'lbs' ? 350 : 160
-  const segBtn = { minHeight: 44, paddingInline: '1rem' }
+  const segBtn = { minHeight: 48, paddingInline: '1rem' }
   const group = { display: 'flex', flexDirection: 'column', gap: 'var(--space-3)' }
 
   return (
@@ -376,7 +376,11 @@ export default function DosageCalculatorEnhanced() {
 
             <p style={{ margin: 'var(--space-4) 0 0', fontSize: 'var(--text-small)' }}>
               A starting point, not medical advice. No human trial has tested DHM doses, so the rule
-              above is ours.
+              above is ours. The{' '}
+              <Link to="/never-hungover/dhm-dosage-guide-2025" style={{ color: 'var(--color-accent)' }}>
+                dosage guide
+              </Link>{' '}
+              explains where it comes from.
             </p>
 
             <div style={{ marginTop: 'var(--space-6)', paddingTop: 'var(--space-6)', borderTop: '1px solid var(--color-rule)' }}>
@@ -398,13 +402,13 @@ export default function DosageCalculatorEnhanced() {
                 data-component-id="calculator-result-cta"
                 data-placement="calculator_result"
                 data-product-name={match.product.name}
-                style={{ boxShadow: 'none' }}
+                style={{ boxShadow: 'none', minHeight: 48 }}
               >
                 Check price on Amazon
               </a>
               <p style={{ margin: 'var(--space-4) 0 0', fontSize: 'var(--text-small)' }}>
                 <Link to="/reviews" style={{ color: 'var(--color-accent)' }}>
-                  Or compare all eight products we track
+                  Or compare all {topProducts.length} products we track
                   <ChevronRight aria-hidden="true" style={{ display: 'inline', width: '1em', height: '1em', verticalAlign: '-0.15em' }} />
                 </Link>
               </p>

@@ -306,7 +306,48 @@
   color: var(--color-ink-soft, #4A4E48);
   margin: 0;
 }
-[data-blog="listing"] .blog-rail .btn-cta { flex: 0 0 auto; box-shadow: none; }
+[data-blog="listing"] .blog-rail .btn-cta { flex: 0 0 auto; box-shadow: none; min-height: 48px; }
+
+/* Slim variant for the top-of-page strip. */
+[data-blog="listing"] .blog-rail--top { padding-block: var(--_s0); }
+[data-blog="listing"] .blog-rail__all {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  font-weight: 600;
+  color: var(--_accent);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+/* ---------- pinned essential guides ---------- */
+[data-blog="listing"] .blog-pins {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+[data-blog="listing"] .blog-pin {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  min-width: 48px;
+  padding: 0.5rem 1rem;
+  font-size: var(--_small);
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--color-ink, #1A1D1A);
+  text-decoration: none;
+  border: 1px solid var(--_rule);
+  border-radius: var(--radius, 0.5rem);
+  transition: border-color var(--transition, 180ms ease-out),
+              color var(--transition, 180ms ease-out);
+}
+[data-blog="listing"] .blog-pin:hover {
+  border-color: var(--_accent);
+  color: var(--_accent);
+}
 
 /* ---------- the article list ---------- */
 [data-blog="listing"] .blog-grid {

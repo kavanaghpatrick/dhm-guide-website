@@ -352,6 +352,10 @@ export default function ResearchModern() {
               studies, RCTs eliminate bias through random assignment, control groups, and blinded
               protocols. That is why the lack of a large DHM-only hangover trial matters: until one
               exists, the case for <strong>DHM for hangovers</strong> rests mostly on animal work.
+              If you decide to try it anyway, our{' '}
+              <Link to="/never-hungover/dhm-dosage-guide-2025">dosage guide</Link> covers how much
+              people take, and our <Link to="/reviews">product comparison</Link> sets the seven
+              supplements we track side by side.
             </p>
           </div>
         </div>

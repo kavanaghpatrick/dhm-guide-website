@@ -185,9 +185,9 @@
     "brand": "Flyby",
     "rating": 4.3,
     "reviews": 7200,
-    "price": "$14.49",
-    "pricePerServing": "$3.62",
-    "servings": 4,
+    "price": "~$19",
+    "pricePerServing": "~$1.90",
+    "servings": 10,
     "dhm": "300mg",
     "purity": "Proprietary extraction",
     "badge": "Comprehensive Formula",
@@ -201,8 +201,8 @@
       "Feel refreshed, not drained next day"
     ],
     "cons": [
-      "Higher cost per serving at $3.62",
-      "Only 4 servings per package",
+      "Costs the most here per 1,000 mg of DHM",
+      "Only 10 servings per package",
       "Complex ingredient list may not suit sensitive users"
     ],
     "bestFor": "Party people who need serious protection",

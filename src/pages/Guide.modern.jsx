@@ -67,7 +67,7 @@ export default function GuideModern() {
               <div className="post-offer">
                 <p className="post-offer__title">Already decided to try it?</p>
                 <p className="post-offer__text">
-                  We compare eight DHM products on dose, price per serving and Amazon ratings.
+                  We compare seven DHM products on dose, price per serving and Amazon ratings.
                 </p>
                 <Link to="/reviews" className="btn btn-secondary" data-track="cta" data-cta-destination="/reviews">
                   See the comparison
@@ -217,7 +217,7 @@ export default function GuideModern() {
                 capsules.
               </p>
               <div className="post-offer">
-                <p className="post-offer__title">Compare the eight products we track</p>
+                <p className="post-offer__title">Compare the seven products we track</p>
                 <p className="post-offer__text">
                   Dose, price per serving and Amazon ratings side by side, and the one we would pick.
                 </p>
