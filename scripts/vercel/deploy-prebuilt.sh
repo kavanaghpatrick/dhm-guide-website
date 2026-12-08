@@ -31,9 +31,11 @@ set -euo pipefail
 
 EXPECTED_PROJECT="prj_aYDeKmvlRqF0qOA4BLQ9HucYRi1P" # dhm-guide-website
 DRY_RUN=0
-[ "${1:-}" = "--dry-run" ] && DRY_RUN=1
 
 fail() { echo "ABORT: $*" >&2; exit 1; }
+
+# Anything but no argument or exactly --dry-run aborts, so a typo never deploys.
+case "${1:-}" in "") ;; --dry-run) DRY_RUN=1 ;; *) fail "unknown argument: $1" ;; esac
 
 REPO="$(git rev-parse --show-toplevel)"
 cd "$REPO"
@@ -52,7 +54,7 @@ REF="${DEPLOY_REF:-origin/main}"
 [ "$REF" = "origin/main" ] || [ "$DRY_RUN" = 1 ] || fail "real deploys build origin/main only (DEPLOY_REF=$REF needs --dry-run)"
 SHA=$(git rev-parse "$REF")
 WT="$(mktemp -d "${TMPDIR:-/tmp}/dhm-deploy.XXXXXX")/site"
-cleanup() { cd "$REPO" && git worktree remove --force "$WT" >/dev/null 2>&1 || true; }
+cleanup() { cd "$REPO" && git worktree remove --force "$WT" >/dev/null 2>&1; rmdir "$(dirname "$WT")" 2>/dev/null || true; }
 trap cleanup EXIT
 git worktree add -q --detach "$WT" "$SHA"
 mkdir -p "$WT/.vercel"
@@ -77,7 +79,7 @@ TZ=UTC vercel build --prod
 O=.vercel/output
 STATIC=$O/static
 python3 - <<'PY' || fail "routing preflight failed"
-import json, sys
+import json, re, sys
 cfg = json.load(open(".vercel/output/config.json"))
 src = json.load(open("vercel.json"))
 routes = cfg.get("routes", [])
@@ -86,8 +88,9 @@ if cfg.get("version") != 3:
     problems.append("config.json is not version 3")
 locs = {r.get("headers", {}).get("Location") for r in routes if 300 <= (r.get("status") or 0) < 400}
 for red in src.get("redirects", []):
-    want = red["destination"].split(":")[0].split("$")[0]
-    if not any(l and l.startswith(want) for l in locs):
+    # Vercel compiles :slug* / :path* params to $1, so match the exact Location.
+    want = re.sub(r":\w+\*?", "$1", red["destination"])
+    if want not in locs:
         problems.append(f"redirect to {red['destination']} missing")
 if not any((r.get("headers") or {}).get("Access-Control-Allow-Origin") for r in routes):
     problems.append("/ingest CORS header missing")
@@ -109,7 +112,7 @@ KEY=$(grep -oE "phc_[A-Za-z0-9]+" src/lib/posthog.js | head -1)
 [ -n "$KEY" ] || fail "no PostHog key found in src/lib/posthog.js"
 grep -rqF "$KEY" "$STATIC/assets/" || fail "PostHog key is not in the built bundle (analytics would be dead)"
 if grep -rlqF "SENSITIVE" "$STATIC/assets/"; then fail "a SENSITIVE placeholder is baked into the bundle"; fi
-python3 - "$PWD" <<'PY'
+python3 - "$(pwd -P)" <<'PY'
 import json, os, sys
 root = sys.argv[1]
 p = ".vercel/output/builds.json"
