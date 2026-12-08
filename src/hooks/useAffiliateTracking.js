@@ -24,9 +24,12 @@ const getScrollDepth = () => {
 };
 
 /**
- * Detect link placement based on DOM location
+ * Detect link placement from DOM location heuristics (legacy behavior).
+ * Kept verbatim and still emitted as `placement_detected` so dashboards
+ * built on the old heuristic values ('product-card', 'comparison-table', …)
+ * keep working after the explicit-tag fix below.
  */
-const detectPlacement = (link) => {
+const detectPlacementHeuristic = (link) => {
   if (!link) return 'unknown';
 
   // Check semantic elements first
@@ -41,11 +44,21 @@ const detectPlacement = (link) => {
   if (link.closest('.product-card, .review-card, [class*="product"]')) return 'product-card';
   if (link.closest('.cta, [class*="cta"]')) return 'cta-section';
 
-  // Check data attributes
-  if (link.dataset.placement) return link.dataset.placement;
-
   // Default to unknown so untagged links are visible in analytics
   return 'unknown_placement';
+};
+
+/**
+ * Resolve placement: an explicit data-placement tag ALWAYS wins over the
+ * class-pattern heuristics. Before 2026-12-08 the heuristics ran first, so
+ * a tagged link inside a classed container (e.g. the /reviews CTA with
+ * data-placement="product_card" inside class="product-card") silently sent
+ * the heuristic value and the tagged value never reached PostHog.
+ */
+const detectPlacement = (link) => {
+  if (!link) return 'unknown';
+  if (link.dataset.placement) return link.dataset.placement;
+  return detectPlacementHeuristic(link);
 };
 
 /**
@@ -215,6 +228,7 @@ export function useAffiliateTracking(options = {}) {
       url: href,
       productName: extractProductName(link),
       placement: detectPlacement(link),
+      placementDetected: detectPlacementHeuristic(link),
       pagePath: window.location.pathname,
       pageTitle: document.title,
       scrollDepth: getScrollDepth(),

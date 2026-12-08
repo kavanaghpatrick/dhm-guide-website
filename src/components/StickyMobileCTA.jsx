@@ -55,7 +55,10 @@ export default function StickyMobileCTA() {
   const handleDismiss = () => {
     setDismissed(true);
     sessionStorage.setItem('sticky-cta-dismissed', '1');
-    trackElementClick('mobile_sticky_cta_dismiss', { product_name: product.name });
+    trackElementClick('mobile_sticky_cta_dismiss', {
+      product_name: product.name,
+      element_id: 'mobile-sticky-cta-dismiss',
+    });
   };
 
   const handleClick = () => {
@@ -64,6 +67,7 @@ export default function StickyMobileCTA() {
       product_name: product.name,
       price: product.price,
       placement: 'sticky_bottom',
+      element_id: 'mobile-sticky-cta-primary',
     });
   };
 

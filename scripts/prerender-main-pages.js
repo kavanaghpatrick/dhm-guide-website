@@ -238,7 +238,16 @@ const pages = [
     title: 'Compare DHM Supplements Side by Side (2026)',
     description: 'Put up to four DHM supplements side by side: dose, price per serving, the cost of a 1,000 mg dose, servings and Amazon ratings.',
     ogImage: '/compare-og.jpg',
-    bodyStub: '<h1>Compare DHM supplements side by side</h1><p>Pick up to four products. The table lines them up on dose, price, the cost of a 1,000 mg dose and Amazon ratings.</p><p>For the product we would buy and why, see the <a href="/reviews">DHM supplement reviews</a>.</p>'
+    bodyStub: '<h1>Compare DHM supplements side by side</h1><p>Pick up to four products. The table lines them up on dose, price, the cost of a 1,000 mg dose and Amazon ratings.</p><p>For the product we would buy and why, see the <a href="/reviews">DHM supplement reviews</a>.</p>',
+    // ItemList schema for the compare tool — same data source and score order as
+    // /reviews so both money pages carry Product rich-result markup. Mirrors the
+    // product picker in Compare.modern.jsx (topProductsData, sorted by score).
+    itemListSchema: generateItemListSchema({
+      name: 'Compare DHM Supplements Side by Side',
+      description: 'DHM supplements compared on dose, price per serving and Amazon ratings',
+      itemUrlBase: 'https://www.dhmguide.com/compare',
+      products: [...topProducts].sort((a, b) => b.score - a.score)
+    })
   }
 ];
 

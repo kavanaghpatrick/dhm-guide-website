@@ -178,7 +178,11 @@ export function trackElementClick(elementType, properties = {}) {
     page_path: window.location.pathname,
     page_type: getPageType(),
     device_type: getDeviceType(),
-    ...properties
+    ...properties,
+    // Always-set grouping key (was null on 319/319 events in the 60d to
+    // 2026-12-08). Callers pass a real id; fall back to the element type so
+    // breakdowns never group to null.
+    element_id: properties.element_id ?? elementType
   });
 
   // Track CTA clicks as funnel step
@@ -301,6 +305,9 @@ export function trackAffiliateClick(properties) {
     url: properties.url,
     product_name: properties.productName,
     placement: properties.placement,
+    // Legacy heuristic value (always sent) — dashboards keyed on the old
+    // class-detected values ('product-card', 'comparison-table') read this.
+    placement_detected: properties.placementDetected ?? null,
     page_path: properties.pagePath,
     page_title: properties.pageTitle,
     scroll_depth: properties.scrollDepth,

@@ -219,40 +219,6 @@
     "category": "comprehensive"
   },
   {
-    "id": 9,
-    "name": "Fuller Health After Party",
-    "brand": "Fuller Health",
-    "rating": 4.3,
-    "reviews": 93,
-    "price": "$59.99",
-    "pricePerServing": "$2.00",
-    "servings": 30,
-    "dhm": "650mg",
-    "purity": "Pure DHM + GABA support",
-    "badge": "Celebrity Endorsed",
-    "badgeColor": "bg-purple-500",
-    "score": 7.8,
-    "affiliateLink": "https://www.amazon.com/dp/B0CQN1SB8X?tag=dhmguide-20",
-    "pros": [
-      "Celebrity endorsed - premium brand",
-      "650mg DHM + GABA receptor support",
-      "Organic, pure ingredient sourcing",
-      "Money-back guarantee included"
-    ],
-    "cons": [
-      "Premium pricing at $2.00 per serving",
-      "Limited customer reviews (93)",
-      "Standard shipping only (3-5 days)"
-    ],
-    "bestFor": "Trendsetters who appreciate celebrity picks",
-    "ingredients": [
-      "DHM 650mg",
-      "GABA Support Mechanism"
-    ],
-    "freeShipping": false,
-    "category": "premium"
-  },
-  {
     "id": 10,
     "name": "DHM Depot",
     "brand": "Double Wood Supplements",
