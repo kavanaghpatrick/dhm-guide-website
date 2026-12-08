@@ -2382,9 +2382,9 @@
   },
   {
     "id": "dhm-medication-interactions-safety-guide-2025",
-    "title": "DHM Safety with Common Medications: Complete Interaction Guide",
+    "title": "DHM and Prescription Drugs: What's Known About Interactions",
     "slug": "dhm-medication-interactions-safety-guide-2025",
-    "excerpt": "Essential medical safety guide for DHM and prescription drug interactions. Comprehensive analysis of blood thinners, antidepressants, diabetes medications, birth control, and heart medications with DHM supplementation protocols.",
+    "excerpt": "No study in people has tested DHM alongside prescription drugs. Here's what the lab research found, why blood thinners, sedatives, diabetes drugs and narrow-margin medicines need extra care, and what to ask your pharmacist.",
     "date": "2025-07-05",
     "author": "DHM Guide Team",
     "tags": [
@@ -2400,7 +2400,7 @@
       "heart medications"
     ],
     "image": "/images/dhm-medication-interactions-safety-guide-2025-hero.webp",
-    "readTime": 16
+    "readTime": 17
   },
   {
     "id": "dhm-women-hormonal-considerations-safety-2025",

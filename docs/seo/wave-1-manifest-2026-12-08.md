@@ -204,4 +204,4 @@ Pattern mix: medications 68, supplements 34, symptoms 30, products 30, drinks 26
 | 196 | `hugo-spritz-hangover` | Hugo Spritz Hangover: The Elderflower Trend Drink, Examined | drinks | 0 |
 | 197 | `ranch-water-hangover` | Ranch Water Hangover: Is Tequila-Soda-Lime Really the Clean Choice? | drinks | 0 |
 | 198 | `mouth-ulcers-after-drinking` | Mouth Ulcers After Drinking: Why Alcohol Triggers Canker Sores | symptoms | 10 |
-| 199 | `sugar-cravings-after-drinking` | Why Do I Crave Sugar After Drinking? The Blood Sugar Rollercoaster | symptoms | 0 |
+| ~~199~~ | ~~`sugar-cravings-after-drinking`~~ | CUT at QA: near-duplicate of `sugar-for-hangover`, volume 0 | symptoms | 0 |

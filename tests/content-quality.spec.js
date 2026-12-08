@@ -25,7 +25,7 @@ const NEW_CONTENT = (process.env.CONTENT_SLUGS || 'how-to-prevent-a-hangover,bes
 
 // Strict-safety do-not-combine pages must not carry supplement links:
 // these slugs skip ONLY the ">=1 affiliate CTA" assertion.
-const AFFILIATE_EXEMPT = new Set(['xanax-and-alcohol', 'eliquis-and-alcohol', 'blackout-drunk', 'kava-and-alcohol', 'ativan-and-alcohol', 'seroquel-and-alcohol', 'muscle-relaxers-and-alcohol', 'klonopin-and-alcohol', 'oxycodone-and-alcohol', 'chest-pain-after-drinking', 'lithium-and-alcohol', 'vomiting-blood-after-drinking', 'black-stool-after-drinking', 'liver-pain-after-drinking', 'methotrexate-and-alcohol', 'abilify-and-alcohol', 'keppra-and-alcohol', 'alcohol-and-depression', 'severe-hangover-symptoms', 'topiramate-and-alcohol', 'valium-and-alcohol', 'anxiety-medication-and-alcohol', 'baclofen-and-alcohol', 'sleep-aids-and-alcohol', 'is-drinking-every-day-bad', 'olanzapine-and-alcohol', 'latuda-and-alcohol', 'warfarin-and-alcohol', 'xarelto-and-alcohol', 'plavix-and-alcohol', 'tramadol-and-alcohol', 'depakote-and-alcohol', 'breath-smells-like-alcohol-without-drinking', 'ambien-and-alcohol', 'shortness-of-breath-after-drinking', 'left-side-pain-after-drinking', 'st-johns-wort-and-alcohol', 'swollen-lymph-nodes-after-drinking', 'yellow-eyes-after-drinking', 'risperidone-and-alcohol', 'vraylar-and-alcohol', 'hydrocodone-and-alcohol', 'fioricet-and-alcohol', 'acamprosate-and-alcohol', 'amiodarone-and-alcohol', 'antabuse-and-alcohol', 'azathioprine-and-alcohol', 'blood-in-urine-after-drinking', 'brilinta-and-alcohol', 'carbamazepine-and-alcohol', 'codeine-and-alcohol', 'contrave-and-alcohol', 'digoxin-and-alcohol', 'does-throwing-up-help-a-hangover', 'donepezil-and-alcohol', 'entresto-and-alcohol', 'fainting-after-drinking', 'fentanyl-and-alcohol', 'flecainide-and-alcohol', 'haldol-and-alcohol', 'holiday-heart-syndrome', 'hot-tub-and-alcohol', 'how-long-does-alcohol-stay-in-breast-milk', 'how-to-help-a-drunk-person', 'how-to-lower-liver-enzymes', 'hydroxychloroquine-and-alcohol', 'insulin-and-alcohol', 'ketamine-and-alcohol', 'kratom-and-alcohol', 'liver-enzyme-blood-test-explained', 'methadone-and-alcohol', 'morphine-and-alcohol', 'naltrexone-and-alcohol', 'nitroglycerin-and-alcohol', 'oxcarbazepine-and-alcohol', 'percocet-and-alcohol', 'phenytoin-and-alcohol', 'pradaxa-and-alcohol', 'rexulti-and-alcohol', 'seizure-after-drinking', 'suboxone-and-alcohol', 'sulfasalazine-and-alcohol', 'tacrolimus-and-alcohol', 'tamoxifen-and-alcohol', 'ursodiol-and-alcohol', 'vimpat-and-alcohol', 'what-causes-elevated-liver-enzymes', 'xifaxan-and-alcohol', 'glimepiride-and-alcohol', 'verapamil-and-alcohol', 'nifedipine-and-alcohol', 'diltiazem-and-alcohol']);
+const AFFILIATE_EXEMPT = new Set(['xanax-and-alcohol', 'eliquis-and-alcohol', 'blackout-drunk', 'kava-and-alcohol', 'ativan-and-alcohol', 'seroquel-and-alcohol', 'muscle-relaxers-and-alcohol', 'klonopin-and-alcohol', 'oxycodone-and-alcohol', 'chest-pain-after-drinking', 'lithium-and-alcohol', 'vomiting-blood-after-drinking', 'black-stool-after-drinking', 'liver-pain-after-drinking', 'methotrexate-and-alcohol', 'abilify-and-alcohol', 'keppra-and-alcohol', 'alcohol-and-depression', 'severe-hangover-symptoms', 'topiramate-and-alcohol', 'valium-and-alcohol', 'anxiety-medication-and-alcohol', 'baclofen-and-alcohol', 'sleep-aids-and-alcohol', 'is-drinking-every-day-bad', 'olanzapine-and-alcohol', 'latuda-and-alcohol', 'warfarin-and-alcohol', 'xarelto-and-alcohol', 'plavix-and-alcohol', 'tramadol-and-alcohol', 'depakote-and-alcohol', 'breath-smells-like-alcohol-without-drinking', 'ambien-and-alcohol', 'shortness-of-breath-after-drinking', 'left-side-pain-after-drinking', 'st-johns-wort-and-alcohol', 'swollen-lymph-nodes-after-drinking', 'yellow-eyes-after-drinking', 'risperidone-and-alcohol', 'vraylar-and-alcohol', 'hydrocodone-and-alcohol', 'fioricet-and-alcohol', 'acamprosate-and-alcohol', 'amiodarone-and-alcohol', 'antabuse-and-alcohol', 'azathioprine-and-alcohol', 'blood-in-urine-after-drinking', 'brilinta-and-alcohol', 'carbamazepine-and-alcohol', 'codeine-and-alcohol', 'contrave-and-alcohol', 'digoxin-and-alcohol', 'does-throwing-up-help-a-hangover', 'donepezil-and-alcohol', 'entresto-and-alcohol', 'fainting-after-drinking', 'fentanyl-and-alcohol', 'flecainide-and-alcohol', 'haldol-and-alcohol', 'holiday-heart-syndrome', 'hot-tub-and-alcohol', 'how-long-does-alcohol-stay-in-breast-milk', 'how-to-help-a-drunk-person', 'how-to-lower-liver-enzymes', 'hydroxychloroquine-and-alcohol', 'insulin-and-alcohol', 'ketamine-and-alcohol', 'kratom-and-alcohol', 'liver-enzyme-blood-test-explained', 'methadone-and-alcohol', 'morphine-and-alcohol', 'naltrexone-and-alcohol', 'nitroglycerin-and-alcohol', 'oxcarbazepine-and-alcohol', 'percocet-and-alcohol', 'phenytoin-and-alcohol', 'pradaxa-and-alcohol', 'rexulti-and-alcohol', 'seizure-after-drinking', 'suboxone-and-alcohol', 'sulfasalazine-and-alcohol', 'tacrolimus-and-alcohol', 'tamoxifen-and-alcohol', 'ursodiol-and-alcohol', 'vimpat-and-alcohol', 'what-causes-elevated-liver-enzymes', 'xifaxan-and-alcohol', 'glimepiride-and-alcohol', 'verapamil-and-alcohol', 'nifedipine-and-alcohol', 'diltiazem-and-alcohol', 'benzonatate-and-alcohol', 'biktarvy-and-alcohol', 'carafate-and-alcohol', 'carbidopa-levodopa-and-alcohol', 'dicyclomine-and-alcohol', 'humira-and-alcohol', 'hydralazine-and-alcohol', 'indomethacin-and-alcohol', 'methimazole-and-alcohol', 'oxybutynin-and-alcohol', 'ropinirole-and-alcohol', 'toradol-and-alcohol', 'glipizide-and-alcohol', 'lamotrigine-and-alcohol', 'blood-thinners-and-alcohol']);
 
 // First-affiliate-link placement gate (2026-12-08 link-placement pilot,
 // docs/seo/link-pilot-2026-12-08.md). PostHog: 112 of 133 affiliate clicks
@@ -52,10 +52,8 @@ const FIRST_LINK_EARLY = new Set([
   'beatbox-hangover',
   'bedwetting-after-drinking',
   'beef-liver-supplements',
-  'benzonatate-and-alcohol',
   'berberine-for-fatty-liver',
   'best-wine-for-no-hangover',
-  'biktarvy-and-alcohol',
   'biolyte-review',
   'biolyte-vs-liquid-iv',
   'birth-control-and-alcohol',
@@ -69,8 +67,6 @@ const FIRST_LINK_EARLY = new Set([
   'burning-pee-after-drinking',
   'buzzballz-hangover',
   'captain-morgan-hangover',
-  'carafate-and-alcohol',
-  'carbidopa-levodopa-and-alcohol',
   'casamigos-hangover',
   'cheers-alternatives',
   'choline-and-alcohol',
@@ -82,7 +78,6 @@ const FIRST_LINK_EARLY = new Set([
   'dandelion-root-for-liver',
   'dark-urine-after-drinking',
   'dhm-and-nac-stack',
-  'dicyclomine-and-alcohol',
   'does-a-shower-help-a-hangover',
   'does-sugar-make-hangovers-worse',
   'drip-drop-review',
@@ -105,12 +100,9 @@ const FIRST_LINK_EARLY = new Set([
   'how-long-does-alcohol-stay-in-your-hair',
   'how-long-does-milk-thistle-take-to-work',
   'hugo-spritz-hangover',
-  'humira-and-alcohol',
   'hungover-at-work',
-  'hydralazine-and-alcohol',
   'hydralyte-vs-pedialyte',
   'hydrant-review',
-  'indomethacin-and-alcohol',
   'inositol-and-alcohol',
   'is-milk-thistle-good-for-your-liver',
   'jack-daniels-hangover',
@@ -123,7 +115,6 @@ const FIRST_LINK_EARLY = new Set([
   'liver-recovery-after-quitting-alcohol',
   'lmnt-review',
   'malibu-hangover',
-  'methimazole-and-alcohol',
   'milk-thistle-and-nac-together',
   'milk-thistle-dosage',
   'milk-thistle-for-fatty-liver',
@@ -142,7 +133,6 @@ const FIRST_LINK_EARLY = new Set([
   'omega-3-for-fatty-liver',
   'orlistat-and-alcohol',
   'otezla-and-alcohol',
-  'oxybutynin-and-alcohol',
   'party-patch-review',
   'pedialyte-for-hangover',
   'phosphatidylcholine-benefits',
@@ -155,7 +145,6 @@ const FIRST_LINK_EARLY = new Set([
   'ranch-water-hangover',
   'restless-legs-after-drinking',
   'rizatriptan-and-alcohol',
-  'ropinirole-and-alcohol',
   'rosuvastatin-and-alcohol',
   'shoulder-pain-after-drinking',
   'simvastatin-and-alcohol',
@@ -173,7 +162,6 @@ const FIRST_LINK_EARLY = new Set([
   'thorne-liver-cleanse-review',
   'titos-hangover',
   'tomato-juice-for-hangover',
-  'toradol-and-alcohol',
   'trt-and-alcohol',
   'tudca-benefits',
   'tudca-dosage',
