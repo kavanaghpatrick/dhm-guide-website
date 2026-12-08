@@ -19,7 +19,7 @@ Full specs (full intent notes, h2 outlines, related links, lane, score): wave-2-
 | 5 | `instant-hydration-review` | Instant Hydration Review: Sodium, Sweetener, and Is It Worth It? | products | 14800 | yes |
 | 6 | `nac-benefits` | NAC Benefits: The Evidence Ranked From Strong to Speculative | supplements | 22200 | yes |
 | 7 | `is-liquid-iv-good-for-you` | Is Liquid IV Good for You? Sugar, Sodium, and How Many a Day | products | 12100 | yes |
-| 8 | `how-to-sober-up-fast` | How to Sober Up Fast: What Works, What Doesn't, and What's Dangerous | remedies | 22200 | no |
+| 8 | `how-to-sober-up-fast` | How to Sober Up Fast: What Works, What Doesn't, and What's Dangerous | remedies | 22200 | yes (owner call 2026-12-08: monetized after ship, DHM framed as next-morning only) |
 | 9 | `milk-thistle-tea` | Milk Thistle Tea: Why a Cup Delivers Little Silymarin | supplements | 12100 | yes |
 | 10 | `what-is-silymarin` | What Is Silymarin? Milk Thistle's Active Extract, Explained | supplements | 9900 | yes |
 | 11 | `best-glutathione-supplements` | Best Glutathione Supplements: Liposomal, Reduced, or Just Take NAC? | products | 8100 | yes |
